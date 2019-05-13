@@ -7,7 +7,33 @@ Once you have the application up and running, you will need to connnect to your 
 * Postgres
 * MySQL
 * Redshift
+* Oracle
 * CockroachDB
 * Athena
 * Kafka
-* 
+* MongoDB
+* Spark
+
+### Postgres
+
+### MySQL
+
+### Redshift
+
+### Oracle
+
+### CockroachDB
+
+### Athena
+
+### Kafka
+
+### MongoDB
+
+### Spark
+
+## Connectors in the Roadmap
+
+* BigQuery
+* Kenisis
+* Google Pub/Sub
