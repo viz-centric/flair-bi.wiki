@@ -39,17 +39,111 @@ If the application is started with the reverse proxy, open [https://localhost/fl
 
 ### Redshift
 
+1. Click Redshift icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Hostname__: Redshift server address (e.g. xxx.redshift.amazonaws.com)
+    * __Port__: 5439
+    * __Database__: Database name
+    * __Username__: Username
+    * __Password__: Password
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
+
 ### Oracle
 
 ### CockroachDB
 
+1. Click Cockroach DB icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Hostname__: Cockroach server address
+    * __Port__: 26257
+    * __Database__: Database name
+    * __Username__: Username
+    * __Password__: Password
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
+
 ### Athena
 
+1. Click Athena icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Hostname__: Athena server address (e.g. athena.eu-west-1.amazonaws.com)
+    * __Port__: 443
+    * __Database__:Database name
+    * __S3 output location__: (e.g. s3://aws-athena-query-results-1111-eu-west-1/)
+    * __Username__: amazon access key
+    * __Password__: amazon secret key
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
+
 ### Kafka
+
+1. Click Kafka icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Hostname__: KSQL server address
+    * __Port__: 8088
+    * __is secure__: check it if you need to access KSQL over HTTPS
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a KTable or KStream from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
 
 ### MongoDB
 
 ### Spark
+
+1. Click Spark icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Hostname__: Spark server address
+    * __Port__: 4040
+    * __Database__: Database name
+    * __Username__: Username
+    * __Password__: Password
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
 
 ## Connectors in the Roadmap
 
