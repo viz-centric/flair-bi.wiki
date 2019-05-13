@@ -22,12 +22,12 @@ Once you have the application up and running, you will need to connnect to your 
 
 ## Connector configuration
 
-This section assumes that you have the application up and running. If, thats not the case you can setup the application by following the [quick start guide](./Quick_start.md)
+This section assumes that you have the application up and running. If, thats not the case you can setup the application by following the [quick start guide](https://github.com/viz-centric/flair-bi/wiki/Quick-start)
 
 If the application is started with the reverse proxy, open [https://localhost/flairbi/#/](https://localhost/flairbi/#/), if not [http://localhost:8002/#/](http://localhost:8002/#/) in your favourite browser. We recommond `Google Chrome`.
 
 * Click on the datasources tile on the top of the screen. On clicking this tile, it will display list of all the datasources you have configured. By default, flair comes with some default datasources which can be used to playaround with some sample data.
-  
+
 * Now, click on the `New Datasource` button which is to the top right corner of the datasources table.
   
 * This will take you to the connectors page, where you can create a new connector. 

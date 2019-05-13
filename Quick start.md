@@ -79,4 +79,4 @@ to do so, please enable `GRPC_SSL_ENABLED` properties to `true` in `flair-app.ym
 
 ## Next steps
 
-Now that you have got the application up and running, you can go ahead and [create a connector](./Setting%20up%20connectors.md) so that you can start visualizing data.
+Now that you have got the application up and running, you can go ahead and [create a connector](https://github.com/viz-centric/flair-bi/wiki/Setting-up-connectors) so that you can start visualizing data.
