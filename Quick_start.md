@@ -75,3 +75,7 @@ Credentials:
 
 It is possible to enable SSL connection between services that use gRPC, such as bi - engine - cache. In order
 to do so, please enable `GRPC_SSL_ENABLED` properties to `true` in `flair-app.yml`.
+
+## Next steps
+
+Now that you have got the application up and running, you can go ahead and [create a connector](./Setting_up_connectors.md) so that you can start visualizing data.
