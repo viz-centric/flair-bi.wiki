@@ -4,8 +4,8 @@
 Flair BI is an opensource, cloud-native and scalable application which is build to provide business and operational intelligence insights. Flair reduces data movement, removes the need to keep data sets in sync, leverages the power of the underlying datasources and Flair's built in caching engine to address the need for quick insights on constantly changing data sources.
 
 ## Resources
-- Quick start
-- Setting up connectors
+- [Quick start](./Quick%20start.md)
+- [Setting up connectors](./Setting%20up%20connectors.md)
 
 
 > **Note**: We are constantly updating our documentation. If there is anything you are looking for in specific, please feel to drop in a mail to [admin@vizcentric.com]() :smiley:

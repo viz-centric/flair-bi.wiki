@@ -1,3 +1,4 @@
+
 # Quick start
 
 This guide takes you though on, how you will be able to setup **Flair BI** on your machine and start querying your data.
@@ -78,4 +79,4 @@ to do so, please enable `GRPC_SSL_ENABLED` properties to `true` in `flair-app.ym
 
 ## Next steps
 
-Now that you have got the application up and running, you can go ahead and [create a connector](./Setting_up_connectors.md) so that you can start visualizing data.
+Now that you have got the application up and running, you can go ahead and [create a connector](./Setting%20up%20connectors.md) so that you can start visualizing data.
