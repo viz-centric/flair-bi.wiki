@@ -35,7 +35,45 @@ If the application is started with the reverse proxy, open [https://localhost/fl
 
 ### Postgres
 
+1. Click Postgres icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Hostname__: Postgres server address
+    * __Port__: 5432
+    * __Database__:Database name
+    * __Username__: username
+    * __Password__: password
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
+
 ### MySQL
+
+1. Click MySQL icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Hostname__: MySQL server address
+    * __Port__: 3306
+    * __Database__:Database name
+    * __Username__: username
+    * __Password__: password
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
 
 ### Redshift
 
@@ -59,6 +97,26 @@ If the application is started with the reverse proxy, open [https://localhost/fl
 9. Click `Finish`
 
 ### Oracle
+
+1. Click Oracle icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Hostname__: Oracle server address
+    * __Port__: 1521
+    * __Database__: Database name
+    * __Service name__: Service name
+    * __Username__: username
+    * __Password__: password
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
 
 ### CockroachDB
 
@@ -123,6 +181,25 @@ If the application is started with the reverse proxy, open [https://localhost/fl
 9. Click `Finish`
 
 ### MongoDB
+
+1. Click MongoDB icon and click `Next`
+2. Enter connection details
+    * __Connection Name__: Any connection name
+    * __Hostname__: MongoDB server address 
+    * __Port__: 27017
+    * __Database__: Database name
+    * __Username__: username
+    * __Password__: password
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
 
 ### Spark
 
