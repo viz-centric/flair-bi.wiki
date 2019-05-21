@@ -9,5 +9,6 @@ Flair BI is an opensource, cloud-native and scalable application which is build 
 - [Quick start](https://github.com/viz-centric/flair-bi/wiki/Quick-start)
 - [Setting up connectors](https://github.com/viz-centric/flair-bi/wiki/Setting-up-connectors)
 - [Security](https://github.com/viz-centric/flair-bi/wiki/Security)
+- [Deploying to production](https://github.com/viz-centric/flair-bi/wiki/deploying-to-production)
 
 > **Note**: We are constantly updating our documentation. If there is anything you are looking for in specific, please feel to drop in a mail to [admin@vizcentric.com]() :smiley:
