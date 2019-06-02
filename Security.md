@@ -4,6 +4,9 @@
 - [Responsibility matrix](#responsibility-matrix)
 - [Layers](#layers)
   - [Authentication](#authentication)
+    - [Application based authentication](#application-based-authentication)
+    - [Using LDAP](#using-ldap)
+    - [Okta](#okta)
   - [Authorization](#authorization)
   - [Data in transit](#data-in-transit)
   - [Data at rest](#data-at-rest)
@@ -34,11 +37,18 @@ Matrix below represents a summary of the shared responsibility model.
 # Layers
 
 ## Authentication
-Authentication in **Flair BI** as of today can be setup in two ways.
+Authentication in **Flair BI** as of today can be setup in three ways.
 
-`Flair BI` interagtes with other identity providers like [OKTA](https://www.okta.com/). As and when a user tries to login to Flair BI, they would be authenticated against the identity provider and proceed with the login.
+### Application based authentication 
+Users can be authenticated against application database.
+Here application handle identity management and authenticate a user against `Flair's identity`. However, this is not recommonded for production usage.
 
-An alternative would be to let the application handle identity management and authenticate a user against `Flair's identity`. However, this is not recommonded for production usage.
+### Using LDAP
+`Flair BI` can be connected to enterprise LDAP for authenticaion. User will be replicated to application databased with metadata.
+
+### Okta
+
+`Flair BI` interagtes with identity provider [OKTA](https://www.okta.com/). As and when a user tries to login to Flair BI, they would be authenticated against the identity provider.
 
 You can find more information in the [Authentication](https://github.com/viz-centric/flair-bi/wiki/Authentication) process.
 
