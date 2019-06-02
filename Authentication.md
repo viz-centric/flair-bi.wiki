@@ -1,0 +1,28 @@
+# Introduction 
+This gives information about the authentication and authorization functionality in **Flair BI** application.
+
+Flair-BI application uses spring security to manage authentication and authorization. It uses session based authentication (for more information session click here). Currently, we are supporting three types of authentications mechanisms.
+  1. Application 
+  2. LDAP
+  3. Okta
+
+The authorization will always be handled by the application layer.
+Flair-Bi is a single page application and the entire application is built on the REST principles. All the requests to the application are secured except few like login page, reset password which requires anonymous access.
+
+# How it works
+
+## Application
+When a user provides the credentials, those credentials are validated with the authentication filter chain. Application authentication is the first filter in the chain that tries to validate the user credentials.
+If user credentials are valid upon checking with the database, the user will be authenticated and redirected to the home page.
+If the user credentials are not valid then spring security tries to validate this user with the next authentication mechanism in the filter chain.
+
+
+## LDAP
+If the application layer authentication fails then user credentials are validated with the configured LDAP server.
+If the user credentials are valid then the user will be replicated to the application database with a random hashed password.
+
+We are replicating the user to the application database to manage user authorization for dashboards and views.
+
+## Okta
+User can authenticate using Okta which acts as an identity provider. Once the user is authenticated using Okta user information is replicated to the application database to handle authorizations.
+
