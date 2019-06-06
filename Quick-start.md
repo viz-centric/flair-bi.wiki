@@ -1,7 +1,7 @@
 
 # Quick start
 
-This guide takes you though on, how you will be able to setup **Flair BI** on your machine and start querying your data.
+This guide takes you though on, how you will be able to set up Flair BI on your machine and start querying your data.
 
 ## Steps to follow
 
