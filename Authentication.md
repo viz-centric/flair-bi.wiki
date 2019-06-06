@@ -16,6 +16,9 @@ When a user provides the credentials, those credentials are validated with the a
 If user credentials are valid upon checking with the database, the user will be authenticated and redirected to the home page.
 If the user credentials are not valid then spring security tries to validate this user with the next authentication mechanism in the filter chain.
 
+### Configuration
+This works with the default installtion.
+
 
 ## LDAP
 If the application layer authentication fails then user credentials are validated with the configured LDAP server.
@@ -23,6 +26,42 @@ If the user credentials are valid then the user will be replicated to the applic
 
 We are replicating the user to the application database to manage user authorization for dashboards and views.
 
+### Configuration
+This can be configured in application-`<profile>`.yml file under jhipster and ldapsettings
+```
+   ldapsettings:
+        url:
+        base:
+        userDn: 
+        password:
+```
+Above settings information can be taken from LDAP server
+
+
+
 ## Okta
 User can authenticate using Okta which acts as an identity provider. Once the user is authenticated using Okta user information is replicated to the application database to handle authorizations.
+
+### Configuration
+This can be configured in application-`<profile>`.yml file under security and oauth2
+```
+security:
+    oauth2:
+        client:
+            # From OIDC app
+            clientId: 
+            clientSecret: 
+            # From Authorization Server's metadata
+            accessTokenUri: 
+            userAuthorizationUri: 
+            clientAuthenticationScheme: form
+            scope: openid profile email
+        resource:
+            # from your Auth Server's metadata, check .well-known/openid-configuration
+            # if not in .well-known/oauth-authorization-server
+            userInfoUri: 
+            preferTokenInfo:        
+```
+Above settings information can be taken from okta idp.
+
 
