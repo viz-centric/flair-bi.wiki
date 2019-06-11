@@ -1,1 +1,1 @@
-Note: We are constantly updating our documentation. If there is anything you are looking for in specific, please feel to drop in a mail to admin@vizcentric.com 😃
+Did you find what you are looking for? If not, please feel free to raise an issue. Any pull requests are welcome! :bow:
