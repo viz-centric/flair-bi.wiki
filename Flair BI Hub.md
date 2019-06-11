@@ -12,7 +12,7 @@ With these as our major drivers, we started of with Flair-BI which has been buil
 
 ## High-Level Architecture
 
-![Flair BI High-Level Architecture](./images/container-diagram.v1.png)
+![Flair BI Hub UI](./images/VizCentric_Flair_Hub_UI.png)
 
 ## Motivation and Rationale
 A decade ago, it was fine to have a BI tool, which would read the data from data warehouse systems, load it into a BI applications memory and perform operations on that data and serve the results to its users. All of this was, and the BI application would have to reload data periodically to make sure it serves up to date information. This was all good until the data volumes have stopped fitting into the applications memory and the only way you could scale these applications is vertically or in some cases, duplicate the cache in multiple servers and facilitate more users to gain insights by load balancing the traffic. 
