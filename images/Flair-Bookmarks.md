@@ -8,7 +8,7 @@ To create a bookmark
 - Click on the (icon) in the build canvas toolbar. 
 - A popup window opens enter the name of the bookmark. 
 
-# Selection Bookmark
+# Applying a Bookmark
 
 Bookmark can be applied through the Flair Hub UI Bookmark widget. 
 
