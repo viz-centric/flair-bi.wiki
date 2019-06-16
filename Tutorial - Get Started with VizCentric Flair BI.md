@@ -10,6 +10,7 @@
   - [Flair BI Hub](#Flair-BI-Hub)
   - [Create New Data Source](#Create-New-Data-Source)
   - [Create New Dashboard and View](#Create-New-Dashboard-and-View)
+  - [Flair BI Visualizations](#Create-New-Dashboard-and-View)
 
 # Introduction 
 * This tutorial helps you get started with VizCentric Flair BI. In this tutorial, we will cover the following: 
@@ -115,42 +116,42 @@ docker-compose -f flair-app.yml up -d
 
 * Before we start building dashboards we need to create a schema. The schema shows where the data sources are coming from & how they are connected. You can create a new data source from Quickstart menu by clicking on the New Data Source widget. By creating a data source we are just creating a schema of the underlying table at source system, so we are not importing the data into the BI platform. When the queries are fired from the Flair BI applicatoin they will be run on source systems
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-QuickStart(CreateDataSource).PNG)
+![VizCentric-FlairBI-Create-DataSource](./images/VizCentric-FlairBI-QuickStart(CreateDataSource).PNG)
 
 * Flair BI provides a wide-variety of native connectors and APIs that lets users connect to various data sources.
 * These are the List of connectors available for users so they can easily connect & query the data directly from multiple data sources; including streaming data sources like Kafka that can generate several 100’s of events per second.
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-DataSource-Connection-Wizard.PNG)
+![VizCentric-FlairBI-Connect-Wizard](./images/VizCentric-FlairBI-DataSource-Connection-Wizard.PNG)
 
 * To connect to a data source you need different credentials depending on the type of data source.
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-DataSource-Connection-Wizard-Credentials-Page.PNG)
+![VizCentric-FlairBI-Data-Source-Connection-Wizard](./images/VizCentric-FlairBI-DataSource-Connection-Wizard-Credentials-Page.PNG)
 
 * You can change the type of the data field from Dimension to measure or you can untick the check fields checkboxes you don’t want to see in the dashboard
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-Connector-Wizard-Field-Type-Configuration-Screen.PNG)
+![VizCentric-FlairBI-Config-Screen](./images/VizCentric-FlairBI-Connector-Wizard-Field-Type-Configuration-Screen.PNG)
 
 * Now that we have created data source we can create a new dashboard by clicking on New Data Source widget in Quick menu on Flair BI Hub. 
 
 ## Create New Dashboard and View
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-Quick-Start(New-Dashboard).PNG)
+![VizCentric-FlairBI-New-Dashboard](./images/VizCentric-FlairBI-Quick-Start(New-Dashboard).PNG)
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-Create-Dashboard-Widget.PNG)
+![VizCentric-FlairBI-Dashboard-Widget](./images/VizCentric-FlairBI-Create-Dashboard-Widget.PNG)
 
 * A dashboard can have any number of views, views are like excel worksheets You may way to create multiple worksheets one per department for example. A dashboard can have any number of views, Flair BI’s security framework allows granular security access control on dashboard and views that prevent unauthorized data access.
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-Create-View-Widget.PNG)
+![VizCentric-FlairBI-Create-View](./images/VizCentric-FlairBI-Create-View-Widget.PNG)
 
 * Once a view is created, click on the build button on the view widget it will take us to a Flair BI Dashboard Canvas, You see the Flair Canvas menu at the top and data properties menu on the right side of the canvas. 
 
 1. Build Canvas Menu
 2. Data Properties Menu (contains Visualizations, Data Properties, Dashboard Filter & Settings)
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-Flair-Canvas-Build-Page.PNG)
+![VizCentric-FlairBI-Build-Page](./images/VizCentric-FlairBI-Flair-Canvas-Build-Page.PNG)
 
 * Click on the toggle to enable EDIT mode. You can see all the available visualizations by clicking on the visualization icon.
 
-![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-Flair-Visualizations.PNG)
+![VizCentric-FlairBI-Visualizations](./images/VizCentric-FlairBI-Flair-Visualizations.PNG)
 
 
