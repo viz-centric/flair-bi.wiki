@@ -10,13 +10,6 @@
   - [Flair BI Hub](#Flair-BI-Hub)
   - [Create New Data Source](#Create-New-Data-Source)
   - [Create New Dashboard & View](#Create-New-Dashboard-&-View)
-    - [Credentials](#credentials)
-  - [Network](#network)
-  - [Hardware](#hardware)
-  - [Operating system](#operating-system)
-  - [Flair docker images and binaries](#flair-docker-images-and-binaries)
-
-
 
 # Introduction 
 * This tutorial helps you get started with VizCentric Flair BI. In this tutorial, we will cover the following: 
