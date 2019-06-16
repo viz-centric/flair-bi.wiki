@@ -10,7 +10,6 @@
   - [Flair BI Hub](#Flair-BI-Hub)
   - [Create New Data Source](#Create-New-Data-Source)
   - [Create New Dashboard and View](#Create-New-Dashboard-and-View)
-  - [Flair BI Visualizations](#Create-New-Dashboard-and-View)
 
 # Introduction 
 * This tutorial helps you get started with VizCentric Flair BI. In this tutorial, we will cover the following: 
