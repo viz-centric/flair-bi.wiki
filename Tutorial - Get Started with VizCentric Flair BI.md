@@ -1,4 +1,4 @@
-![VizCentric - Flair BI Introduction Video](./images/VizCentric-FlairBI-Introduction.png)
+![VizCentric - Flair BI Introduction Video](./images/VizCentric-FlairBI-Introduction.PNG)
 [VizCentric - Flair BI Introduction](https://youtu.be/ulfuVxcv-8Q "YouTube VizCentric Home")
 
 
@@ -103,7 +103,7 @@ docker-compose -f flair-app.yml up -d
 
 ## Flair BI Hub
 
-![VizCentric-FlairBI-Hub-UI](./images/VizCentric_Flair_Hub_UI_Widget_Tiles.PNG)
+![VizCentric-FlairBI-Hub-UI](./images/VizCentric_Flair_Hub_UI_Widget_Tiles.png)
 
 * Flair BI Hub page contains of 4 sections 
 1. Quick Start
