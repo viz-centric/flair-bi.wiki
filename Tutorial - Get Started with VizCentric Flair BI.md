@@ -1,5 +1,5 @@
 ![VizCentric - Flair BI Introduction Video](./images/VizCentric-FlairBI-Introduction.PNG)
-[VizCentric - Flair BI Introduction](https://youtu.be/ulfuVxcv-8Q "YouTube VizCentric Home")
+### Video Demo: [VizCentric - Flair BI Introduction Video & Demo](https://youtu.be/ulfuVxcv-8Q "YouTube VizCentric Home")
 
 
 - [Introduction](#introduction)
