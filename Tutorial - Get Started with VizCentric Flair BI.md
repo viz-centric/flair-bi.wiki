@@ -1,4 +1,4 @@
-![Flair BI Security](./images/VizCentric-FlairBI-Introduction.png)
+![VizCentric - Flair BI Introduction Video](./images/VizCentric-FlairBI-Introduction.png)
 [VizCentric - Flair BI Introduction](https://youtu.be/ulfuVxcv-8Q "YouTube VizCentric Home")
 
 
@@ -36,13 +36,13 @@ docker-compose -f traefik.yml up -d
 docker-compose -f flair-app.yml up -d
 ```
 
-Wait approximately 5 minutes before all containers start. Make sure all the docker containers are up and running. Following start messsage should appear in Flair-BI docker logs; hostname will appear as "localhost" if the deployment if no hostname set.
+Wait approximately 5 minutes before all containers start. Make sure all the docker containers are up and running. Following start messsage should appear in Flair-BI docker logs; hostname will appear as "localhost" if no hostname set.
 
 ![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-log-app-start.PNG)
 
 ## Authentication
 
-Flair-BI application uses spring security to manage authentication and authorization. It uses session based authentication (for more information session click here). Currently, we are supporting three types of authentications mechanisms.
+Flair-BI application uses spring security to manage authentication and authorization. It uses session based authentication. Currently, we are supporting three types of authentications mechanisms.
   1. Application 
   2. LDAP
   3. Okta
@@ -52,7 +52,7 @@ Flair-Bi is a single page application and the entire application is built on the
 
 ![VizCentric Flair BI Login](./images/VizCentric-FlairBI-LoginScreen.PNG)
 
-An account with admin privileges need to login to create a new user account. Flair BI comes with few system accounts one of them is "flairadmin" with password "admin". 
+An account with admin privileges is needed to login to create a new user account. If you are logging into to the application for the first time then Flair BI admin account "flairadmin" with password "admin". It is strongly recommended to change the flairadmin password to a stronger password or disable it after first use.
 
 If an new user account needs created login to the system using "flairadmin"/"admin". After login the user will land in Flair Hub interface. In the Admin Section click "User Management"
 
@@ -66,8 +66,23 @@ Once Created the newly created user account is visible in User Management page, 
 
 ![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-UserManagement-Activated.PNG)
 
-An Email with Password reset instructions is sent to provided email address. If you don't have SMTP setup you can use dummy SMTP service provide with in the Flair BI application. This email will contain a link with instructions to reset the password.
+An Email with Password reset instructions is sent to provided email address during registration. If you don't have SMTP setup you can use dummy SMTP service provide with in the Flair BI application. This email will contain a link with instructions to reset the password. Add the following to flair-app.yml file. 
 
+```sh
+    fakesmtp:
+        hostname: fakesmtp
+        image: digiplant/fake-smtp
+        ports:
+        - "25:25"
+        volumes:
+        - ./email:/var/mail
+```
+
+Once added start the container
+
+```sh
+docker-compose -f flair-app.yml up -d
+```
 ![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-User-Verification-Email.PNG)
 
 Clicking on the link will redirect the user to New Password Page.
