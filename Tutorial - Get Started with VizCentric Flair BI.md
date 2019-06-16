@@ -9,7 +9,7 @@
     - [Permissions Management](#Permissions-Management)
   - [Flair BI Hub](#Flair-BI-Hub)
   - [Create New Data Source](#Create-New-Data-Source)
-  - [Create New Dashboard & View](#Create-New-Dashboard-&-View)
+  - [Create New Dashboard and View](#Create-New-Dashboard-and-View)
 
 # Introduction 
 * This tutorial helps you get started with VizCentric Flair BI. In this tutorial, we will cover the following: 
@@ -48,7 +48,7 @@ Flair-Bi is a single page application and the entire application is built on the
 
 * If an new user account needs created login to the system using "flairadmin"/"admin". After login the user will land in Flair Hub interface. In the Admin Section click "User Management"
 
-![VizCentric-FlairBI-Hub](./images/VizCentric_Flair_Hub_UM.PNG)
+![VizCentric-FlairBI-Hub](./images/VizCentric_Flair_Hub_UM.png)
 
 * Click on "Add User" and enter the details like Login ID, Email etc. 
 
@@ -132,7 +132,7 @@ docker-compose -f flair-app.yml up -d
 
 * Now that we have created data source we can create a new dashboard by clicking on New Data Source widget in Quick menu on Flair BI Hub. 
 
-## Create New Dashboard & View
+## Create New Dashboard and View
 
 ![VizCentric-FlairBI-log-app-start](./images/VizCentric-FlairBI-Quick-Start(New-Dashboard).PNG)
 
