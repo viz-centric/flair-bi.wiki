@@ -22,13 +22,13 @@ With support for more than 20 different basic and advanced visualizations, the u
 ![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)
 
 ### Line Chart
-
+![Line Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/line.png)
 
 ### Combo Chart
-
+![Combo chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/combo%20chart.png)
 
 ### Scatter plot
-![Scatter plot](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Scatter%20plot.png)
+![Scatter plot](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Scatter%20plot1.png)
 
 ### Pie Chart
 ![pie chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pie%20chart.png)
