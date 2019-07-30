@@ -12,7 +12,7 @@ Clustered vertical bar charts are use to display the data from the same category
 - text in red
 + text in green
 ! text in orange
-# text in gray
+# Clustered vertical bar charts are use to display the data from the same category into a cluster. The data within same category can be compared with each category as well as with data from other category.
 ```
 
 ### Clustered Horizontal Bar Chart
