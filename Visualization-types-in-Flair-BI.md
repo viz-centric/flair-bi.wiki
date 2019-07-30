@@ -17,10 +17,22 @@ Clustered vertical bar charts are use to display the data from the same category
 ![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)
 
 ### Stacked Vertical Bar Chart
-### Stacked Horizontal Bar Chart
-### Line Chart
-### Combo Chart
-### Scatter plot
-### Pie Chart
-### Doughnut Chart
+![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)
 
+### Stacked Horizontal Bar Chart
+![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)
+
+### Line Chart
+
+
+### Combo Chart
+
+
+### Scatter plot
+![Scatter plot](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Scatter%20plot.png)
+
+### Pie Chart
+![pie chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pie%20chart.png)
+
+### Doughnut Chart
+![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Doughnut%20Chart.png)
