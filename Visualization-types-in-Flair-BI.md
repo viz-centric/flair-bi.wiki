@@ -3,5 +3,7 @@
 
 ## List of visualizations available in Flair BI BI
 
-### Area charts: Basic (Layered) and Stacked
+### Clustered Vertical Bar Chart
+### Clustered Horizontal Bar Chart
+
 
