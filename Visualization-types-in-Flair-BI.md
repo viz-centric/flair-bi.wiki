@@ -1,5 +1,5 @@
 # Visualization types in Flair BI
-## Flair BI BI visualizations
+## Flair BI visualizations
 
 ## List of visualizations available in Flair BI
 
