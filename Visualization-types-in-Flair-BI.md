@@ -29,11 +29,17 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 ### Combo Chart
 <kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/combo.png)</kbd>
 
+>Combo chart combination of bar charts,line chart and area chart.
+
 ### Scatter plot
 <kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
 
 ### Pie Chart
 <kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pie.png)</kbd>
+>A pie chart is best used when trying to work out the composition of something
 
 ### Doughnut Chart
 <kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Doughnut.png)</kbd>
+>Doughnut charts same as Pie charts. its show the relationship of parts to a whole.
+
+
