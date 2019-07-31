@@ -42,4 +42,40 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 <kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Doughnut.png)</kbd>
 >Doughnut charts same as Pie charts. its show the relationship of parts to a whole.
 
+### Gauge plot
+![gauge](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/gauge.png)
+
+### Table
+![table](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/table.png)
+
+### Pivot Table
+![pivot table](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pivot%20table.png)
+
+### KPI
+![KPI](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/KPI.png)
+
+### Info-graphic
+![info-graph](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/info-graph.png)
+
+### Map
+### Tree Map
+![treemap](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/treemap.png)
+
+### Heat Map
+![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/heatmap.png)
+
+### Box Plot
+### Text Object
+![Text object](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/textobject.png)
+
+### Bullet Chart
+![bullet](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/bullet.png)
+
+### Chord Diagram
+### Word Cloud
+### ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/sankey.png)
+
+
+### Iframe
+### Date Range
 
