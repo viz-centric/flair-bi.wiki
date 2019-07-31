@@ -63,6 +63,7 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 
 ### Heat Map
 ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/heatmap.png)
+>Heat Maps are graphical representations of data that utilize color-coded systems
 
 ### Box Plot
 ### Text Object
@@ -70,13 +71,15 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 
 ### Bullet Chart
 ![bullet](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/bullet.png)
+>bullet charts sued to display performance data.
 
 ### Chord Diagram
+>Chord diagram use to display interrelated data arranged around a circle, and the quantities between each pair of items.
 ### Word Cloud
 
 ### Sankey
 ### ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/sankey.png)
-
+>Sankey chart is use to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow
 
 ### Iframe
 ### Date Range
