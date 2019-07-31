@@ -27,13 +27,13 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 <kbd>![Line Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/line.png)</kbd>
 
 ### Combo Chart
-<kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/combo%20chart.png)</kbd>
+<kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/combo.png)</kbd>
 
 ### Scatter plot
-<kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Scatter%20plot1.png)</kbd>
+<kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
 
 ### Pie Chart
-<kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pie%20chart.png)</kbd>
+<kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pie.png)</kbd>
 
 ### Doughnut Chart
-<kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Doughnut%20Chart.png)</kbd>
+<kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Doughnut.png)</kbd>
