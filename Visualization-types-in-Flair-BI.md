@@ -73,6 +73,8 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 
 ### Chord Diagram
 ### Word Cloud
+
+### Sankey
 ### ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/sankey.png)
 
 
