@@ -15,7 +15,7 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 
 ### Clustered Horizontal Bar Chart
 
-<kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)
+<kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
 
 ### Stacked Vertical Bar Chart
 <kbd>![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
@@ -25,6 +25,7 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 
 ### Line Chart
 <kbd>![Line Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/line.png)</kbd>
+>Line Chart is used to compare changes over the same period of time for more than one category.
 
 ### Combo Chart
 <kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/combo.png)</kbd>
@@ -43,42 +44,45 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 >Doughnut charts same as Pie charts. its show the relationship of parts to a whole.
 
 ### Gauge plot
-![gauge](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/gauge.png)
+<kbd>![gauge](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/gauge.png)</kbd>
+>Gauge charts is used to compare source and target values.
 
 ### Table
-![table](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/table.png)
+<kbd>![table](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/table.png)</kbd>
 
 ### Pivot Table
-![pivot table](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pivot%20table.png)
+<kbd>![pivot table](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pivot%20table.png)</kbd>
 
 ### KPI
-![KPI](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/KPI.png)
+<kbd>![KPI](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/KPI.png)</kbd>
 
 ### Info-graphic
-![info-graph](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/info-graph.png)
+<kbd>![info-graph](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/info-graph.png)</kbd>
 
 ### Map
 ### Tree Map
-![treemap](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/treemap.png)
+<kbd>![treemap](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/treemap.png)</kbd>
+>The treemap chart is used for representing hierarchical data in a tree-like structure.
 
 ### Heat Map
-![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/heatmap.png)
+<kbd>![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/heatmap.png)</kbd>
 >Heat Maps are graphical representations of data that utilize color-coded systems
 
 ### Box Plot
 ### Text Object
-![Text object](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/textobject.png)
+<kbd>![Text object](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/textobject.png)</kbd>
 
 ### Bullet Chart
-![bullet](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/bullet.png)
+<kbd>![bullet](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/bullet.png)</kbd>
 >bullet charts sued to display performance data.
 
 ### Chord Diagram
+<kbd>![Chord diagram](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/chord.png)</kbd>
 >Chord diagram use to display interrelated data arranged around a circle, and the quantities between each pair of items.
 ### Word Cloud
 
 ### Sankey
-### ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/sankey.png)
+<kbd>![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/sankey.png)</kbd>
 >Sankey chart is use to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow
 
 ### Iframe
