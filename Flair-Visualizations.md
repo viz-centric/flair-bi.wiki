@@ -67,7 +67,7 @@ In Flair-BI, Clustered Vertical Bar Chart one type visualization that display th
 
 Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
 
-### create Clustered Vertical Bar Chart in Flair -BI
+### Create Clustered Vertical Bar Chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
   ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
@@ -171,6 +171,82 @@ Two ways to create Visualizations :
  ![CLUSTERED_VERTICAL_BAR_CHART](https://content.screencast.com/users/khushbum.wa/folders/Default/media/721dd469-c035-42b9-a25f-4f822e528651/ezgif.com-video-to-gif%20(1).gif)
 
 ## CLUSTERED_HORIZONTAL_BAR_CHART
+
+In Flair-BI, Clustered horizontal Bar Chart one type visualization that display the data from the same category into a cluster.
+
+Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
+
+### Create Clustered horizontal Bar Chart in Flair -BI
+
+* Click on the toggle to enable **EDIT** mode.
+  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+
+* You can see all the available visualizations by clicking on the **visualization** icon.
+
+  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+
+* Click on **Clustered horizontal Bar Chart**.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
+
+* when you click on  Click on Clustered horizontal bar charts its open one **empty container**.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+
+* Clustered horizontal Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+
+  
+Two ways to create Visualizations :
+*  using setting option
+*  using drag-drop option
+
+### Steps for setting option
+* Click on **settings** option.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+    
+* Click on **viz-properties** tab to set visualization properties.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+
+* Click on **data-properties** tab to select visualization dimension and measure for charts.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+
+* Clustered horizontal Bar Chart allow **only one** dimension so select dimension from drop-down. 
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+
+* Clustered horizontal Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+
+* Click on save button so you can see visualization in render.
+
+### Steps for drag-drop option
+
+* Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+
+* Click on **dimension** tab to drag-drop dimension for charts.
+ 
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+
+* Click on **measures** tab to drag-drop measures for charts.
+
+     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+
+* Click on **Build** option to build visualization. when you click on build visualization is render.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/dreg-drop.gif)
+
 
 * ### Attributes       
 
