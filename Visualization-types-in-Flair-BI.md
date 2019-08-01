@@ -41,7 +41,8 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 
 ### Doughnut Chart
 <kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Doughnut.png)</kbd>
->Doughnut charts same as Pie charts. its show the relationship of parts to a whole.
+>Doughnut charts are the same as Pie charts. Its show the relationship of parts to a whole.
+
 
 ### Gauge plot
 <kbd>![gauge](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/gauge.png)</kbd>
