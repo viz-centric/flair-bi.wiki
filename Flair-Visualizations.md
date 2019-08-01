@@ -186,7 +186,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
 * Click on **Clustered horizontal Bar Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart_click.png)
 
 * when you click on  Click on Clustered horizontal bar charts its open one **empty container**.
 
@@ -292,7 +292,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
 * Click on **Stacked vertical Bar Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart_click.png)
 
 * when you click on  Click on Stacked vertical bar charts its open one **empty container**.
 
@@ -384,11 +384,11 @@ Two ways to create Visualizations :
 ## STACKED_VERTICAL_BAR_CHART
 
 
-In Flair-BI, Stacked horizontal Bar Chart one type visualization that display the data from the same category into a cluster.
+In Flair-BI, Stacked Vertical Bar Chart one type visualization that display the data from the same category into a cluster.
 
 Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
 
-### Create Stacked horizontal Bar Chart in Flair -BI
+### Create Stacked Vertical Bar Chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
   ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
@@ -397,15 +397,15 @@ Open Flair BI application and create one data-set after that using that data-set
 
   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
 
-* Click on **Stacked horizontal Bar Chart**.
+* Click on **Stacked Vertical Bar Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
 
-* when you click on  Click on Stacked horizontal bar charts its open one **empty container**.
+* when you click on  Click on Stacked Vertical bar charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
-* Stacked horizontal Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
+* Stacked Vertical Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
 
@@ -429,11 +429,11 @@ Two ways to create Visualizations :
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
 
-* Stacked horizontal Bar Chart allow **only one** dimension so select dimension from drop-down. 
+* Stacked Vertical Bar Chart allow **only one** dimension so select dimension from drop-down. 
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
 
-* Stacked horizontal Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
+* Stacked Vertical Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
 
