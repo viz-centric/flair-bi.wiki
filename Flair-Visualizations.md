@@ -6,7 +6,7 @@
 * [Getting Started](#Installation)  
 * [Global Config](#Global_Config)                    
 * [Charts](#Charts)       
-     * [Clustered Vertical Bar Chart](#CLUSTERED_VERTICAL_BAR_CHART)    
+     * [Clustered Vertical Bar Chart](#Clustered Vertical Bar Chart in Flair- BI)    
      * [Clustered Horizontal Bar Chart](#CLUSTERED_HORIZONTAL_BAR_CHART)    
      * [Stacked Vertical Bar Chart](#STACKED_VERTICAL_BAR_CHART)     
      * [Stacked Horizontal Bar Chart](#STACKED_HORIZONTAL_BAR_CHART)     
