@@ -84,9 +84,16 @@ Open Flair BI application and create one data-set after that using that data-set
 
    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/chart_empty_container.png)
 
-* Clustered Vertical Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option** and select **settings** option.
+* Clustered Vertical Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/setting_click.png)
+
+Two ways to create Visualizations :
+*  using setting option
+*  using drag-drop option
+
+### Steps for setting option
+* Click on **settings** option.
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
@@ -108,7 +115,17 @@ Open Flair BI application and create one data-set after that using that data-set
 
 * Click on save button so you can see visualization in render.
 
-* ### Attributes       
+### Steps for drag-drop option
+
+* Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
+
+* Click on **dimension** tab to drag-drop dimension for charts.
+
+* Click on **measures** tab to drag-drop measures for charts.
+
+* Click on **Build** option to build visualization. when you click on build visualization is render.
+
+ ### Attributes       
 
 | Type       | Required | Optional |
 |------------|----------|----------|
