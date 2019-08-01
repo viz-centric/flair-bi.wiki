@@ -125,9 +125,8 @@ Two ways to create Visualizations :
     ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
-
-      ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/add_dimension_click1.png)
-
+ 
+    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
