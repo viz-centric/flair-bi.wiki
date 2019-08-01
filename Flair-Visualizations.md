@@ -85,20 +85,25 @@ Open Flair BI application and create one data-set after that using that data-set
    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/chart_empty_container.png)
 
 * Clustered Vertical Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option** and select **settings** option.
+
    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
+
    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
+
    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/data_property_click.png)
 
 * Clustered Vertical Bar Chart allow **only one** dimension so select dimension from drop-down. 
+
    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/add_dimension_click.png)
 
 * Clustered Vertical Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
+
    ![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
