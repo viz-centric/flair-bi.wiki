@@ -6,7 +6,7 @@
 * [Getting Started](#Installation)  
 * [Global Config](#Global_Config)                    
 * [Charts](#Charts)       
-     * [Clustered Vertical Bar Chart i](#CLUSTERED_VERTICAL_BAR_CHART)    
+     * [Clustered Vertical Bar Chart](#CLUSTERED_VERTICAL_BAR_CHART)    
      * [Clustered Horizontal Bar Chart](#CLUSTERED_HORIZONTAL_BAR_CHART)    
      * [Stacked Vertical Bar Chart](#STACKED_VERTICAL_BAR_CHART)     
      * [Stacked Horizontal Bar Chart](#STACKED_HORIZONTAL_BAR_CHART)     
@@ -62,7 +62,23 @@ bower install flair-visualizations
 | Stacked           | stacked              | Boolean that says if chart is stacked             | TRUE          | True|False            |        
 # Charts    
 
-## CLUSTERED_VERTICAL_BAR_CHART (#CLUSTERED_VERTICAL_BAR_CHART) 
+## CLUSTERED_VERTICAL_BAR_CHART
+In Flair-BI, Clustered Vertical Bar Chart one type visualization that display the data from the same category into a cluster.
+
+Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
+
+### create Clustered Vertical Bar Chart in Flair -BI
+* Click on the toggle to enable EDIT mode.You can see all the available visualizations by clicking on the visualization icon.
+* Click on Clustered Vertical Bar Chart.
+* when you click on  Click on Clustered Vertical bar charts its open one empty container.
+* Clustered Vertical Bar Chart container has some options like **tools, live, refresh** etc... click on **tools** otion and select **settings** option.  
+* when you click on settings option its open settings right side setting penal that allow to select dimension and measure for charts and set property of charts.
+* Click on **viz-properties** tab to set visualization properties.
+* Click on **data-properties** tab to select visualization dimension and measure for charts.
+* Clustered Vertical Bar Chart allow only one dimension so select dimension from drop-down. 
+* Clustered Vertical Bar Chart allow to select one or more measure,select measures from drop-down and property for that.
+* Click on save button so you can see visualization in render.
+
 
 
 * ### Attributes       
