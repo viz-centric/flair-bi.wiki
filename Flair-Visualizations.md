@@ -62,7 +62,7 @@ bower install flair-visualizations
 | Stacked           | stacked              | Boolean that says if chart is stacked             | TRUE          | True|False            |        
 # Charts    
 
-## CLUSTERED_VERTICAL_BAR_CHART in Flair-BI(#CLUSTERED_VERTICAL_BAR_CHART) 
+## CLUSTERED_VERTICAL_BAR_CHART (#CLUSTERED_VERTICAL_BAR_CHART) 
 
 
 * ### Attributes       
