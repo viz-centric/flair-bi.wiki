@@ -80,7 +80,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
 
-* when you click on  Click on Clustered Vertical bar charts its open one **empty container**.
+* when you click on Clustered Vertical bar charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -188,7 +188,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart_click.png)
 
-* when you click on  Click on Clustered horizontal bar charts its open one **empty container**.
+* when you click on Clustered horizontal bar charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -294,7 +294,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart_click.png)
 
-* when you click on  Click on Stacked horizontal bar charts its open one **empty container**.
+* when you click on Stacked horizontal bar charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -401,7 +401,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
 
-* when you click on  Click on Stacked Vertical bar charts its open one **empty container**.
+* when you click on Stacked Vertical bar charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -733,7 +733,7 @@ In Flair-BI, Pie Chart one type visualization that show data comparison.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
 
-* when you click on  Click on Pie charts its open one **empty container**.
+* when you click on Pie charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -827,7 +827,7 @@ If you want to display additional information like the total of all data values 
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/DoughnutClick.png)
 
-* when you click on  Click on Doughnut charts its open one **empty container**.
+* when you click on Doughnut charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -930,7 +930,7 @@ In Flair-BI, Gauge charts is one type visualization used to compare source and t
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
 
-* when you click on  Click on Gauge charts its open one **empty container**.
+* when you click on Gauge charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -1289,7 +1289,7 @@ In Flair-BI, Treemap Chart one type visualization that representing hierarchical
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
 
-* when you click on  Click on Tree map its open one **empty container**.
+* when you click on Tree map its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -1397,7 +1397,7 @@ In Flair-BI, Heatmap Chart one type visualization that use to dsiplay graphical 
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
 
-* when you click on  Click on Tree map its open one **empty container**.
+* when you click on Tree map its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
@@ -1564,7 +1564,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
 
-* when you click on  Click on Scatter plot charts its open one **empty container**.
+* when you click on Scatter plot charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
