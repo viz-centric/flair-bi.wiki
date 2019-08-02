@@ -513,7 +513,7 @@ In Flair-BI, Line Chart is one type visualization that used to compare changes o
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
 
-* when you click on  Click on Line charts its open one **empty container**.
+* when you click on Line charts its open one **empty container**.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
