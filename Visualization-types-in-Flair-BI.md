@@ -8,82 +8,82 @@ Data Visualization can be understood as a graphical presentation of data to unco
 With support for more than 20 different basic and advanced visualizations, the users can view the data from various dimensions whether it be for distribution analytics, relationship analytics or comparison analytics. The Flair BI visualization library is completely open source, allowing any data enthusiasts to use it to create their own custom Business Intelligence tool or simply use the visualizations in their personal projects.
 
 ### Clustered Vertical Bar Chart
-<kbd>![Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart.png)</kbd>
+<kbd>![Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart.png)</kbd>
 >Clustered vertical bar charts are used to display the data from the same category into a cluster. The data within the same category can be compared with each group as well as with data from another category.
 
 For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#CLUSTERED_VERTICAL_BAR_CHART).
 
 ### Clustered Horizontal Bar Chart
 
-<kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
+<kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
 
 ### Stacked Vertical Bar Chart
-<kbd>![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
+<kbd>![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
 
 ### Stacked Horizontal Bar Chart
-<kbd>![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)</kbd>
+<kbd>![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)</kbd>
 
 ### Line Chart
-<kbd>![Line Chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/line.png)</kbd>
+<kbd>![Line Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line.png)</kbd>
 >Line Chart is used to compare changes over the same period of time for more than one category.
 
 ### Combo Chart
-<kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/combo.png)</kbd>
+<kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/combo.png)</kbd>
 
 >Combo chart combination of bar charts,line chart and area chart.
 
 ### Scatter plot
-<kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
+<kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
 
 ### Pie Chart
-<kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pie.png)</kbd>
+<kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pie.png)</kbd>
 >A pie chart is best used when trying to work out the composition of something
 
 ### Doughnut Chart
-<kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/Doughnut.png)</kbd>
+<kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Doughnut.png)</kbd>
 >Doughnut charts are the same as Pie charts. Its show the relationship of parts to a whole.
 
 
 ### Gauge plot
-<kbd>![gauge](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/gauge.png)</kbd>
+<kbd>![gauge](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/gauge.png)</kbd>
 >Gauge charts is used to compare source and target values.
 
 ### Table
-<kbd>![table](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/table.png)</kbd>
+<kbd>![table](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/table.png)</kbd>
 
 ### Pivot Table
-<kbd>![pivot table](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/pivot%20table.png)</kbd>
+<kbd>![pivot table](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pivot%20table.png)</kbd>
 
 ### KPI
-<kbd>![KPI](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/KPI.png)</kbd>
+<kbd>![KPI](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/KPI.png)</kbd>
 
 ### Info-graphic
-<kbd>![info-graph](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/info-graph.png)</kbd>
+<kbd>![info-graph](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info-graph.png)</kbd>
 
 ### Map
 ### Tree Map
-<kbd>![treemap](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/treemap.png)</kbd>
+<kbd>![treemap](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/treemap.png)</kbd>
 >The treemap chart is used for representing hierarchical data in a tree-like structure.
 
 ### Heat Map
-<kbd>![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/heatmap.png)</kbd>
+<kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmap.png)</kbd>
 >Heat Maps are graphical representations of data that utilize color-coded systems
 
 ### Box Plot
 ### Text Object
-<kbd>![Text object](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/textobject.png)</kbd>
+<kbd>![Text object](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/textobject.png)</kbd>
 
 ### Bullet Chart
-<kbd>![bullet](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/bullet.png)</kbd>
+<kbd>![bullet](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.png)</kbd>
 >Bullet charts are used to display performance data.
 
 ### Chord Diagram
-<kbd>![Chord diagram](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/chord.png)</kbd>
+<kbd>![Chord diagram](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chord.png)</kbd>
 >Chord diagram is used to display interrelated data arranged around a circle, and the quantities between each pair of items.
 ### Word Cloud
 
 ### Sankey
-<kbd>![](https://github.com/viz-centric/flair-bi/blob/d3viz_bug/docs/images/Visualization_images/sankey.png)</kbd>
+<kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sankey.png)</kbd>
 >Sankey chart is used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
 
 ### Iframe
