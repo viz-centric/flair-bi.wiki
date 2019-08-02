@@ -511,7 +511,7 @@ In Flair-BI, Line Chart is one type visualization that used to compare changes o
 
 * Click on **Line Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line_chart_click.png)
 
 * when you click on Line charts its open one **empty container**.
 
@@ -621,7 +621,7 @@ In Flair-BI, Combo Chart is one type visualization that use to display different
 
 * Click on **Combo Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/comboclick.png)
 
 * when you click on Combo charts its open one **empty container**.
 
@@ -731,7 +731,7 @@ In Flair-BI, Pie Chart one type visualization that show data comparison.
 
 * Click on **Pie Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
 
 * when you click on  Click on Pie charts its open one **empty container**.
 
@@ -825,7 +825,7 @@ If you want to display additional information like the total of all data values 
 
 * Click on **Doughnut Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/DoughnutClick.png)
 
 * when you click on  Click on Doughnut charts its open one **empty container**.
 
