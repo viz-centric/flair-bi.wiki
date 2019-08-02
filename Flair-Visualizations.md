@@ -1649,8 +1649,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
-INFOGRAPHICS_CHART
-
+##INFOGRAPHICS_CHART 
 
 
 In Flair-BI, Infographic charts is one type visualization used highlight the KPI information.
