@@ -928,7 +928,7 @@ In Flair-BI, Gauge charts is one type visualization used to compare source and t
 
 * Click on **Gauge Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/gaugeClick.png)
 
 * when you click on Gauge charts its open one **empty container**.
 
@@ -1033,7 +1033,7 @@ In Flair-BI, Table Chart is one type visualization that used display data in tab
 
 * Click on **Table Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line_chart_click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/table_click.png)
 
 * when you click on Table charts its open one **empty container**.
 
@@ -1150,7 +1150,7 @@ In Flair-BI,Pivot Table Chart is one type visualization that used display data i
 
 * Click on **Pivot Table Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line_chart_click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pivot%20tableclick.png)
 
 * when you click on Pivot Table its open one **empty container**.
 
@@ -1287,7 +1287,7 @@ In Flair-BI, Treemap Chart one type visualization that representing hierarchical
 
 * Click on **Tree map**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/treemapclick.png)
 
 * when you click on Tree map its open one **empty container**.
 
@@ -1395,7 +1395,7 @@ In Flair-BI, Heatmap Chart one type visualization that use to dsiplay graphical 
 
 * Click on **Heatmap**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmapclick.png)
 
 * when you click on Tree map its open one **empty container**.
 
@@ -1562,7 +1562,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
 * Click on **Scatter plot Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plotclick.png)
 
 * when you click on Scatter plot charts its open one **empty container**.
 
@@ -1669,7 +1669,7 @@ In Flair-BI, Infographic charts is one type visualization used highlight the KPI
 
 * Click on **Infographic Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info-graphclick.png)
 
 * when you Click on Infographic charts its open one **empty container**.
 
@@ -1743,7 +1743,7 @@ In Flair-BI, KPI charts is one type visualization used highlight the KPI informa
 
 * Click on **KPI Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/KPIclick.png)
 
 * when you Click on KPI charts its open one **empty container**.
 
@@ -1814,7 +1814,7 @@ In Flair-BI, Bullet Chart is one type visualization that used to compare you sou
 
 * Click on **Bullet Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line_chart_click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bulletclick.png)
 
 * when you click on Bullet charts its open one **empty container**.
 
@@ -1891,7 +1891,7 @@ In Flair-BI, Sankey Chart is one type visualization that used to display flows a
 
 * Click on **Sankey Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line_chart_click.png)
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sankeyclick.png)
 
 * when you click on Sankey charts its open one **empty container**.
 
