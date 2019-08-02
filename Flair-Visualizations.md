@@ -602,6 +602,83 @@ Two ways to create Visualizations :
 
 ## COMBO_CHART
 
+
+In Flair-BI, Combo Chart is one type visualization that use to display different types of data in one chart. combo chart is combination of bar chart,line chart and area chart.
+
+**When to use Combo Chart**
+
+* Combo chart are used when you want to comparing different types of data in one chart.
+* Combo chart is best if you want to show how one category is effected by another category.
+
+### Create Combo chart in Flair -BI
+
+* Click on the toggle to enable **EDIT** mode.
+  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+
+* You can see all the available visualizations by clicking on the **visualization** icon.
+
+  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+
+* Click on **Combo Chart**.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
+
+* when you click on Combo charts its open one **empty container**.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+
+* Combo Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+
+  
+Two ways to create Visualizations :
+*  using setting option
+*  using drag-drop option
+
+### Steps for setting option
+* Click on **settings** option.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+    
+* Click on **viz-properties** tab to set visualization properties.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+
+* Click on **data-properties** tab to select visualization dimension and measure for charts.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+
+* Combo Chart allow **only one** dimension so select dimension from drop-down. 
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+
+* Combo Chart allow **one or more** measure,select measures from drop-down and property for that.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+
+* Click on save button so you can see visualization in render.
+
+### Steps for drag-drop option
+
+* Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+
+* Click on **dimension** tab to drag-drop dimension for charts.
+ 
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+
+* Click on **measures** tab to drag-drop measures for charts.
+
+     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+
+* Click on **Build** option to build visualization. when you click on build visualization is render.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
 * ### Attributes       
 
 | Type       | Required | Optional |
