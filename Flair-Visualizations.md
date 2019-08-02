@@ -911,6 +911,74 @@ Two ways to create Visualizations :
 
 ## GAUGE_CHART
 
+In Flair-BI, Gauge charts is one type visualization used to compare source and target data.
+
+### When to use Gauge chart
+* If you want compare one measure with anther measure.
+* Highlight the gain for a goal.
+
+### Create Gauge chart in Flair -BI
+
+* Click on the toggle to enable **EDIT** mode.
+  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+
+* You can see all the available visualizations by clicking on the **visualization** icon.
+
+  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+
+* Click on **Gauge Chart**.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
+
+* when you click on  Click on Gauge charts its open one **empty container**.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+
+* Gauge Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+
+  
+Two ways to create Visualizations :
+*  using setting option
+*  using drag-drop option
+
+### Steps for setting option
+* Click on **settings** option.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+    
+* Click on **viz-properties** tab to set visualization properties.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+
+* Click on **data-properties** tab to select visualization dimension and measure for charts.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+
+* Gauge Chart allow **two** measure,select measures from drop-down and property for that.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+
+* Click on save button so you can see visualization in render.
+
+### Steps for drag-drop option
+
+* Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+
+* Click on **measures** tab to drag-drop measures for charts.
+
+     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+
+* Click on **Build** option to build visualization. when you click on build visualization is render.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+
 * ### Attributes       
 
 | Type       | Required | Optional |
