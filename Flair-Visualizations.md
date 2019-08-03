@@ -245,7 +245,7 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
-     https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/horizonalbarchart.gif
+    ![]( https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/horizonalbarchart.gif)
 
 * ### Attributes       
 
@@ -354,7 +354,7 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
-     https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/shorizontal.gif
+    ![]( https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/shorizontal.gif)
   
 * ### Attributes       
 
@@ -465,7 +465,7 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
-    https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sverticalbarchart.gif
+   ![]( https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sverticalbarchart.gif)
 
 
 * ### Attributes       
