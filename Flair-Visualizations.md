@@ -88,7 +88,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
 
-  
+    
 Two ways to create Visualizations :
 *  using setting option
 *  using drag-drop option
@@ -136,7 +136,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
-   
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/verticalbarchart.gif)
+
  ### Attributes       
 
 | Type       | Required | Optional |
@@ -244,7 +245,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
-  
+     https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/horizonalbarchart.gif
+
 * ### Attributes       
 
 | Type       | Required | Optional |
@@ -352,6 +354,7 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
+     https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/shorizontal.gif
   
 * ### Attributes       
 
@@ -462,7 +465,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/dreg-drop.gif)
+    https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sverticalbarchart.gif
+
 
 * ### Attributes       
 
@@ -548,11 +552,11 @@ Two ways to create Visualizations :
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
 
-* Pie Chart allow **only one** dimension so select dimension from drop-down. 
+* Line Chart allow **only one** dimension so select dimension from drop-down. 
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
 
-* Pie Chart allow **one or more** measure,select measures from drop-down and property for that.
+* Line Chart allow **one or more** measure,select measures from drop-down and property for that.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
 
@@ -575,6 +579,8 @@ Two ways to create Visualizations :
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line.gif)
 
 * ### Attributes       
 
@@ -689,6 +695,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/combo.gif)
+
 * ### Attributes       
 
 | Type       | Required | Optional |
@@ -802,6 +810,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pie.gif)
+
 * ### Attributes       
 
 | Type       | Required | Optional |
@@ -877,6 +887,7 @@ Two ways to create Visualizations :
 * Doughnut Chart allow **only one** measure,select measures from drop-down and property for that.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   
 
 * Click on save button so you can see visualization in render.
 
@@ -897,6 +908,8 @@ Two ways to create Visualizations :
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/doughnut.gif)
 
 * ### Attributes       
 
@@ -995,6 +1008,7 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Guage.gif)
 
 * ### Attributes       
 
@@ -1109,6 +1123,8 @@ Two ways to create Visualizations :
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/table.gif)
 
 * ### Attributes       
 
@@ -1228,6 +1244,8 @@ Two ways to create Visualizations :
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pivottable.gif)
 
 * ### Attributes       
 
@@ -1369,6 +1387,7 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/treemap.gif)
 
 * ### Attributes       
 
@@ -1479,6 +1498,8 @@ Two ways to create Visualizations :
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmap.gif)
 
 
 * ### Attributes       
@@ -1650,6 +1671,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/scatter.gif)
+
 * ### Attributes       
 
 | Type       | Required | Optional |
@@ -1757,6 +1780,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info.gif)
+
     <kbd>![info-graph](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info-graph.png)</kbd>
 
 ## KPI_CHART        
@@ -1784,7 +1809,7 @@ In Flair-BI, KPI charts is one type visualization used highlight the KPI informa
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
 
-* Gauge Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
+* KPI Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
 
@@ -1808,7 +1833,7 @@ Two ways to create Visualizations :
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
 
-* KPI Chart allow **one ot two** measure,select measures from drop-down and property for that.
+* KPI Chart allow **one or two** measure,select measures from drop-down and property for that.
 
    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
 
@@ -1827,6 +1852,8 @@ Two ways to create Visualizations :
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/kpi.gif)
 
      <kbd>![KPI](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/KPI.png)</kbd>
 
@@ -1907,6 +1934,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
+     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.gif)
+
     <kbd>![bullet](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.png)</kbd>
 
 ## SANKEY_CHART
@@ -1985,7 +2014,7 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
-
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sankey.gif)
 
 * ### Attributes       
 
