@@ -56,6 +56,8 @@ Following properties use **conditional expressions**
 
 * Click on save button to save condition expression.
 
-### Demo of condition expression 
 
-       ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/condition_expression/conditionexpression.gif)
+### Demo of condition expression
+
+  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/condition_expression/conditionexpression.gif)
+
