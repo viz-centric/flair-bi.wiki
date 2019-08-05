@@ -27,20 +27,31 @@ Following properties use **conditional expressions**
 
 * Select the property for conditional expressions and click on **Set Conditional Expressions** icon.
 
+     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/condition_expression/condtioniconclick.png)
+
 * When you click on **Set Conditional Expressions** icon its open **Colour Expression** popup.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/condition_expression/contionpopup.png)
 
 * **Colour Expression** popup allow to added and remove Conditional.
 
 * Click on **Add Condition** button to added condition.
 
-* When you click on **Add Condition** button its add new row for condition. that row contain three or four option.
-       1 condition-drop-down - possible value [upto, above, below, default]  
-       2 enter value - possible value [any real number]      
-       3 Select colour -  possible value [colour code]
-       4 Icon name(optional) only add when use **icon expression **. enter font awesome me.
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/condition_expression/addcondtion.png)
 
-       see available  [font awesome icon name list ](https://www.w3schools.com/icons/fontawesome_icons_webapp.asp)
+* When you click on **Add Condition** button its add new row for condition. that row contain three or four option.
+
+     * **condition**-drop-down - possible value [upto, above, below, default]
+     * **enter value** - possible value [any real number]
+     * **Select colour** -  possible value [colour code]
+     * **Icon name**(optional) only add when use **icon expression **. enter font awesome me.**
+
+    see available [font awesome icon name list](https://www.w3schools.com/icons/fontawesome_icons_webapp.asp)
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/condition_expression/conditionlist.png)
 
 * If you want to remove any condition then click on **remove** icon. 
+
+     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/condition_expression/remove%20condition.png)
 
 * Click on save button to save condition expression.
