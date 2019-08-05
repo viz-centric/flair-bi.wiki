@@ -63,26 +63,42 @@ For more information, see [Doughnut Char](https://github.com/viz-centric/flair-b
 <kbd>![gauge](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/gauge.png)</kbd>
 >Gauge charts is used to compare source and target values.
 
+For more information, see [Gauge Plot](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#GAUGE_CHART).
+
 ### Table
 <kbd>![table](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/table.png)</kbd>
+
+For more information, see [Table](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#TABLE).
 
 ### Pivot Table
 <kbd>![pivot table](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pivot%20table.png)</kbd>
 
+For more information, see [Pivot Table](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIVOTTABLE).
+
+
 ### KPI
 <kbd>![KPI](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/KPI.png)</kbd>
 
+For more information, see [KPI](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#KPI_CHART).
+
 ### Info-graphic
 <kbd>![info-graph](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info-graph.png)</kbd>
+
+For more information, see [Info-graphic](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#INFOGRAPHICS_CHART).
 
 ### Map
 ### Tree Map
 <kbd>![treemap](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/treemap.png)</kbd>
 >The treemap chart is used for representing hierarchical data in a tree-like structure.
 
+For more information, see [Treemap](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#TREEMAP).
+
 ### Heat Map
 <kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmap.png)</kbd>
 >Heat Maps are graphical representations of data that utilize color-coded systems
+
+For more information, see [Heat Map](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#HEATMAP).
+
 
 ### Box Plot
 ### Text Object
@@ -92,6 +108,9 @@ For more information, see [Doughnut Char](https://github.com/viz-centric/flair-b
 <kbd>![bullet](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.png)</kbd>
 >Bullet charts are used to display performance data.
 
+For more information, see [Bullet Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#BULLET_CHART).
+
+
 ### Chord Diagram
 <kbd>![Chord diagram](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chord.png)</kbd>
 >Chord diagram is used to display interrelated data arranged around a circle, and the quantities between each pair of items.
@@ -100,6 +119,8 @@ For more information, see [Doughnut Char](https://github.com/viz-centric/flair-b
 ### Sankey
 <kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sankey.png)</kbd>
 >Sankey chart is used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
+
+For more information, see [Sankey Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#SANKEY_CHART).
 
 ### Iframe
 ### Date Range
