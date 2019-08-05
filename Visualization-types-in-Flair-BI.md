@@ -17,32 +17,47 @@ For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-
 
 <kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
 
+For more information, see [Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#CLUSTERED_HORIZONTAL_BAR_CHART).
+
 ### Stacked Vertical Bar Chart
 <kbd>![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
+
+For more information, see [Stacked Vertical Bar Char](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#STACKED_VERTICAL_BAR_CHART).
 
 ### Stacked Horizontal Bar Chart
 <kbd>![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)</kbd>
 
+For more information, see [Stacked Horizontal Bar Char](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#STACKED_HORIZONTAL_BAR_CHART).
+
 ### Line Chart
 <kbd>![Line Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line.png)</kbd>
 >Line Chart is used to compare changes over the same period of time for more than one category.
+
+For more information, see [Line Char](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#LINE_CHART).
 
 ### Combo Chart
 <kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/combo.png)</kbd>
 
 >Combo chart combination of bar charts,line chart and area chart.
 
+For more information, see [Combo Char](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#COMBO_CHART).
+
 ### Scatter plot
 <kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
+
+For more information, see [Scatter Plot](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#SCATTER_PLOT_CHART).
 
 ### Pie Chart
 <kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pie.png)</kbd>
 >A pie chart is best used when trying to work out the composition of something
 
+For more information, see [Pie Char](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIE_CHART).
+
 ### Doughnut Chart
 <kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Doughnut.png)</kbd>
 >Doughnut charts are the same as Pie charts. Its show the relationship of parts to a whole.
 
+For more information, see [Doughnut Char](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#DOUGHNUT_CHART).
 
 ### Gauge plot
 <kbd>![gauge](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/gauge.png)</kbd>
