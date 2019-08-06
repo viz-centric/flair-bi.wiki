@@ -11,22 +11,27 @@
      * [Stacked Vertical Bar Chart](#STACKED_VERTICAL_BAR_CHART)     
      * [Stacked Horizontal Bar Chart](#STACKED_HORIZONTAL_BAR_CHART)     
      * [Line Chart](#LINE_CHART)      
-     * [Combo Chart](#COMBO_CHART)       
+     * [Combo Chart](#COMBO_CHART)     
+     * [Scatter Plot Chart](#SCATTER_PLOT_CHART)   
      * [Pie Chart](#PIE_CHART)       
      * [Doughnut Chart](#DOUGHNUT_CHART)       
      * [Gauge Chart](#GAUGE_CHART)       
-     * [Scatter Plot Chart](#SCATTER_PLOT_CHART)       
-     * [InfoGraphics Chart](#INFOGRAPHICS_CHART)       
-     * [KPI Chart](#KPI_CHART)       
-     * [Bullet Chart](#BULLET_CHART)      
-     * [BoxPlot Chart](#BOXPLOT_CHART)  
-     * [Text Object](#TEXT_OBJECT)     
-     * [Sankey Chart](#SANKEY_CHART)       
      * [Table](#TABLE)       
      * [PivotTable](#PIVOTTABLE)    
-     * [Map](#MAP)    
+     * [KPI Chart](#KPI_CHART)       
+     * [InfoGraphics Chart](#INFOGRAPHICS_CHART)       
+     * [Map](#MAP)  
      * [TreeMap](#TREEMAP)    
-     * [HeatMap](#HEATMAP)  
+     * [HeatMap](#HEATMAP)
+     * [BoxPlot Chart](#BOXPLOT_CHART)  
+     * [Text Object](#TEXT_OBJECT)   
+     * [Bullet Chart](#BULLET_CHART)      
+     * [Chord Diagram](#demo)
+     * [Word Cloud](#demo)
+     * [Sankey Chart](#SANKEY_CHART)       
+      
+       
+       
      
 # Introduction
 Data Visualization can be understood as a graphical presentation of data to uncover the underlying information that it holds and allow the users to identify the patterns present in it. By delivering information in a vibrant and interactive structure it facilitates users to make quick decisions based upon their roles. What makes a data visualization even more powerful is its ability to process data in real time allowing immediacy in making a decision. On contrary to batch or event-driven visualization real-time analytics is the state of the art tool for any individual or organisation who must take tactical or operational decisions on the fly.
