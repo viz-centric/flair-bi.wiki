@@ -1610,7 +1610,7 @@ Two ways to create Visualizations :
 		| Number format  | targetNumberFormat   | Possible number formats | Actual        | K,M,B,Actual    |
 									
 	
-## TEXT_OBJECT
+## TEXT OBJECT
 
 In Flair-BI, Text object is one type visualization that use to display text information with formatting.
 
