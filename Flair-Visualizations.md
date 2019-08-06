@@ -4,31 +4,31 @@
 * [Introduction](#Introduction)  
 * [Installation](#Installation)      
 * [Getting Started](#Installation)  
-* [Global Config](#Global_Config)                    
+* [Global Config](#Global-Config)                    
 * [Charts](#Charts)       
-     * [Clustered Vertical Bar Chart](#CLUSTERED_VERTICAL_BAR_CHART)    
-     * [Clustered Horizontal Bar Chart](#CLUSTERED_HORIZONTAL_BAR_CHART)    
-     * [Stacked Vertical Bar Chart](#STACKED_VERTICAL_BAR_CHART)     
-     * [Stacked Horizontal Bar Chart](#STACKED_HORIZONTAL_BAR_CHART)     
-     * [Line Chart](#LINE_CHART)      
-     * [Combo Chart](#COMBO_CHART)     
-     * [Scatter Plot Chart](#SCATTER_PLOT_CHART)   
-     * [Pie Chart](#PIE_CHART)       
-     * [Doughnut Chart](#DOUGHNUT_CHART)       
-     * [Gauge Chart](#GAUGE_CHART)       
+     * [Clustered Vertical Bar Chart](#CLUSTERED-VERTICAL-BAR-CHART)    
+     * [Clustered Horizontal Bar Chart](#CLUSTERED-HORIZONTAL-BAR-CHART)    
+     * [Stacked Vertical Bar Chart](#STACKED-VERTICAL-BAR-CHART)     
+     * [Stacked Horizontal Bar Chart](#STACKED-HORIZONTAL-BAR-CHART)     
+     * [Line Chart](#LINE-CHART)      
+     * [Combo Chart](#COMBO-CHART)     
+     * [Scatter Plot Chart](#SCATTER-PLOT-CHART)   
+     * [Pie Chart](#PIE-CHART)       
+     * [Doughnut Chart](#DOUGHNUT-CHART)       
+     * [Gauge Chart](#GAUGE-CHART)       
      * [Table](#TABLE)       
      * [PivotTable](#PIVOTTABLE)    
-     * [KPI Chart](#KPI_CHART)       
-     * [InfoGraphics Chart](#INFOGRAPHICS_CHART)       
+     * [KPI Chart](#KPI-CHART)       
+     * [InfoGraphics Chart](#INFOGRAPHICS-CHART)       
      * [Map](#MAP)  
      * [TreeMap](#TREEMAP)    
      * [HeatMap](#HEATMAP)
-     * [BoxPlot Chart](#BOXPLOT_CHART)  
-     * [Text Object](#TEXT_OBJECT)   
-     * [Bullet Chart](#BULLET_CHART)      
+     * [BoxPlot Chart](#BOXPLOT-CHART)  
+     * [Text Object](#TEXT-OBJECT)   
+     * [Bullet Chart](#BULLET-CHART)      
      * [Chord Diagram](#demo)
      * [Word Cloud](#demo)
-     * [Sankey Chart](#SANKEY_CHART)       
+     * [Sankey Chart](#SANKEY-CHART)       
       
        
        
@@ -51,7 +51,7 @@ npm install flair-visualizations
 bower install flair-visualizations
 ```
 
-# Global_Config
+# Global Config
 * ### Body Properties (These are common for all visualizations)
       
 | Property Name     | Config Property Name  | Description                                       | Default Value | Possible Values      |
@@ -68,7 +68,7 @@ bower install flair-visualizations
 | Stacked           | stacked              | Boolean that says if chart is stacked             | TRUE          | True|False            |        
 # Charts    
 
-## CLUSTERED_VERTICAL_BAR_CHART
+## CLUSTERED VERTICAL BAR CHART
 In Flair-BI, Clustered Vertical Bar Chart one type visualization that display the data from the same category into a cluster.
 
 Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
@@ -177,7 +177,7 @@ Two ways to create Visualizations :
         
      <kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>        
 
-## CLUSTERED_HORIZONTAL_BAR_CHART
+## CLUSTERED HORIZONTAL BAR CHART
 
 In Flair-BI, Clustered horizontal Bar Chart one type visualization that display the data from the same category into a cluster.
 
@@ -287,7 +287,7 @@ Two ways to create Visualizations :
         
        <kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
 
-## STACKED_HORIZONTAL_BAR_CHART
+## STACKED HORIZONTAL BAR CHART
 
 In Flair-BI, Stacked horizontal Bar Chart one type visualization that display the data from the same category into a cluster.
 
@@ -397,7 +397,7 @@ Two ways to create Visualizations :
        <kbd>![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)</kbd>
         
 
-## STACKED_VERTICAL_BAR_CHART
+## STACKED VERTICAL BAR CHART
 
 
 In Flair-BI, Stacked Vertical Bar Chart one type visualization that display the data from the same category into a cluster.
@@ -509,7 +509,7 @@ Two ways to create Visualizations :
         
        <kbd>![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
 
-## LINE_CHART
+## LINE CHART
 
 
 In Flair-BI, Line Chart is one type visualization that used to compare changes over the same period of time for more than one category.
@@ -628,7 +628,7 @@ Two ways to create Visualizations :
 
         <kbd>![Line Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line.png)</kbd>
 
-## COMBO_CHART
+## COMBO CHART
 
 
 In Flair-BI, Combo Chart is one type visualization that use to display different types of data in one chart. combo chart is combination of bar chart,line chart and area chart.
@@ -745,7 +745,7 @@ Two ways to create Visualizations :
 
      <kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/combo.png)</kbd>
 
-## PIE_CHART
+## PIE CHART
 
 In Flair-BI, Pie Chart one type visualization that show data comparison.
 
@@ -845,7 +845,7 @@ Two ways to create Visualizations :
      <kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pie.png)</kbd>   
 
      
-## DOUGHNUT_CHART
+## DOUGHNUT CHART
 
 In Flair-BI, Doughnut Chart one type visualization that use to show data comparison. doughnut chart is a variant of the pie chart.
 
@@ -955,7 +955,7 @@ Two ways to create Visualizations :
         <kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Doughnut.png)</kbd>
 
 
-## GAUGE_CHART
+## GAUGE CHART
 
 In Flair-BI, Gauge charts is one type visualization used to compare source and target data.
 
@@ -1557,7 +1557,7 @@ Two ways to create Visualizations :
        <kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmap.png)</kbd>
 
 			
-## BOXPLOT_CHART
+## BOXPLOT CHART
 
 * ### Attributes       
 
@@ -1578,7 +1578,7 @@ Two ways to create Visualizations :
 		|------------------|----------------------|-------------------------|---------------|-----------------|
 		| Display colour   | displayColor         | An display colour | null        |     |
 
-## BOXPLOT_CHART
+## BOXPLOT CHART
 
 * ### Attributes       
 
@@ -1679,7 +1679,7 @@ Two ways to create Visualizations :
 
   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/textobject.gif)
 
-## SCATTER_PLOT_CHART
+## SCATTER PLOT CHART
 
 In Flair-BI, Scatter plot Chart one type visualization that display relationship between two measure.
 
@@ -1793,7 +1793,7 @@ Two ways to create Visualizations :
      <kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
 
 
-## INFOGRAPHICS_CHART 
+## INFOGRAPHICS CHART 
 
 
 In Flair-BI, Infographic charts is one type visualization used highlight the KPI information.
@@ -1872,7 +1872,7 @@ Two ways to create Visualizations :
 
 <kbd>![info-graph](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info-graph.png)</kbd>
 
-## KPI_CHART        
+## KPI CHART        
 
 In Flair-BI, KPI charts is one type visualization used highlight the KPI information.
 
@@ -1946,7 +1946,7 @@ Two ways to create Visualizations :
 
 <kbd>![KPI](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/KPI.png)</kbd>
 
-## BULLET_CHART
+## BULLET CHART
 
 In Flair-BI, Bullet Chart is one type visualization that used to compare you source value with target value for multiple entity in single category.
 
@@ -2028,7 +2028,7 @@ Two ways to create Visualizations :
 
 <kbd>![bullet](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.png)</kbd>
 
-## SANKEY_CHART
+## SANKEY CHART
 
 In Flair-BI, Sankey Chart is one type visualization that used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
 
