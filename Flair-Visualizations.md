@@ -19,7 +19,8 @@
      * [InfoGraphics Chart](#INFOGRAPHICS_CHART)       
      * [KPI Chart](#KPI_CHART)       
      * [Bullet Chart](#BULLET_CHART)      
-     * [BoxPlot Chart](#BOXPLOT_CHART)       
+     * [BoxPlot Chart](#BOXPLOT_CHART)  
+     * [Text Object](#TEXT_OBJECT)     
      * [Sankey Chart](#SANKEY_CHART)       
      * [Table](#TABLE)       
      * [PivotTable](#PIVOTTABLE)    
@@ -168,6 +169,8 @@ Two ways to create Visualizations :
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
 
+### Clustered Vertical Bar Chart
+
        <kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>        
 
 ## CLUSTERED_HORIZONTAL_BAR_CHART
@@ -277,6 +280,8 @@ Two ways to create Visualizations :
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
 
+### Clustered horizontal Bar Chart
+
         <kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
 
 ## STACKED_HORIZONTAL_BAR_CHART
@@ -385,6 +390,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
 
+### Demo for Stacked horizontal Bar Chart
 
         <kbd>![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)</kbd>
         
@@ -497,6 +503,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
+### Demo for Stacked Vertical Bar Chart
 
         <kbd>![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
 
@@ -614,6 +621,8 @@ Two ways to create Visualizations :
         | Line Type             | lineType              | Types of line charts                              | Line          | Area/Line                                                              |
 
 
+### Demo for Line Chart
+
         <kbd>![Line Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line.png)</kbd>
 
 ## COMBO_CHART
@@ -729,6 +738,7 @@ Two ways to create Visualizations :
         | Line Type             | lineType              | Types of line charts                              | Line          | Area/Line                                                              |
         | Combo chart type      | comboChartType        | line or bar                                       | Bar          | Bar/Line                                                               |
 
+### Demo for Combo Chart
 
           <kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/combo.png)</kbd>
 
@@ -827,6 +837,8 @@ Two ways to create Visualizations :
         | Value as Arc   | valueAsArc           | Boolean that says value on the segment should be in arc or not | TRUE           | true/false             |
         | Value position | valuePosition        | Position of value outside or inside pie segment                | Border          | Border/Outside         |
         
+### Demo for Pie Chart
+
            <kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pie.png)</kbd>   
 
      
@@ -935,7 +947,9 @@ Two ways to create Visualizations :
         | Font weight   | fontWeight           | Weight of fonts              | Normal          |    Normal/Bold/100-900             |
         | Text colour   | fontColor            | The text colour              | #617c8c       |                 |
         | Font size     | fontSize             | Size of fonts                | 9             |                 |
-        
+       
+### Demo for Doughnut Chart
+ 
         <kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Doughnut.png)</kbd>
 
 
@@ -1042,6 +1056,7 @@ Two ways to create Visualizations :
         | Display colour        | displayColor         | An display colour                          | null          |                 |
         | Enable Gradient Color | isGradient           | Enable Gradient Color for Source Measure   | FALSE         | True|False      |
 
+### Demo for Gauge Chart
 
          <kbd>![gauge](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/gauge.png)</kbd>
 
@@ -1163,6 +1178,7 @@ Two ways to create Visualizations :
 		| Icon position          | iconPositionForMeasure        | An icon position for Measure                       | Center                 | Center/Left/Right       |
 		| Number format          | numberFormatForMeasure        | Possible number formats for Measure                | Actual                 | K,M,B,Actual            |
 
+### Demo for Table Chart
 
        <kbd>![table](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/table.png)</kbd>		
 		
@@ -1287,6 +1303,7 @@ Two ways to create Visualizations :
 		| Icon Font weight       | iconFontWeight                | Weight of icon fonts                               | Normal                 | Normal/Bold/100-900     |
 		| Icon colour            | iconColor                     | An Icon colour                                     | null                   |                         |
 
+### Demo for Pivot Table Chart
 
       <kbd>![pivot table](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pivot%20table.png)</kbd>
 		
@@ -1417,7 +1434,9 @@ Two ways to create Visualizations :
 		| Number format   | numberFormat         | Possible number formats         | Actual        | K,M,B,Actual            |
 		| Text colour     | valueTextColour      | The text colour                 | #617c8c       |                         |
 		| Color Pattern   | colorPattern         | Color pattern to vizualizations | null          | Single/Gradient/Unique  |
-		
+
+### Demo for Treemap Chart
+
      <kbd>![treemap](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/treemap.png)</kbd>
 
 
@@ -1535,6 +1554,8 @@ Two ways to create Visualizations :
 		| Icon position    | iconPositionForMeasure | An icon position for Measure  | Center        | Center/Left/Right       |
 		| Icon Font weight | iconFontWeight         | Weight of icon fonts          | Normal        | Normal/Bold/100-900     |
 		| Icon colour      | iconColor              | An Icon colour                | null          |                         |
+
+### Demo of heatmap
 		
        <kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmap.png)</kbd>
 
@@ -1592,6 +1613,75 @@ Two ways to create Visualizations :
 		| Number format  | targetNumberFormat   | Possible number formats | Actual        | K,M,B,Actual    |
 									
 	
+## TEXT_OBJECT
+
+In Flair-BI, Text object is one type visualization that use to display text information with formatting.
+
+### Create Text object in Flair -BI
+
+* Click on the toggle to enable **EDIT** mode.
+  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+
+* You can see all the available visualizations by clicking on the **visualization** icon.
+
+  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+
+* Click on **Text object**.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plotclick.png)
+
+* when you click on text object its open one **empty container**.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+
+* Text object container has some options like **tools, live, refresh** etc... click on **tools option**. 
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+
+  
+Two ways to create Visualizations :
+*  using setting option
+*  using drag-drop option
+
+### Steps for setting option
+* Click on **settings** option.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+
+* when you click on settings option its open settings right side setting penal that allow to select **measure** for charts and set property of charts.
+    
+* Click on **viz-properties** tab to set visualization properties.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+
+* Click on **data-properties** tab to select visualization dimension and measure for charts.
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+
+* Text object allow **one or more** measures so select dimension from drop-down. 
+
+   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+
+* Click on save button so you can see visualization in render.
+
+### Steps for drag-drop option
+
+* Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+
+* Click on **measures** tab to drag-drop measures for charts.
+
+     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+
+* Click on **Build** option to build visualization. when you click on build visualization is render.
+
+    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+
+### Demo of Text object
+
+  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/textobject.gif)
+
 ## SCATTER_PLOT_CHART
 
 In Flair-BI, Scatter plot Chart one type visualization that display relationship between two measure.
@@ -1702,6 +1792,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
+### Demo for Scatter plot Chart
 
      <kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
 
@@ -1782,6 +1873,8 @@ Two ways to create Visualizations :
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info.gif)
 
+### Demo for Infographic
+
     <kbd>![info-graph](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info-graph.png)</kbd>
 
 ## KPI_CHART        
@@ -1854,6 +1947,8 @@ Two ways to create Visualizations :
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/kpi.gif)
+
+### Demo for KPI
 
      <kbd>![KPI](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/KPI.png)</kbd>
 
@@ -1935,6 +2030,8 @@ Two ways to create Visualizations :
     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
 
      ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.gif)
+
+### Demo for Bullet chart
 
     <kbd>![bullet](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.png)</kbd>
 
@@ -2040,5 +2137,6 @@ Two ways to create Visualizations :
 		| Display colour | displayColor         | An display colour               | null          |                        |
 		| Border colour  | borderColor          | An border colour                | null          |                        |
 	
+### Demo for sankey chart
 
      <kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sankey.png)</kbd>
