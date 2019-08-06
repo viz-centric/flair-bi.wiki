@@ -26,7 +26,7 @@
      * [BoxPlot Chart](#BOXPLOT-CHART)  
      * [Text Object](#TEXT-OBJECT)   
      * [Bullet Chart](#BULLET-CHART)      
-     * [Chord Diagram](#demo)
+     * [Chord Diagram](#CHORD-DIAGRAM)
      * [Word Cloud](#demo)
      * [Sankey Chart](#SANKEY-CHART)       
       
@@ -1625,7 +1625,7 @@ In Flair-BI, Text object is one type visualization that use to display text info
 
 * Click on **Text object**.
 
-   ![](./images/Visualization_images/Scatter%20plotclick.png)
+   ![](./images/Visualization_images/textobjectclick.png)
 
 * when you click on text object its open one **empty container**.
 
@@ -2028,13 +2028,84 @@ Two ways to create Visualizations :
 
 <kbd>![bullet](./images/Visualization_images/bullet.png)</kbd>
 
-## SANKEY CHART
+## CHORD DIAGRAM
 
-In Flair-BI, Sankey Chart is one type visualization that used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
+In Flair-BI, chord diagram is one type visualization that used to display interrelationships between entities.
 
-**When to use Sankey Chart**
+**When to use Chord diagram** 
 
-* Show relations between two dimension. how one category is related with anther category.   
+* Chord Diagrams is best when you want to compare similarities within a data.
+
+### Create Chord Diagrams in Flair -BI
+
+* Click on the toggle to enable **EDIT** mode.
+  ![enable edit](./images/Visualization_images/enable_edit.png)
+
+* You can see all the available visualizations by clicking on the **visualization** icon.
+
+  ![](./images/Visualization_images/viz_click.png)
+
+* Click on **Chord Diagrams**.
+
+   ![](./images/Visualization_images/chordclick.png)
+
+* when you click on Chord Diagrams its open one **empty container**.
+
+   ![](./images/Visualization_images/chart_empty_container.png)
+
+* Chord Diagrams container has some options like **tools, live, refresh** etc... click on **tools option**. 
+
+    ![](./images/Visualization_images/tool_click.png)
+  
+Two ways to create Visualizations :
+*  using setting option
+*  using drag-drop option
+
+### Steps for setting option
+* Click on **settings** option.
+
+    ![](./images/Visualization_images/setting_click.png)
+
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+    
+* Click on **viz-properties** tab to set visualization properties.
+
+   ![](./images/Visualization_images/viz_property_click.png)
+
+* Click on **data-properties** tab to select visualization dimension and measure for charts.
+
+   ![](./images/Visualization_images/data_property_click.png)
+
+* Chord Diagrams allow **two** dimension so select dimension from drop-down. 
+
+   ![](./images/Visualization_images/add_dimension_click.png)
+
+* Chord Diagrams allow **one** measure,select measures from drop-down and property for that.
+
+   ![](./images/Visualization_images/add_measure_click.png)
+
+* Click on save button so you can see visualization in render.
+
+### Steps for drag-drop option
+
+* Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
+
+    ![](./images/Visualization_images/flip_click.png)
+
+* Click on **dimension** tab to drag-drop dimension for charts.
+ 
+    ![](./images/Visualization_images/add_dimension_click1.png)
+
+* Click on **measures** tab to drag-drop measures for charts.
+
+     ![](./images/Visualization_images/add_measure_click1.png)
+
+* Click on **Build** option to build visualization. when you click on build visualization is render.
+
+    ![](./images/Visualization_images/build_click.png)
+
+### Demo for Chord Diagrams
+![](./images/Visualization_images/chorddiagram.gif) 
 
 ### Create Sankey chart in Flair -BI
 
