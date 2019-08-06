@@ -76,23 +76,23 @@ Open Flair BI application and create one data-set after that using that data-set
 ### Create Clustered Vertical Bar Chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Clustered Vertical Bar Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
+   ![](./images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
 
 * when you click on Clustered Vertical bar charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Clustered Vertical Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
     
 Two ways to create Visualizations :
@@ -102,25 +102,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Clustered Vertical Bar Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Clustered Vertical Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -128,23 +128,23 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo of Clustered Vertical Bar Chart
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/verticalbarchart.gif)
+   ![](./images/Visualization_images/verticalbarchart.gif)
 
  ### Attributes       
 
@@ -175,7 +175,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
-     <kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>        
+     <kbd>![Clustered Horizontal Bar Chart](./images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>        
 
 ## CLUSTERED HORIZONTAL BAR CHART
 
@@ -186,23 +186,23 @@ Open Flair BI application and create one data-set after that using that data-set
 ### Create Clustered horizontal Bar Chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Clustered horizontal Bar Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart_click.png)
+   ![](./images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart_click.png)
 
 * when you click on Clustered horizontal bar charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Clustered horizontal Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -212,25 +212,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Clustered horizontal Bar Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Clustered horizontal Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -238,23 +238,23 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Clustered horizontal Bar Chart
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/horizonalbarchart.gif)
+   ![](./images/Visualization_images/horizonalbarchart.gif)
 
 * ### Attributes       
 
@@ -285,7 +285,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
-       <kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
+       <kbd>![Clustered Horizontal Bar Chart](./images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
 
 ## STACKED HORIZONTAL BAR CHART
 
@@ -296,23 +296,23 @@ Open Flair BI application and create one data-set after that using that data-set
 ### Create Stacked horizontal Bar Chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Stacked horizontal Bar Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart_click.png)
+   ![](./images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart_click.png)
 
 * when you click on Stacked horizontal bar charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Stacked horizontal Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -322,25 +322,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Stacked horizontal Bar Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Stacked horizontal Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -348,22 +348,22 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Stacked horizontal Bar Chart
-![]( https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/shorizontal.gif)
+![]( ./images/Visualization_images/shorizontal.gif)
   
 * ### Attributes       
 
@@ -394,7 +394,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
 
-       <kbd>![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)</kbd>
+       <kbd>![/Stacked Horizontal Bar Chart.](./images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)</kbd>
         
 
 ## STACKED VERTICAL BAR CHART
@@ -407,23 +407,23 @@ Open Flair BI application and create one data-set after that using that data-set
 ### Create Stacked Vertical Bar Chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Stacked Vertical Bar Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
+   ![](./images/Visualization_images/Stacked%20Vertical%20Bar%20Chart_click.png)
 
 * when you click on Stacked Vertical bar charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Stacked Vertical Bar Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -433,25 +433,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Stacked Vertical Bar Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Stacked Vertical Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -459,23 +459,23 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Stacked Vertical Bar Chart
 
-   ![]( https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sverticalbarchart.gif)
+   ![]( ./images/Visualization_images/sverticalbarchart.gif)
 
 
 * ### Attributes       
@@ -507,7 +507,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
-       <kbd>![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
+       <kbd>![Stacked  Vertical Bar Chart](./images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
 
 ## LINE CHART
 
@@ -523,23 +523,23 @@ In Flair-BI, Line Chart is one type visualization that used to compare changes o
 ### Create Line chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Line Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line_chart_click.png)
+   ![](./images/Visualization_images/line_chart_click.png)
 
 * when you click on Line charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Line Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -549,25 +549,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Line Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Line Chart allow **one or more** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -575,23 +575,23 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Line Chart
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line.gif)
+   ![](./images/Visualization_images/line.gif)
 
 
 * ### Attributes       
@@ -626,7 +626,7 @@ Two ways to create Visualizations :
         | Line Type             | lineType              | Types of line charts                              | Line          | Area/Line                                                              |
 
 
-        <kbd>![Line Chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/line.png)</kbd>
+        <kbd>![Line Chart](./images/Visualization_images/line.png)</kbd>
 
 ## COMBO CHART
 
@@ -641,23 +641,23 @@ In Flair-BI, Combo Chart is one type visualization that use to display different
 ### Create Combo chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Combo Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/comboclick.png)
+   ![](./images/Visualization_images/comboclick.png)
 
 * when you click on Combo charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Combo Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -667,25 +667,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Combo Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Combo Chart allow **one or more** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -693,23 +693,23 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Combo Chart
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/combo.gif)
+   ![](./images/Visualization_images/combo.gif)
 
 * ### Attributes       
 
@@ -743,7 +743,7 @@ Two ways to create Visualizations :
         | Line Type             | lineType              | Types of line charts                              | Line          | Area/Line                                                              |
         | Combo chart type      | comboChartType        | line or bar                                       | Bar          | Bar/Line                                                               |
 
-     <kbd>![Combo chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/combo.png)</kbd>
+     <kbd>![Combo chart](./images/Visualization_images/combo.png)</kbd>
 
 ## PIE CHART
 
@@ -757,23 +757,23 @@ In Flair-BI, Pie Chart one type visualization that show data comparison.
 ### Create Pie chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Pie Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pieclick.png)
+   ![](./images/Visualization_images/pieclick.png)
 
 * when you click on Pie charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Pie Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -783,25 +783,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Pie Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Pie Chart allow **only one** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -809,23 +809,23 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Pie Chart
 
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pie.gif)
+![](./images/Visualization_images/pie.gif)
 
 * ### Attributes       
 
@@ -842,7 +842,7 @@ Two ways to create Visualizations :
         | Value as Arc   | valueAsArc           | Boolean that says value on the segment should be in arc or not | TRUE           | true/false             |
         | Value position | valuePosition        | Position of value outside or inside pie segment                | Border          | Border/Outside         |
         
-     <kbd>![pie chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pie.png)</kbd>   
+     <kbd>![pie chart](./images/Visualization_images/pie.png)</kbd>   
 
      
 ## DOUGHNUT CHART
@@ -857,23 +857,23 @@ If you want to display additional information like the total of all data values 
 ### Create Doughnut chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Doughnut Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/DoughnutClick.png)
+   ![](./images/Visualization_images/DoughnutClick.png)
 
 * when you click on Doughnut charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Doughnut Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -883,25 +883,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Doughnut Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Doughnut Chart allow **only one** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
    
 
 * Click on save button so you can see visualization in render.
@@ -910,22 +910,22 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Doughnut Chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/doughnut.gif)
+![](./images/Visualization_images/doughnut.gif)
 
 * ### Attributes       
 
@@ -952,7 +952,7 @@ Two ways to create Visualizations :
         | Text colour   | fontColor            | The text colour              | #617c8c       |                 |
         | Font size     | fontSize             | Size of fonts                | 9             |                 |
        
-        <kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Doughnut.png)</kbd>
+        <kbd>![Doughnut chart](./images/Visualization_images/Doughnut.png)</kbd>
 
 
 ## GAUGE CHART
@@ -966,23 +966,23 @@ In Flair-BI, Gauge charts is one type visualization used to compare source and t
 ### Create Gauge chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Gauge Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/gaugeClick.png)
+   ![](./images/Visualization_images/gaugeClick.png)
 
 * when you click on Gauge charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Gauge Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -992,21 +992,21 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Gauge Chart allow **two** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1014,18 +1014,18 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Gauge Chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Guage.gif)
+![](./images/Visualization_images/Guage.gif)
 
 * ### Attributes       
 
@@ -1059,7 +1059,7 @@ Two ways to create Visualizations :
         | Display colour        | displayColor         | An display colour                          | null          |                 |
         | Enable Gradient Color | isGradient           | Enable Gradient Color for Source Measure   | FALSE         | True|False      |
 
-         <kbd>![gauge](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/gauge.png)</kbd>
+         <kbd>![gauge](./images/Visualization_images/gauge.png)</kbd>
 
 ## TABLE
 
@@ -1074,23 +1074,23 @@ In Flair-BI, Table Chart is one type visualization that used display data in tab
 ### Create Table chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Table Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/table_click.png)
+   ![](./images/Visualization_images/table_click.png)
 
 * when you click on Table charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Table Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -1100,25 +1100,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Table Chart allow **one or more** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Table Chart allow **one or more** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1126,22 +1126,22 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Table chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/table.gif)
+![](./images/Visualization_images/table.gif)
 
 * ### Attributes       
 
@@ -1180,7 +1180,7 @@ Two ways to create Visualizations :
 		| Icon position          | iconPositionForMeasure        | An icon position for Measure                       | Center                 | Center/Left/Right       |
 		| Number format          | numberFormatForMeasure        | Possible number formats for Measure                | Actual                 | K,M,B,Actual            |
 
-       <kbd>![table](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/table.png)</kbd>		
+       <kbd>![table](./images/Visualization_images/table.png)</kbd>		
 		
 ## PIVOTTABLE
 
@@ -1195,23 +1195,23 @@ In Flair-BI,Pivot Table Chart is one type visualization that used display data i
 ### Create Pivot Table chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Pivot Table Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pivot%20tableclick.png)
+   ![](./images/Visualization_images/pivot%20tableclick.png)
 
 * when you click on Pivot Table its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Pivot Table container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -1221,25 +1221,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Pivot Table Chart allow **one or more** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Pivot Table Chart allow **one or more** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1247,22 +1247,22 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for pivot table chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pivottable.gif)
+![](./images/Visualization_images/pivottable.gif)
 
 * ### Attributes       
 
@@ -1304,7 +1304,7 @@ Two ways to create Visualizations :
 		| Icon Font weight       | iconFontWeight                | Weight of icon fonts                               | Normal                 | Normal/Bold/100-900     |
 		| Icon colour            | iconColor                     | An Icon colour                                     | null                   |                         |
 
-      <kbd>![pivot table](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/pivot%20table.png)</kbd>
+      <kbd>![pivot table](./images/Visualization_images/pivot%20table.png)</kbd>
 		
 ## MAP
 
@@ -1337,23 +1337,23 @@ In Flair-BI, Treemap Chart one type visualization that representing hierarchical
 ### Create Treemap in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Tree map**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/treemapclick.png)
+   ![](./images/Visualization_images/treemapclick.png)
 
 * when you click on Tree map its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Tree map container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -1363,25 +1363,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Tree map allow **one or two** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Tree map allow **only one** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1389,22 +1389,22 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for treemap chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/treemap.gif)
+![](./images/Visualization_images/treemap.gif)
 
 * ### Attributes       
 
@@ -1435,7 +1435,7 @@ Two ways to create Visualizations :
 		| Text colour     | valueTextColour      | The text colour                 | #617c8c       |                         |
 		| Color Pattern   | colorPattern         | Color pattern to vizualizations | null          | Single/Gradient/Unique  |
 
-     <kbd>![treemap](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/treemap.png)</kbd>
+     <kbd>![treemap](./images/Visualization_images/treemap.png)</kbd>
 
 
 ## HEATMAP
@@ -1450,23 +1450,23 @@ In Flair-BI, Heatmap Chart one type visualization that use to dsiplay graphical 
 ### Create Heatmap in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Heatmap**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmapclick.png)
+   ![](./images/Visualization_images/heatmapclick.png)
 
 * when you click on Tree map its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Heatmap container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -1476,25 +1476,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Heatmap allow **one or two** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Heatmap allow **one or more** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1502,22 +1502,22 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for heatmap chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmap.gif)
+![](./images/Visualization_images/heatmap.gif)
 
 
 * ### Attributes       
@@ -1554,7 +1554,7 @@ Two ways to create Visualizations :
 		| Icon Font weight | iconFontWeight         | Weight of icon fonts          | Normal        | Normal/Bold/100-900     |
 		| Icon colour      | iconColor              | An Icon colour                | null          |                         |
 
-       <kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/heatmap.png)</kbd>
+       <kbd>![](./images/Visualization_images/heatmap.png)</kbd>
 
 			
 ## BOXPLOT CHART
@@ -1617,23 +1617,23 @@ In Flair-BI, Text object is one type visualization that use to display text info
 ### Create Text object in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Text object**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plotclick.png)
+   ![](./images/Visualization_images/Scatter%20plotclick.png)
 
 * when you click on text object its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Text object container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -1643,21 +1643,21 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Text object allow **one or more** measures so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1665,19 +1665,19 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo of Text object
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/textobject.gif)
+  ![](./images/Visualization_images/textobject.gif)
 
 ## SCATTER PLOT CHART
 
@@ -1692,23 +1692,23 @@ Open Flair BI application and create one data-set after that using that data-set
 ### Create Scatter plot Chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Scatter plot Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plotclick.png)
+   ![](./images/Visualization_images/Scatter%20plotclick.png)
 
 * when you click on Scatter plot charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Scatter plot Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -1718,25 +1718,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Scatter plot Chart allow **two** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Scatter plot Chart allow to select **three**,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1744,22 +1744,22 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Scatter plot Chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/scatter.gif)
+![](./images/Visualization_images/scatter.gif)
 
 * ### Attributes       
 
@@ -1790,7 +1790,7 @@ Two ways to create Visualizations :
         | Border colour     | borderColor           | An border colour                                  | null          |                       |
         | Font size         | fontSize              | Size of fonts                                     | 9             |                       |
         
-     <kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
+     <kbd>![Scatter plot](./images/Visualization_images/Scatter%20plot.png)</kbd>
 
 
 ## INFOGRAPHICS CHART 
@@ -1805,23 +1805,23 @@ In Flair-BI, Infographic charts is one type visualization used highlight the KPI
 ### Create Infographic chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Infographic Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info-graphclick.png)
+   ![](./images/Visualization_images/info-graphclick.png)
 
 * when you Click on Infographic charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Gauge Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -1831,25 +1831,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Infographic Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Infographic Chart allow **only one** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1857,20 +1857,20 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Infographic
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info.gif)
+![](./images/Visualization_images/info.gif)
 
-<kbd>![info-graph](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/info-graph.png)</kbd>
+<kbd>![info-graph](./images/Visualization_images/info-graph.png)</kbd>
 
 ## KPI CHART        
 
@@ -1883,23 +1883,23 @@ In Flair-BI, KPI charts is one type visualization used highlight the KPI informa
 ### Create KPI chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **KPI Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/KPIclick.png)
+   ![](./images/Visualization_images/KPIclick.png)
 
 * when you Click on KPI charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * KPI Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
@@ -1909,21 +1909,21 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * KPI Chart allow **one or two** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -1931,20 +1931,20 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for KPI
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/kpi.gif)
+![](./images/Visualization_images/kpi.gif)
 
-<kbd>![KPI](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/KPI.png)</kbd>
+<kbd>![KPI](./images/Visualization_images/KPI.png)</kbd>
 
 ## BULLET CHART
 
@@ -1958,23 +1958,23 @@ In Flair-BI, Bullet Chart is one type visualization that used to compare you sou
 ### Create Bullet chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Bullet Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bulletclick.png)
+   ![](./images/Visualization_images/bulletclick.png)
 
 * when you click on Bullet charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Bullet Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
   
 Two ways to create Visualizations :
 *  using setting option
@@ -1983,25 +1983,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Bullet Chart allow **only one** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Bullet Chart allow **two** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -2009,24 +2009,24 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for Bullet chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.gif)
+![](./images/Visualization_images/bullet.gif)
 
-<kbd>![bullet](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/bullet.png)</kbd>
+<kbd>![bullet](./images/Visualization_images/bullet.png)</kbd>
 
 ## SANKEY CHART
 
@@ -2039,23 +2039,23 @@ In Flair-BI, Sankey Chart is one type visualization that used to display flows a
 ### Create Sankey chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
-  ![enable edit](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/enable_edit.png)
+  ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * You can see all the available visualizations by clicking on the **visualization** icon.
 
-  ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_click.png)
+  ![](./images/Visualization_images/viz_click.png)
 
 * Click on **Sankey Chart**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sankeyclick.png)
+   ![](./images/Visualization_images/sankeyclick.png)
 
 * when you click on Sankey charts its open one **empty container**.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/chart_empty_container.png)
+   ![](./images/Visualization_images/chart_empty_container.png)
 
 * Sankey Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/tool_click.png)
+    ![](./images/Visualization_images/tool_click.png)
   
 Two ways to create Visualizations :
 *  using setting option
@@ -2064,25 +2064,25 @@ Two ways to create Visualizations :
 ### Steps for setting option
 * Click on **settings** option.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/setting_click.png)
+    ![](./images/Visualization_images/setting_click.png)
 
 * when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/viz_property_click.png)
+   ![](./images/Visualization_images/viz_property_click.png)
 
 * Click on **data-properties** tab to select visualization dimension and measure for charts.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/data_property_click.png)
+   ![](./images/Visualization_images/data_property_click.png)
 
 * Sankey Chart allow **two** dimension so select dimension from drop-down. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click.png)
+   ![](./images/Visualization_images/add_dimension_click.png)
 
 * Sankey Chart allow **one** measure,select measures from drop-down and property for that.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click.png)
+   ![](./images/Visualization_images/add_measure_click.png)
 
 * Click on save button so you can see visualization in render.
 
@@ -2090,22 +2090,22 @@ Two ways to create Visualizations :
 
 * Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/flip_click.png)
+    ![](./images/Visualization_images/flip_click.png)
 
 * Click on **dimension** tab to drag-drop dimension for charts.
  
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_dimension_click1.png)
+    ![](./images/Visualization_images/add_dimension_click1.png)
 
 * Click on **measures** tab to drag-drop measures for charts.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/add_measure_click1.png)
+     ![](./images/Visualization_images/add_measure_click1.png)
 
 * Click on **Build** option to build visualization. when you click on build visualization is render.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/build_click.png)
+    ![](./images/Visualization_images/build_click.png)
 
 ### Demo for sankey chart
-![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sankey.gif)
+![](./images/Visualization_images/sankey.gif)
 
 * ### Attributes       
 
@@ -2131,4 +2131,4 @@ Two ways to create Visualizations :
 		| Display colour | displayColor         | An display colour               | null          |                        |
 		| Border colour  | borderColor          | An border colour                | null          |                        |
 	
-     <kbd>![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/Visualization_images/sankey.png)</kbd>
+     <kbd>![](./images/Visualization_images/sankey.png)</kbd>

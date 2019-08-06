@@ -8,15 +8,15 @@ Bookmarks in **Flair BI** let you save specific selection states to which they w
 - Make a selection in the dashboard worksheet
 - Click on the (icon) in the build canvas toolbar. 
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/bookmarkclick.png)
+   ![](./images/bookmarks/bookmarkclick.png)
 
 - A popup window opens enter the name of the bookmark. 
     
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/addbookmark.png)
+    ![](./images/bookmarks/addbookmark.png)
 
 - When you click on save button your bookmark is save.
 
-     ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/addbookmark.gif)
+     ![](./images/bookmarks/addbookmark.gif)
 
 ##  Applying a Bookmark
 
@@ -24,11 +24,11 @@ Bookmarks in **Flair BI** let you save specific selection states to which they w
 
 * Click on **Bookmark widget** from home page.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/bookmarkiconclick.png)
+    ![](./images/bookmarks/bookmarkiconclick.png)
 
 * When you click on Bookmark widget its display **list of created bookmarks**.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/applybookmarkformlist.png) 
+    ![](./images/bookmarks/applybookmarkformlist.png) 
 
 * Select bookmark from list you want to apply then click on build button for **Action** column.
 
@@ -38,11 +38,11 @@ Bookmarks in **Flair BI** let you save specific selection states to which they w
 
 * click on **Recently accessed Bookmarks** or **Recently created Bookmarks** from **Recently Created** section in home page.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/bookmarkadded.png)
+    ![](./images/bookmarks/bookmarkadded.png)
 
 * When you click on **Recently accessed Bookmarks** or **Recently created Bookmarks** it display all created bookmarks is **Recent Bookmarks** tab.
 
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/applybookmarkcreated.png)
+    ![](./images/bookmarks/applybookmarkcreated.png)
 
 * Click on **build** button to apply the bookmark.
 
@@ -54,8 +54,8 @@ Bookmarks in **Flair BI** let you save specific selection states to which they w
 * Go to the view where you want to apply bookmark.
 * Click on **Apply Bookmark** widget.
      
-    ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/applybookmark.png)
+    ![](./images/bookmarks/applybookmark.png)
 * When you click on **Apply Bookmark** widget its display list of all created bookmark.
 * Select bookmark you want to apply. also you can search for bookmark from **Search Bookmark...** option.
 
-   ![](https://github.com/viz-centric/flair-bi/blob/Visualization_doc/docs/images/bookmarks/applybookbark.gif)
+   ![](./images/bookmarks/applybookbark.gif)
