@@ -2107,6 +2107,14 @@ Two ways to create Visualizations :
 ### Demo for Chord Diagrams
 ![](./images/Visualization_images/chorddiagram.gif) 
 
+## SANKEY CHART
+
+In Flair-BI, Sankey Chart is one type visualization that used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
+
+**When to use Sankey Chart**
+
+* Show relations between two dimension. how one category is related with anther category.   
+
 ### Create Sankey chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
