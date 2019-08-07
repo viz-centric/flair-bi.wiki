@@ -2,9 +2,9 @@
 
 ###  Use of conditional expressions
 
-if you want to render your visualizations colour base on some condition like if value is **upto** **5000** then its display in **rad** colour, if value is **above** **1000** then display in **blue** colour etc...
+User can choose to render visualizations based on some condition like if the value is  **upto** **5000** then its display in **red** colour;  if the value is  **above** **1000** then display the text in **blue** colour etc.
 
-if you want to use Icon in your visualizations base on some condition like if value is **upto** **5000** then its display in **up arrow ** in **green** colour, if value is **above** **1000** then display in **down arrow** in **rad** colour etc...
+Likewise, you can also choose to use Icon in visualizations based on condition like if the value is  **upto** **5000** then its display in **up arrow ** in **green** colour, if the value is **above** **1000** then display in **down arrow** in **red** colour.
 
 Following properties use **conditional expressions**
 
