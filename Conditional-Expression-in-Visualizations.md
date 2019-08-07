@@ -4,7 +4,7 @@
 
 User can choose to render visualizations based on some condition like if the value is  **upto** **5000** then its display in **red** colour;  if the value is  **above** **1000** then display the text in **blue** colour etc.
 
-Likewise, you can also choose to use Icon in visualizations based on condition like if the value is  **upto** **5000** then its display in **up arrow ** in **green** colour, if the value is **above** **1000** then display in **down arrow** in **red** colour.
+Likewise, user can also choose to use Icon in visualizations based on condition like if the value is  **upto** **5000** then its display in **up arrow ** in **green** colour, if the value is **above** **1000** then display in **down arrow** in **red** colour.
 
 Following properties use **conditional expressions**
 
