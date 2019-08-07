@@ -1,4 +1,4 @@
- ![Flair BI Logo](./images/fbi-logo.svg)
+ ![Flair BI Logo](./images/fbi-logo.svg | width=100)
 # Welcome to the **Flair BI** wiki!
 
 ## Introduction
