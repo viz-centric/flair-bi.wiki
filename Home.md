@@ -1,4 +1,6 @@
  ![Flair BI Logo](./images/fbi-logo.svg)
+
+<img src="wiki/./images/fbi-logo.svg?sanitize=true" alt="Flair BI Logo">
 # Welcome to the **Flair BI** wiki!
 
 ## Introduction
