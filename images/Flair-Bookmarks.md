@@ -14,7 +14,7 @@ Bookmarks in **Flair BI** let you save specific selection states to which they w
     
     ![](./images/bookmarks/addbookmark.png)
 
-- When you click on save button your bookmark is save.
+- When you click on the save button your bookmark is saved.
 
      ![](./images/bookmarks/addbookmark.gif)
 
@@ -30,13 +30,13 @@ Bookmarks in **Flair BI** let you save specific selection states to which they w
 
     ![](./images/bookmarks/applybookmarkformlist.png) 
 
-* Select bookmark from list you want to apply then click on build button for **Action** column.
+* Select bookmark from the list you want to apply then click on build button for **Action** column.
 
-* When you click on **build** button your bookmark is apply.
+* When you click on **build** button your bookmark is applied.
 
-### Other way to look for recently used bookmarks is by navigating to Recently Used Bookmark in Recents secion on Flair Hub..
+### Another way to look for recently used bookmarks is by navigating to Recently Used Bookmark in Recents section on Flair Hub.
 
-* click on **Recently accessed Bookmarks** or **Recently created Bookmarks** from **Recently Created** section in home page.
+* click on **Recently accessed Bookmarks** or **Recently created Bookmarks** from **Recently Created** section in the home page.
 
     ![](./images/bookmarks/bookmarkadded.png)
 
@@ -46,16 +46,16 @@ Bookmarks in **Flair BI** let you save specific selection states to which they w
 
 * Click on **build** button to apply the bookmark.
 
-* When you click on **build** button your bookmark is apply.
+* When you click on **build** button your bookmark is applied.
 
             
-### Once in Dashboard Worksheet you can select the available bookmars related to that worksheet in the Apply Bookmark dropdown on the build canvas menu. 
+### Once in Dashboard Worksheet you can select the available bookmarks related to that worksheet in the Apply Bookmark dropdown on the build canvas menu. 
 
 * Go to the view where you want to apply bookmark.
 * Click on **Apply Bookmark** widget.
      
     ![](./images/bookmarks/applybookmark.png)
 * When you click on **Apply Bookmark** widget its display list of all created bookmark.
-* Select bookmark you want to apply. also you can search for bookmark from **Search Bookmark...** option.
+* Select bookmark you want to apply. You can search for a bookmark from **Search Bookmark...** option.
 
    ![](./images/bookmarks/applybookbark.gif)
