@@ -1,4 +1,4 @@
- <img src="wiki/./images/fbi-logo.svg?sanitize=true" alt="Flair BI Logo" width="300">
+ <img src="wiki/./images/fbi-logo.svg?sanitize=true" alt="Flair BI Logo" width="200">
 
 
 # Welcome to the **Flair BI** wiki!
