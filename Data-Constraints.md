@@ -2,15 +2,13 @@
 
 Data Constraints allow you to filter your data.
 
-For example you have data for all cites of India country now you want to exclude some of cities for that data constraints is used.
-
 ### How to create Data Constraints
 
 * Click on **tool** of visualization in which you want to use **Data Constraints**.
     ![](./images/Visualization_images/tool_click.png)
 
 
-* Click on **Data Constraints** option for popup menu.
+* Click on **Data Constraints** option for the popup menu.
 
     ![](./images/Data_Constraints/DataConstraints.png)
 
@@ -22,7 +20,7 @@ For example you have data for all cites of India country now you want to exclude
 
     ![](./images/Data_Constraints/addcondtion.png)
 
-* When you click on **Add Condition** button its add new row for condition.
+* When you click on **Add Condition** button it adds a new row for the condition.
 
      * **select feature**-drop-down - select your dimension.
 
@@ -44,7 +42,7 @@ For example you have data for all cites of India country now you want to exclude
 
     ![](./images/Data_Constraints/validateclick.png)
 
-* When you click on validate button it display **sql query** for data constraints if validate pass otherwise display **error message**.
+* When you click on validate button it displays **SQL query** for data constraints if validate pass otherwise display **error message**.
 
     ![](./images/Data_Constraints/query.png)
     

@@ -1,7 +1,7 @@
 # Introduction 
 This gives information about the authentication and authorization functionality in **Flair BI** application.
 
-Flair-BI application uses spring security to manage authentication and authorization. It uses session based authentication (for more information session click here). Currently, we are supporting three types of authentications mechanisms.
+The **Flair BI** application uses spring security to manage authentication and authorization. It uses session-based authentication (for more information session click here). Currently, we are supporting three types of authentications mechanisms.
   1. Application 
   2. LDAP
   3. Okta
@@ -17,7 +17,7 @@ If user credentials are valid upon checking with the database, the user will be 
 If the user credentials are not valid then spring security tries to validate this user with the next authentication mechanism in the filter chain.
 
 ### Configuration
-This works with the default installtion.
+This works with the default installation.
 
 
 ## LDAP
@@ -35,7 +35,7 @@ This can be configured in application-`<profile>`.yml file under jhipster and ld
         userDn: 
         password:
 ```
-Above settings information can be taken from LDAP server
+Above settings, information can be taken from LDAP server
 
 
 

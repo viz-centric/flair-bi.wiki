@@ -2,9 +2,9 @@
 
 ###  Use of conditional expressions
 
-if you want to render your visualizations colour base on some condition like if value is **upto** **5000** then its display in **rad** colour, if value is **above** **1000** then display in **blue** colour etc...
+User can choose to render visualizations based on some condition like if the value is  **upto** **5000** then its display in **red** colour;  if the value is  **above** **1000** then display the text in **blue** colour etc.
 
-if you want to use Icon in your visualizations base on some condition like if value is **upto** **5000** then its display in **up arrow ** in **green** colour, if value is **above** **1000** then display in **down arrow** in **rad** colour etc...
+Likewise, user can also choose to use Icon in visualizations based on condition like if the value is  **upto** **5000** then its display in **up arrow ** in **green** colour, if the value is **above** **1000** then display in **down arrow** in **red** colour.
 
 Following properties use **conditional expressions**
 
@@ -19,7 +19,7 @@ Following properties use **conditional expressions**
     ![](./images/Visualization_images/tool_click.png)
 
 
-* Click on **setting** option for popup menu.
+* Click on **setting** option for the popup menu.
 
     ![](./images/Visualization_images/setting_click.png)
 
@@ -33,13 +33,13 @@ Following properties use **conditional expressions**
 
     ![](./images/condition_expression/contionpopup.png)
 
-* **Colour Expression** popup allow to added and remove Conditional.
+* **Colour Expression** popup allows to added and remove Conditional.
 
 * Click on **Add Condition** button to added condition.
 
     ![](./images/condition_expression/addcondtion.png)
 
-* When you click on **Add Condition** button its add new row for condition. that row contain three or four option.
+* When you click on **Add Condition** button it adds a new row for the condition. that row contains three or four option.
 
      * **condition**-drop-down - possible value [upto, above, below, default]
      * **enter value** - possible value [any real number]
@@ -57,7 +57,7 @@ Following properties use **conditional expressions**
 * Click on save button to save condition expression.
 
 
-### Demo of condition expression
+### Demo of the condition expression
 
   ![](./images/condition_expression/conditionexpression.gif)
 
