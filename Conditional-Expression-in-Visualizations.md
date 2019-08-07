@@ -19,7 +19,7 @@ Following properties use **conditional expressions**
     ![](./images/Visualization_images/tool_click.png)
 
 
-* Click on **setting** option for popup menu.
+* Click on **setting** option for the popup menu.
 
     ![](./images/Visualization_images/setting_click.png)
 
@@ -33,13 +33,13 @@ Following properties use **conditional expressions**
 
     ![](./images/condition_expression/contionpopup.png)
 
-* **Colour Expression** popup allow to added and remove Conditional.
+* **Colour Expression** popup allows to added and remove Conditional.
 
 * Click on **Add Condition** button to added condition.
 
     ![](./images/condition_expression/addcondtion.png)
 
-* When you click on **Add Condition** button its add new row for condition. that row contain three or four option.
+* When you click on **Add Condition** button it adds a new row for the condition. that row contains three or four option.
 
      * **condition**-drop-down - possible value [upto, above, below, default]
      * **enter value** - possible value [any real number]
@@ -57,7 +57,7 @@ Following properties use **conditional expressions**
 * Click on save button to save condition expression.
 
 
-### Demo of condition expression
+### Demo of the condition expression
 
   ![](./images/condition_expression/conditionexpression.gif)
 
