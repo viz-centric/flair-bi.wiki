@@ -1,7 +1,7 @@
 # Introduction 
 This gives information about the authentication and authorization functionality in **Flair BI** application.
 
-The Flair BI application uses spring security to manage authentication and authorization. It uses session-based authentication (for more information session click here). Currently, we are supporting three types of authentications mechanisms.
+The **Flair BI** application uses spring security to manage authentication and authorization. It uses session-based authentication (for more information session click here). Currently, we are supporting three types of authentications mechanisms.
   1. Application 
   2. LDAP
   3. Okta
