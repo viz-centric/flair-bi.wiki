@@ -20,7 +20,7 @@ Data Constraints allow you to filter your data.
 
     ![](./images/Data_Constraints/addcondtion.png)
 
-* When you click on **Add Condition** button its add a new row for the condition.
+* When you click on **Add Condition** button it adds a new row for the condition.
 
      * **select feature**-drop-down - select your dimension.
 
@@ -42,7 +42,7 @@ Data Constraints allow you to filter your data.
 
     ![](./images/Data_Constraints/validateclick.png)
 
-* When you click on validate button it displays **sql query** for data constraints if validate pass otherwise display **error message**.
+* When you click on validate button it displays **SQL query** for data constraints if validate pass otherwise display **error message**.
 
     ![](./images/Data_Constraints/query.png)
     
