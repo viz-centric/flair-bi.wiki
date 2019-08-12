@@ -20,6 +20,9 @@
 
 * Select **Schedule Report** option.
 * When you click on Schedule Report icon it open the Schedule Report popup.
+
+     ![](./images/scheduler_report/schedulerReport.png)
+
 * Schedule Report popup has configuration for reports like Channels, Comments, Frequency, Start Date and End date.
      * **Channels** - where you want to receive report like **email, slack or Stride**
      * **Comments** - Comments is display in description of report.
