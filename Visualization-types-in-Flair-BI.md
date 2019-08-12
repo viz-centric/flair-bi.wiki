@@ -101,6 +101,9 @@ For more information, see [Heat Map](https://github.com/viz-centric/flair-bi/wik
 
 
 ### Box Plot
+<kbd>![Box Plot](./images/Visualization_images/boxplot.png)</kbd>
+For more information, see [Box Plot](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#BOXPLOT-CHART).
+
 ### Text Object
 <kbd>![Text object](./images/Visualization_images/textobject.png)</kbd>
 
@@ -124,3 +127,11 @@ For more information, see [Sankey Chart](https://github.com/viz-centric/flair-bi
 
 ### Iframe
 ### Date Range
+
+### Pie Grid
+<kbd>![Pie Grid](./images/Visualization_images/piegrid.png)</kbd>
+For more information, see [Pie Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIE-GRID-CHART).
+
+### Number Grid
+<kbd>![Number Grid](./images/Visualization_images/numbergrid.png)</kbd>
+For more information, see [Number Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#NUMBER-GRID-CHART).
