@@ -11,7 +11,7 @@
 
 * Click on the toggle to enable **EDIT** mode. 
 
-![enable edit](./images/Visualization_images/enable_edit.png)
+     ![enable edit](./images/Visualization_images/enable_edit.png)
 
 * Select visualization you want to Schedule report 
 * Click on **tools** option
