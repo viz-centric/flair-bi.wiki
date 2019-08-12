@@ -49,3 +49,12 @@
 
 
 ## Flair Hub UI New Email Reporter
+
+* Click on **New Email Reporter** widget from **Quick Start** section in home page.
+
+    ![](./images/scheduler_report/newreport.png)
+
+* When you click on **New Email Reporter** widget its open **Schedule Report** popup.
+
+    ![](./images/scheduler_report/schedulerReport_UI.png)
+
