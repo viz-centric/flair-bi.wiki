@@ -31,7 +31,19 @@
        ![](./images/scheduler_report/selectchannel.png)
 
      * **Comments** - Comments is display in description of report.
+       ![](./images/scheduler_report/entercomment.png)
+
      * **Frequency** - Frequency is time interval in which duration you receive report like every minutes, hours,daily, monthly,weekly or yearly. 
+       ![](./images/scheduler_report/selectFrequency.png)
+
      * **Start Date** - Start date form which date and time you start receiving reports.
      * **End date** - End date still which date and time you stop receiving reports.
+        ![](./images/scheduler_report/selectdates.png)
+
 * Click on Schedule button to schedule report.
+
+    ![](./images/scheduler_report/schedulerclick.png)
+
+### Demo Selecting **visualization**
+
+    ![](./images/scheduler_report/vizreport.gif)
