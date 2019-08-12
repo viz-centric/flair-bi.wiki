@@ -2350,7 +2350,7 @@ Two ways to create Visualizations :
 
 ## NUMBER GRID CHART
 
-In Flair-BI,  Grid Chart one type visualization that show data comparison in percentage.
+In Flair-BI,Number Grid Chart one type visualization that show data comparison in percentage.
 
 ### When to use Number Grid chart
 * Number Grid charts are best to use when you are trying to compare data in percentage
