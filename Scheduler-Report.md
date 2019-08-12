@@ -10,6 +10,9 @@
 ### Selecting **visualization**
 
 * Click on the toggle to enable **EDIT** mode. 
+
+![enable edit](./images/Visualization_images/enable_edit.png)
+
 * Select visualization you want to Schedule report 
 * Click on **tools** option
 * Select **Schedule Report** option.
@@ -20,3 +23,4 @@
      * **Frequency** - Frequency is time interval in which duration you receive report like every minutes, hours,daily, monthly,weekly or yearly. 
      * **Start Date** - Start date form which date and time you start receiving reports.
      * **End date** - End date still which date and time you stop receiving reports.
+* Click on Schedule button to schedule report.
