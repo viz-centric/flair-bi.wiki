@@ -130,8 +130,8 @@ For more information, see [Sankey Chart](https://github.com/viz-centric/flair-bi
 
 ### Pie Grid
 <kbd>![Pie Grid](./images/Visualization_images/piegrid.png)</kbd>
-For more information, see [Pie Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIEGRID).
+For more information, see [Pie Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIE-GRID-CHART).
 
 ### Number Grid
 <kbd>![Number Grid](./images/Visualization_images/numbergrid.png)</kbd>
-For more information, see [Pie Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#NUMBERGRID).
+For more information, see [Number Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#NUMBER-GRID-CHART).
