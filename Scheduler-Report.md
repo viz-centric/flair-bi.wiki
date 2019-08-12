@@ -7,7 +7,7 @@
 * Flair Hub UI **Report-Management**
 
 
-### Selecting **visualization**
+## Selecting **visualization**
 
 * Click on the toggle to enable **EDIT** mode. 
 
@@ -46,3 +46,6 @@
 
 ### Demo of Schedule report using Selecting **visualization**
 ![](./images/scheduler_report/vizreport.gif)
+
+
+## Flair Hub UI New Email Reporter
