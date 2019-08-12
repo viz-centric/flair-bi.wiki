@@ -85,3 +85,5 @@
 
     ![](./images/scheduler_report/schedulerclick.png)
 
+### Demo of Flair **Hub UI New Email** Reporter
+![](./images/scheduler_report/newreport.gif)
