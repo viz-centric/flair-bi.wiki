@@ -127,3 +127,11 @@ For more information, see [Sankey Chart](https://github.com/viz-centric/flair-bi
 
 ### Iframe
 ### Date Range
+
+### Pie Grid
+<kbd>![Pie Grid](./images/Visualization_images/piegrid.png)</kbd>
+For more information, see [Pie Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIEGRID).
+
+### Number Grid
+<kbd>![Number Grid](./images/Visualization_images/numbergrid.png)</kbd>
+For more information, see [Pie Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#NUMBERGRID).
