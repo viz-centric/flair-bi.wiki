@@ -15,6 +15,9 @@
 
 * Select visualization you want to Schedule report 
 * Click on **tools** option
+
+     ![](./images/Visualization_images/tool_click.png)
+
 * Select **Schedule Report** option.
 * When you click on Schedule Report icon it open the Schedule Report popup.
 * Schedule Report popup has configuration for reports like Channels, Comments, Frequency, Start Date and End date.
