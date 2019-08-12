@@ -60,16 +60,19 @@
 
 * Schedule Report popup has configuration for reports like **select dashboard,select view, select Visualization,Share Report with Users,Channels, Comments, Frequency, Start Date and End date**.
 
-     * **Select Dashboard*** - select the dashboard of the visualization you want schedule report
+     * **Select Dashboard** - select the dashboard of the visualization you want schedule report
        ![](./images/scheduler_report/select_dashboard.png)
 
-     * **Select View*** - select view of selected Dashboard of the visualization you want schedule report
+     * **Select View** - select view of selected Dashboard of the visualization you want schedule report
        ![](./images/scheduler_report/selectview.png)
 
-     * **Select Visualization*** - List of all Visualization of that selected **view** is visible in list select Visualization. ones you select Visualization you can see preview of that Visualization
+     * **Select Visualization** - List of all Visualization of that selected **view** is visible in list select Visualization. ones you select Visualization you can see preview of that Visualization
        ![](./images/scheduler_report/selectviz.png)
 
        ![](./images/scheduler_report/vizpreview.png)
+
+     * **Share Report with Users** - select use who receive this report, you can select more then one users
+       ![](./images/scheduler_report/selectuser.png)
 
      * **Frequency** - Frequency is time interval in which duration you receive report like every minutes, hours,daily, monthly,weekly or yearly. 
        ![](./images/scheduler_report/selectFrequency.png)
