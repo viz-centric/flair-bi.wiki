@@ -2297,5 +2297,89 @@ Two ways to create Visualizations :
 
 ![](./images/Visualization_images/piegrid.gif)
 
-
 <kbd>![pie chart](./images/Visualization_images/piegrid.png)</kbd> 
+
+
+
+
+## NUMBER GRID CHART
+
+In Flair-BI,  Grid Chart one type visualization that show data comparison in percentage.
+
+### When to use Number Grid chart
+* Number Grid charts are best to use when you are trying to compare data in percentage
+
+### Create Number Grid chart in Flair -BI
+
+* Click on the toggle to enable **EDIT** mode.
+  ![enable edit](./images/Visualization_images/enable_edit.png)
+
+* You can see all the available visualizations by clicking on the **visualization** icon.
+
+  ![](./images/Visualization_images/viz_click.png)
+
+* Click on **Number Grid Chart**.
+
+   ![](./images/Visualization_images/numbergridclick.png)
+
+* when you click on Number Grid charts its open one **empty container**.
+
+   ![](./images/Visualization_images/chart_empty_container.png)
+
+* Number Grid Chart container has some options like **tools, live, refresh** etc... click on **tools option**. 
+
+    ![](./images/Visualization_images/tool_click.png)
+
+  
+Two ways to create Visualizations :
+*  using setting option
+*  using drag-drop option
+
+### Steps for setting option
+* Click on **settings** option.
+
+    ![](./images/Visualization_images/setting_click.png)
+
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+    
+* Click on **viz-properties** tab to set visualization properties.
+
+   ![](./images/Visualization_images/viz_property_click.png)
+
+* Click on **data-properties** tab to select visualization dimension and measure for charts.
+
+   ![](./images/Visualization_images/data_property_click.png)
+
+* Number Grid Chart allow **only one** dimension so select dimension from drop-down. 
+
+   ![](./images/Visualization_images/add_dimension_click.png)
+
+* Number Grid Chart allow **only one** measure,select measures from drop-down and property for that.
+
+   ![](./images/Visualization_images/add_measure_click.png)
+
+* Click on save button so you can see visualization in render.
+
+### Steps for drag-drop option
+
+* Click on **Flip** option. when you click on Flip option visualization container flip and allow to drag-drop measures and dimension
+
+    ![](./images/Visualization_images/flip_click.png)
+
+* Click on **dimension** tab to drag-drop dimension for charts.
+ 
+    ![](./images/Visualization_images/add_dimension_click1.png)
+
+* Click on **measures** tab to drag-drop measures for charts.
+
+     ![](./images/Visualization_images/add_measure_click1.png)
+
+* Click on **Build** option to build visualization. when you click on build visualization is render.
+
+    ![](./images/Visualization_images/build_click.png)
+
+### Demo for Number Grid Chart
+
+![](./images/Visualization_images/numbergrid.gif)
+
+<kbd>![number grid chart](./images/Visualization_images/numbergrid.png)</kbd> 
