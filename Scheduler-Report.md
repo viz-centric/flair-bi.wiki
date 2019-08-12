@@ -44,5 +44,5 @@
 
     ![](./images/scheduler_report/schedulerclick.png)
 
-### Demo Selecting **visualization**
-    ![](./images/scheduler_report/vizreport.gif)
+### Demo of Schedule report using Selecting **visualization**
+![](./images/scheduler_report/vizreport.gif)
