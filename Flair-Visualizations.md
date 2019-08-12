@@ -1571,7 +1571,7 @@ Two ways to create Visualizations :
 
 * Click on **Box plot Chart**.
 
-   ![](./images/Visualization_images/Clustered%20Vertical%20Bar%20Chart%20click.png)
+   ![](./images/Visualization_images/boxplotclick.png)
 
 * when you click on Box plot charts its open one **empty container**.
 
