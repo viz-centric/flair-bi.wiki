@@ -102,7 +102,7 @@ For more information, see [Heat Map](https://github.com/viz-centric/flair-bi/wik
 
 ### Box Plot
 <kbd>![Box Plot](./images/Visualization_images/boxplot.png)</kbd>
-For more information, see [Heat Map](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#BOXPLOT).
+For more information, see [Box Plot](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#BOXPLOT).
 
 ### Text Object
 <kbd>![Text object](./images/Visualization_images/textobject.png)</kbd>
