@@ -1,1 +1,22 @@
-Scheduler Report
+## How to Scheduler Report in Flair-BI
+
+### Three way to Scheduler Report in Flair-BI
+
+* Selecting **visualization**
+* Flair Hub UI **New Email Reporter**
+* Flair Hub UI **Report-Management**
+
+
+### Selecting **visualization**
+
+* Click on the toggle to enable **EDIT** mode. 
+* Select visualization you want to Schedule report 
+* Click on **tools** option
+* Select **Schedule Report** option.
+* When you click on Schedule Report icon it open the Schedule Report popup.
+* Schedule Report popup has configuration for reports like Channels, Comments, Frequency, Start Date and End date.
+     * **Channels** - where you want to receive report like **email, slack or Stride**
+     * **Comments** - Comments is display in description of report.
+     * **Frequency** - Frequency is time interval in which duration you receive report like every minutes, hours,daily, monthly,weekly or yearly. 
+     * **Start Date** - Start date form which date and time you start receiving reports.
+     * **End date** - End date still which date and time you stop receiving reports.
