@@ -28,8 +28,7 @@
 
 * Schedule Report popup has configuration for reports like Channels, Comments, Frequency, Start Date and End date.
      * **Channels** - where you want to receive report like **email, slack or Stride**
-
-            [](./images/scheduler_report/selectchannel.png)
+[](./images/scheduler_report/selectchannel.png)
 
      * **Comments** - Comments is display in description of report.
      * **Frequency** - Frequency is time interval in which duration you receive report like every minutes, hours,daily, monthly,weekly or yearly. 
