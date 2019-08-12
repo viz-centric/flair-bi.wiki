@@ -29,8 +29,8 @@
      * [Chord Diagram](#CHORD-DIAGRAM)
      * [Word Cloud](#demo)
      * [Sankey Chart](#SANKEY-CHART)   
-     * [Pie Grid Chart](#PIEGRID)       
-     * [Number Grid Chart](#NUMBERGRID)         
+     * [Pie Grid Chart](#PIE-GRID-CHART)       
+     * [Number Grid Chart](#NUMBER-GRID-CHART)         
        
        
      
@@ -2297,5 +2297,5 @@ Two ways to create Visualizations :
 
 ![](./images/Visualization_images/piegrid.gif)
 
-        
-     <kbd>![pie chart](./images/Visualization_images/piegrid.png)</kbd> 
+
+<kbd>![pie chart](./images/Visualization_images/piegrid.png)</kbd> 
