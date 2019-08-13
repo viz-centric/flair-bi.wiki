@@ -3,8 +3,8 @@
 ### Three way to Scheduler Report in Flair-BI
 
 * Selecting **visualization**
-* Flair Hub UI **New Email Reporter**
-* Flair Hub UI **Report-Management**
+<!--* Flair Hub UI **New Email Reporter**
+* Flair Hub UI **Report-Management**-->
 
 
 ## Selecting **visualization**
@@ -47,7 +47,7 @@
 ### Demo of Schedule report using Selecting **visualization**
 ![](./images/scheduler_report/vizreport.gif)
 
-
+<!--
 ## Flair Hub UI New Email Reporter
 
 * Click on **New Email Reporter** widget from **Quick Start** section in home page.
@@ -135,4 +135,4 @@
     ![](./images/scheduler_report/schedulerclick.png)
 
 ### Demo of Flair Hub UI Report-Management
-![](./images/scheduler_report/adminreport.gif)
+![](./images/scheduler_report/adminreport.gif)-->
