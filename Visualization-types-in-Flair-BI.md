@@ -86,6 +86,12 @@ For more information, see [KPI](https://github.com/viz-centric/flair-bi/wiki/Fla
 
 For more information, see [Info-graphic](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#INFOGRAPHICS_CHART).
 
+
+### Map
+<kbd>![Map chart](./images/Visualization_images/map.png)</kbd>
+
+For more information, see [Map Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#MAP).
+
 ### Map
 ### Tree Map
 <kbd>![treemap](./images/Visualization_images/treemap.png)</kbd>
