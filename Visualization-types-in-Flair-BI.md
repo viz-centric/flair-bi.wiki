@@ -92,7 +92,6 @@ For more information, see [Info-graphic](https://github.com/viz-centric/flair-bi
 
 For more information, see [Map Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#MAP).
 
-### Map
 ### Tree Map
 <kbd>![treemap](./images/Visualization_images/treemap.png)</kbd>
 >The treemap chart is used for representing hierarchical data in a tree-like structure.
@@ -123,16 +122,12 @@ For more information, see [Bullet Chart](https://github.com/viz-centric/flair-bi
 ### Chord Diagram
 <kbd>![Chord diagram](./images/Visualization_images/chord.png)</kbd>
 >Chord diagram is used to display interrelated data arranged around a circle, and the quantities between each pair of items.
-### Word Cloud
 
 ### Sankey
 <kbd>![](./images/Visualization_images/sankey.png)</kbd>
 >Sankey chart is used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
 
 For more information, see [Sankey Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#SANKEY_CHART).
-
-### Iframe
-### Date Range
 
 ### Pie Grid
 <kbd>![Pie Grid](./images/Visualization_images/piegrid.png)</kbd>
