@@ -127,7 +127,7 @@ For more information, see [Bullet Chart](https://github.com/viz-centric/flair-bi
 <kbd>![](./images/Visualization_images/sankey.png)</kbd>
 >Sankey chart is used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
 
-For more information, see [Sankey Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#SANKEY_CHART).
+For more information, see [Sankey Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#SANKEY-CHART).
 
 ### Pie Grid
 <kbd>![Pie Grid](./images/Visualization_images/piegrid.png)</kbd>
