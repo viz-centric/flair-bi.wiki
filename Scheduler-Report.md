@@ -1,9 +1,9 @@
 ## How to Scheduler Report in Flair-BI
-
+<!--
 ### Three way to Scheduler Report in Flair-BI
 
 * Selecting **visualization**
-<!--* Flair Hub UI **New Email Reporter**
+* Flair Hub UI **New Email Reporter**
 * Flair Hub UI **Report-Management**-->
 
 
