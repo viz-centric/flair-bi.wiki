@@ -4,7 +4,7 @@
 * [Introduction](#Introduction)  
 * [Installation](#Installation)      
 * [Getting Started](#Installation)  
-* [Global Config](#Global-Config)                    
+* [Global Configuration in Flair Visualizations](#Global-Configuration-in-Flair-Visualizations)                    
 * [Charts](#Charts)       
      * [Clustered Vertical Bar Chart](#CLUSTERED-VERTICAL-BAR-CHART)    
      * [Clustered Horizontal Bar Chart](#CLUSTERED-HORIZONTAL-BAR-CHART)    
@@ -52,7 +52,7 @@ npm install flair-visualizations
 bower install flair-visualizations
 ```
 
-# Global Config
+# Global Configuration in Flair Visualizations
 * ### Body Properties (These are common for all visualizations)
       
 | Property Name     | Config Property Name  | Description                                       | Default Value | Possible Values      |
