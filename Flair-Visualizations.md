@@ -53,6 +53,15 @@ bower install flair-visualizations
 ```
 
 # Global Configuration in Flair Visualizations
+
+some common properties that use in all most all visualizations or more then one visualizations
+
+### Show X Axis: 
+  * show X Axis property is used to **hide or show x Axis** in visualizations.
+  * Use with** Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
+  * Default Value is **TRUE**
+  * Possible value is **TRUE** or **False**
+
 * ### Body Properties (These are common for all visualizations)
       
 | Property Name     | Config Property Name  | Description                                       | Default Value | Possible Values      |
