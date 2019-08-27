@@ -59,3 +59,20 @@
 **Demo of Export**
 
 ![enable edit](./images/Visualization_images/export.gif)
+
+
+### Data
+
+* Data option is use to display data for Visualization
+
+![enable edit](./images/Visualization_images/data.png)
+
+* When you click on **Data** option then its display Data popup.
+
+* Data option also allow to **Export to Excel** option.
+
+* When click on **Export to Excel** button its download Visualization data in excel file.
+
+**Demo of Data**
+
+![enable edit](./images/Visualization_images/data.gif)
