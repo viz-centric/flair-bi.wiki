@@ -9,11 +9,11 @@
 
      ![](./images/Visualization_images/tool_click.png)
 
-* Select ** Scheduler Threshold Alert Report** option.
+* Select **Scheduler Threshold Alert Report** option.
 
      ![](./images/scheduler_report/alertreport.png)
 
-* When you click on Schedule Report icon it open the Schedule Threshold Alert Report
+* When you click on **Scheduler Threshold Alert Report** icon it open the Schedule Threshold Alert Report
 
      ![](./images/scheduler_report/schedulerReportpopupalert.png)
 
@@ -26,6 +26,15 @@
 
      * **Frequency** - Frequency is time interval in which duration you receive report like every minutes, hours,daily, monthly,weekly or yearly. 
        ![](./images/scheduler_report/selectFrequency.png)
+
+     * **Measure** - Select measure from drop down. 
+       ![](./images/scheduler_report/measure.png)
+
+     * **Compare** - Select compare from drop down. 
+       ![](./images/scheduler_report/selectFrequency.png)
+
+     * **Threshold** - Enter the threshold value. 
+       ![](./images/scheduler_report/threhold_alert.png)
 
      * **Start Date** - Start date form which date and time you start receiving reports.
      * **End date** - End date still which date and time you stop receiving reports.
