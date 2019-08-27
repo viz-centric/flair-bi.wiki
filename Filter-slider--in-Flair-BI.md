@@ -26,4 +26,13 @@ If you want to use filter slider in your visualization then check just need to c
 
 * Now check **Show Filter Grid** checkbox from Chart Properties section. 
        
-      
+![](./images/Visualization_images/filtergrid.png)      
+
+
+
+![](./images/Visualization_images/filtergridexample.png)      
+
+## Demo of filter slider
+
+![](./images/Visualization_images/filter_grid.gif)      
+
