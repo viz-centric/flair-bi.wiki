@@ -71,13 +71,13 @@ some common properties that use in all most all visualizations or more then one 
 ### X Axis Colour: 
   * X Axis Colour property is used to **set colour of X Axis** in visualizations.
   * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
-  * Default Value is ![#676a6c](https://placehold.it/15/f03c15/000000?text=+) `#676a6c`
+  * Default Value is ![#676a6c](./images/Visualization_images//axis_colour.png) `#676a6c`
   * Possible value is **any colour name or colour code**
 
 ### Y Axis Colour: 
   * Y Axis Colour property is used to **set colour of Y Axis** in visualizations.
   * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
-  * Default Value is ![#676a6c](https://placehold.it/15/f03c15/000000?text=+) `#676a6c`
+  * Default Value is ![#676a6c](./images/Visualization_images//axis_colour.png) `#676a6c`
   * Possible value is **any colour name or colour code**
 
 ### Show X Axis Label:
