@@ -21,9 +21,9 @@
 
 * When you click on **Print** option then its download one pdf file that have Visualization image in pdf file.
 
-**Demo of Print **
+**Demo of Print**
 
-![enable edit](./images/Visualization_images/printclick.png)
+![enable edit](./images/Visualization_images/print.gif)
 
  
 ### Settings
@@ -58,4 +58,66 @@
 
 **Demo of Export**
 
-![enable edit](./images/Visualization_images/printclick.png)
+![enable edit](./images/Visualization_images/export.gif)
+
+
+### Data
+
+* Data option is use to display data for Visualization
+
+![enable edit](./images/Visualization_images/data.png)
+
+* When you click on **Data** option then its display Data popup.
+
+* Data option also allow to **Export to Excel** option.
+
+* When click on **Export to Excel** button its download Visualization data in excel file.
+
+**Demo of Data**
+
+![enable edit](./images/Visualization_images/data.gif)
+
+
+### Share
+
+* Share option is use to share the Visualization link.
+
+![enable edit](./images/Visualization_images/share.png)
+
+* When you click on **Share** option then its allow to copy the link.
+
+**Demo of Share**
+
+![enable edit](./images/Visualization_images/share.gif)
+
+### Delete
+
+* Delete option is use to delete Visualization from dashboard.
+
+![enable edit](./images/Visualization_images/delete.png)
+
+* When you click on **delete** option then its delete Visualization.
+
+**Demo of Delete**
+
+![enable edit](./images/Visualization_images/deleteviz.gif)
+
+### Duplicate Visualization
+
+* Duplicate Visualization option is use to create copy of visualization in dashboard.
+
+![enable edit](./images/Visualization_images/duplicateviz.png)
+
+* When you click on **Duplicate Visualization** option then its create another visualization with same data and configuration.
+
+**Demo of Duplicate Visualization**
+
+![enable edit](./images/Visualization_images/duplicateviz.gif)
+
+### Schedule Report
+
+[how to Schedule Report ](https://github.com/viz-centric/flair-bi/wiki/Scheduler-Report)
+
+### Schedule Threshold Alert Report
+
+[how to Schedule Threshold Alert Report ](https://github.com/viz-centric/flair-bi/wiki/Email-reporting-&-Threshold-alerting-in-Flair-BI#)

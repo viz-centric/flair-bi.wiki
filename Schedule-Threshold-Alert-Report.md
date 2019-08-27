@@ -1,0 +1,39 @@
+## How to Scheduler Threshold Alert Report
+
+* Click on the toggle to enable **EDIT** mode. 
+
+     ![enable edit](./images/Visualization_images/enable_edit.png)
+
+* Select visualization you want to Schedule Threshold Alert Report 
+* Click on **tools** option
+
+     ![](./images/Visualization_images/tool_click.png)
+
+* Select ** Scheduler Threshold Alert Report** option.
+
+     ![](./images/scheduler_report/alertreport.png)
+
+* When you click on Schedule Report icon it open the Schedule Threshold Alert Report
+
+     ![](./images/scheduler_report/schedulerReportpopupalert.png)
+
+* Schedule Threshold Alert Report popup has configuration for reports like Channels, Comments,Measure, Compare, Threshold, Frequency, Start Date and End date.
+     * **Channels** - where you want to receive report like **email, slack or Stride**
+       ![](./images/scheduler_report/selectchannel.png)
+
+     * **Comments** - Comments is display in description of report.
+       ![](./images/scheduler_report/entercomment.png)
+
+     * **Frequency** - Frequency is time interval in which duration you receive report like every minutes, hours,daily, monthly,weekly or yearly. 
+       ![](./images/scheduler_report/selectFrequency.png)
+
+     * **Start Date** - Start date form which date and time you start receiving reports.
+     * **End date** - End date still which date and time you stop receiving reports.
+        ![](./images/scheduler_report/selectdates.png)
+
+* Click on Schedule button to schedule report.
+
+    ![](./images/scheduler_report/schedulerclick.png)
+
+### Demo of Schedule report using Selecting **visualization**
+![](./images/scheduler_report/alertreport.gif)
