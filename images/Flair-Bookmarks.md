@@ -49,7 +49,7 @@ Bookmarks in **Flair BI** let you save specific selection states to which they w
 * When you click on **build** button your bookmark is applied.
 
             
-### Once in Dashboard Worksheet you can select the available bookmarks related to that worksheet in the Apply Bookmark dropdown on the build canvas menu. 
+### Once in Dashboard Worksheet you can select the available bookmarks related to that worksheet in the Apply Bookmark dropdown on the build canvas menu. (#Apply-Bookmark)
 
 * Go to the view where you want to apply bookmark.
 * Click on **Apply Bookmark** widget.
