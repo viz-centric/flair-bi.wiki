@@ -120,4 +120,4 @@
 
 ### Schedule Threshold Alert Report
 
-[how to Schedule Threshold Alert Report ](https://github.com/viz-centric/flair-bi/wiki/Email-reporting-&-Threshold-alerting-in-Flair-BI#)
+[how to Schedule Threshold Alert Report ](https://github.com/viz-centric/flair-bi/wiki/Schedule-Threshold-Alert-Report)
