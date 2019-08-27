@@ -128,9 +128,21 @@ docker-compose -f flair-app.yml up -d
 
 ![VizCentric-FlairBI-Data-Source-Connection-Wizard](./images/VizCentric-FlairBI-DataSource-Connection-Wizard-Credentials-Page.PNG)
 
+* When you click on next button its display **Configure cache** section 
+
+![VizCentric-FlairBI-Data-Source-Connection-Wizard](./images/configcache.png)
+
+* When you click on next button its display **Configure datasource information** section in this section need to provide table table. when you type table name it display dropdown table table list.
+
+![VizCentric-FlairBI-Data-Source-Connection-Wizard](./images/tablename.png)
+
+* In **Configure datasource information** you can also check the data preview. for that need to click on S**how Data** bottom.  
+
+![VizCentric-FlairBI-Data-Source-Connection-Wizard](./images/tablename.png)
+
 * You can change the type of the data field from Dimension to measure, or you can untick the check fields checkboxes you don’t want to see in the dashboard.
 
-![VizCentric-FlairBI-Config-Screen](./images/VizCentric-FlairBI-Connector-Wizard-Field-Type-Configuration-Screen.PNG)
+![VizCentric-FlairBI-Config-Screen](./images/showdata.png)
 
 * Now that we have created a data source, we can create a new dashboard by clicking on the New Data Source widget in Quick menu on Flair BI Hub. 
 
