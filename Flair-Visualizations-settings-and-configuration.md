@@ -15,11 +15,14 @@
 
 ### Print
 
-Print option is use to download report in pdf format
+* Print option is use to download report in pdf format
 
 ![enable edit](./images/Visualization_images/printclick.png)
 
-When you click on **Print** option then its download one pdf file that have Visualization image in pdf file.
+* When you click on **Print** option then its download one pdf file that have Visualization image in pdf file.
 
 Demo of Print 
+
+![enable edit](./images/Visualization_images/printclick.png)
+
  
