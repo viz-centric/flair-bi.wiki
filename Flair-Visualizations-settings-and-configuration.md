@@ -113,3 +113,11 @@
 **Demo of Duplicate Visualization**
 
 ![enable edit](./images/Visualization_images/duplicateviz.gif)
+
+### Schedule Report
+
+[how to Schedule Report ](https://github.com/viz-centric/flair-bi/wiki/Scheduler-Report)
+
+### Schedule Threshold Alert Report
+
+[how to Schedule Threshold Alert Report ](https://github.com/viz-centric/flair-bi/wiki/Email-reporting-&-Threshold-alerting-in-Flair-BI#)
