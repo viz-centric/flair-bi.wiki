@@ -76,3 +76,40 @@
 **Demo of Data**
 
 ![enable edit](./images/Visualization_images/data.gif)
+
+
+### Share
+
+* Share option is use to share the Visualization link.
+
+![enable edit](./images/Visualization_images/share.png)
+
+* When you click on **Share** option then its allow to copy the link.
+
+**Demo of Share **
+
+![enable edit](./images/Visualization_images/share.gif)
+
+### Delete
+
+* Delete option is use to delete Visualization from dashboard.
+
+![enable edit](./images/Visualization_images/delete.png)
+
+* When you click on **delete** option then its delete Visualization.
+
+**Demo of Delete **
+
+![enable edit](./images/Visualization_images/deleteviz.gif)
+
+### Duplicate Visualization
+
+* Duplicate Visualization option is use to create copy of visualization in dashboard.
+
+![enable edit](./images/Visualization_images/duplicateviz.png)
+
+* When you click on **Duplicate Visualization** option then its create another visualization with same data and configuration.
+
+**Demo of Duplicate Visualization **
+
+![enable edit](./images/Visualization_images/deleteviz.gif)
