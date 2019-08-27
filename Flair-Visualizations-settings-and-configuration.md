@@ -1,0 +1,1 @@
+Flair Visualizations settings and configuration 
