@@ -21,8 +21,28 @@
 
 * When you click on **Print** option then its download one pdf file that have Visualization image in pdf file.
 
-Demo of Print 
+**Demo of Print **
 
 ![enable edit](./images/Visualization_images/printclick.png)
 
  
+### Settings
+
+* Settings option is use for set configuration for Visualization
+
+![enable edit](./images/Visualization_images/setting.png)
+
+* When you click on **Settings** option then its open right side penal that use to set properties of Visualization
+
+[how to use settings option for Visualization](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations)
+
+
+### Data Constraints
+
+* Data Constraints option is use to filter data for Visualization
+
+![enable edit](./images/Visualization_images/datacon.png)
+
+* When you click on **Data Constraints** option then its open Data Constraints popup
+
+[how to use Data Constraints](https://github.com/viz-centric/flair-bi/wiki/Data-Constraints)
