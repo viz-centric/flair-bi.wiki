@@ -46,3 +46,16 @@
 * When you click on **Data Constraints** option then its open Data Constraints popup
 
 [how to use Data Constraints](https://github.com/viz-centric/flair-bi/wiki/Data-Constraints)
+
+
+### Export
+
+* Export option is use to download data for Visualization
+
+![enable edit](./images/Visualization_images/export.png)
+
+* When you click on **Export** option then its download one cvs file that contain data for Visualization
+
+**Demo of Export**
+
+![enable edit](./images/Visualization_images/printclick.png)
