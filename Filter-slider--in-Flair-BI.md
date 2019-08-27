@@ -12,17 +12,17 @@ If you want to use filter slider in your visualization then check just need to c
 
 * Click on **tools**
 
-      ![](./images/Visualization_images/tool_click.png)
+![](./images/Visualization_images/tool_click.png)
 
 * Select **Settings** from drop-down options.
 
-      ![](./images/Visualization_images/setting_click.png) 
+![](./images/Visualization_images/setting_click.png) 
 
 * When you click on **Settings** option its open right side penal 
 
 * Click on **viz-properties** tab from right side penal.
 
-      ![](./images/Visualization_images/viz_property_click.png)
+![](./images/Visualization_images/viz_property_click.png)
 
 * Now check **Show Filter Grid** checkbox from Chart Properties section. 
        
