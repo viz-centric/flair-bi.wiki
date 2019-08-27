@@ -21,7 +21,7 @@
 
 * When you click on **Print** option then its download one pdf file that have Visualization image in pdf file.
 
-** Demo of Print **
+**Demo of Print**
 
 ![enable edit](./images/Visualization_images/print.gif)
 
@@ -56,7 +56,7 @@
 
 * When you click on **Export** option then its download one cvs file that contain data for Visualization
 
-** Demo of Export**
+**Demo of Export**
 
 ![enable edit](./images/Visualization_images/export.gif)
 
@@ -73,7 +73,7 @@
 
 * When click on **Export to Excel** button its download Visualization data in excel file.
 
-** Demo of Data**
+**Demo of Data**
 
 ![enable edit](./images/Visualization_images/data.gif)
 
@@ -86,7 +86,7 @@
 
 * When you click on **Share** option then its allow to copy the link.
 
-** Demo of Share **
+**Demo of Share**
 
 ![enable edit](./images/Visualization_images/share.gif)
 
@@ -98,7 +98,7 @@
 
 * When you click on **delete** option then its delete Visualization.
 
-** Demo of Delete **
+**Demo of Delete**
 
 ![enable edit](./images/Visualization_images/deleteviz.gif)
 
@@ -110,6 +110,6 @@
 
 * When you click on **Duplicate Visualization** option then its create another visualization with same data and configuration.
 
-**Demo of Duplicate Visualization **
+**Demo of Duplicate Visualization**
 
 ![enable edit](./images/Visualization_images/duplicateviz.gif)
