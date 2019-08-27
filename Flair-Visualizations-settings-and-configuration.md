@@ -23,7 +23,7 @@
 
 **Demo of Print **
 
-![enable edit](./images/Visualization_images/printclick.png)
+![enable edit](./images/Visualization_images/print.gif)
 
  
 ### Settings
@@ -58,4 +58,4 @@
 
 **Demo of Export**
 
-![enable edit](./images/Visualization_images/printclick.png)
+![enable edit](./images/Visualization_images/export.gif)
