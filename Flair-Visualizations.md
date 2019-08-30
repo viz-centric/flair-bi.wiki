@@ -35,9 +35,9 @@
        
      
 # Introduction
-Data Visualization can be understood as a graphical presentation of data to uncover the underlying information that it holds and allow the users to identify the patterns present in it. By delivering information in a vibrant and interactive structure it facilitates users to make quick decisions based upon their roles. What makes a data visualization even more powerful is its ability to process data in real time allowing immediacy in making a decision. On contrary to batch or event-driven visualization real-time analytics is the state of the art tool for any individual or organisation who must take tactical or operational decisions on the fly.
+Data Visualization can be understood as a graphical presentation of data to uncover the underlying information that it holds and allow the users to identify the patterns present in it. By delivering information in a vibrant and interactive structure it facilitates users to make quick decisions based upon their roles. What makes a data visualization even more powerful is its ability to process data in real-time allowing immediacy in making a decision. On contrary to batch or event-driven visualization real-time analytics is the state of the art tool for any individual or organisation who must take tactical or operational decisions on the fly.
 
-With support for more than 20 different basic and advanced visualizations, the users can view the data from various dimensions whether it be for distribution analytics, relationship analytics or comparison analytics. The Flair BI visualization library is completely open source, allowing any data enthusiasts to use it to create their own custom Business Intelligence tool or simply use the visualizations in their personal projects.
+With support for more than 20 different basic and advanced visualizations, the users can view the data from various dimensions whether it be for distribution analytics, relationship analytics or comparison analytics. The Flair BI visualization library is completely open-source, allowing any data enthusiasts to use it to create their own custom Business Intelligence tool or simply use the visualizations in their personal projects.
 
 # Installation
 Flair-Visualizations can be installed via npm or bower. It is recommended to get Flair-Visualizations this way.
@@ -58,20 +58,20 @@ bower install flair-visualizations
       
 | Property Name     | Config Property Name  | Description                                       | Default Value | Possible Values      |
 |-------------------|-----------------------|---------------------------------------------------|---------------|----------------------|
-| Show X Axis       | showXaxis            | Boolean that says if x axis should be shown       | TRUE          | True|False            |
-| Show Y Axis       | showYaxis            | Boolean that says if y axis should be shown       | TRUE          | True|False            |
-| X Axis Colour     | xAxisColor           | Colour of X axis                                  | #676a6c       |                       |
-| Y Axis Colour     | yAxisColor           | Colour of Y axis                                  | #676a6c       |                       |
-| Show X Axis Label | showXaxisLabel       | Boolean that says if x axis label should be shown | TRUE          | True|False            |
-| Show Y Axis Label | showYaxisLabel       | Boolean that says if y axis label should be shown | TRUE          | True|False            |
+| Show X Axis       | showXaxis            | Boolean that says if x-axis should be shown       | TRUE          | True|False            |
+| Show Y Axis       | showYaxis            | Boolean that says if y-axis should be shown       | TRUE          | True|False            |
+| X Axis Colour     | xAxisColor           | Colour of X-axis                                  | #676a6c       |                       |
+| Y Axis Colour     | yAxisColor           | Colour of Y-axis                                  | #676a6c       |                       |
+| Show X Axis Label | showXaxisLabel       | Boolean that says if x-axis label should be shown | TRUE          | True|False            |
+| Show Y Axis Label | showYaxisLabel       | Boolean that says if y-axis label should be shown | TRUE          | True|False            |
 | Show Legend       | showLegend           | Boolean that says if legend should be shown       | TRUE          | True|False            |
 | Legend position   | legendPosition       | Legend position with sides                        | Top          | Top|bottom|left|right |
 | Show Grid         | showGrid             | Boolean to Show Grid or not                       | TRUE          | True|False            |
-| Stacked           | stacked              | Boolean that says if chart is stacked             | TRUE          | True|False            |        
+| Stacked           | stacked              | Boolean that says if the chart is stacked             | TRUE          | True|False            |        
 # Charts    
 
 ## CLUSTERED VERTICAL BAR CHART
-In Flair-BI, Clustered Vertical Bar Chart one type visualization that display the data from the same category into a cluster.
+In Flair-BI, Clustered Vertical Bar Chart one type of visualization that displays the data from the same category into a cluster.
 
 Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
 
@@ -98,7 +98,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
     
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -106,7 +106,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -116,15 +116,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Clustered Vertical Bar Chart allow **only one** dimension so select dimension from drop-down. 
+* Clustered Vertical Bar Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Clustered Vertical Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
+* Clustered Vertical Bar Chart allows selecting **one or more measure**, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -140,7 +140,7 @@ Two ways to create Visualizations :
 
      ![](./images/Visualization_images/add_measure_click1.png)
 
-* Click on **Build** option to build visualization. when you click on build visualization is render.
+* Click on **Build** option to build the visualization. When you click on build visualization will render.
 
     ![](./images/Visualization_images/build_click.png)
 
@@ -181,7 +181,7 @@ Two ways to create Visualizations :
 
 ## CLUSTERED HORIZONTAL BAR CHART
 
-In Flair-BI, Clustered horizontal Bar Chart one type visualization that display the data from the same category into a cluster.
+In Flair-BI, Clustered horizontal Bar Chart one type of visualization that displays the data from the same category into a cluster.
 
 Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
 
@@ -208,7 +208,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -216,7 +216,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -226,15 +226,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Clustered horizontal Bar Chart allow **only one** dimension so select dimension from drop-down. 
+* Clustered horizontal Bar Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Clustered horizontal Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
+* Clustered horizontal Bar Chart allows selecting **one or more measure**, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -291,7 +291,7 @@ Two ways to create Visualizations :
 
 ## STACKED HORIZONTAL BAR CHART
 
-In Flair-BI, Stacked horizontal Bar Chart one type visualization that display the data from the same category into a cluster.
+In Flair-BI, Stacked horizontal Bar Chart one type of visualization that displays the data from the same category into a cluster.
 
 Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
 
@@ -318,7 +318,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -326,7 +326,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -336,15 +336,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Stacked horizontal Bar Chart allow **only one** dimension so select dimension from drop-down. 
+* Stacked horizontal Bar Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Stacked horizontal Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
+* Stacked horizontal Bar Chart allows selecting **one or more measure**, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -402,7 +402,7 @@ Two ways to create Visualizations :
 ## STACKED VERTICAL BAR CHART
 
 
-In Flair-BI, Stacked Vertical Bar Chart one type visualization that display the data from the same category into a cluster.
+In Flair-BI, Stacked Vertical Bar Chart one type of visualization that displays the data from the same category into a cluster.
 
 Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
 
@@ -429,7 +429,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -437,7 +437,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -447,15 +447,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Stacked Vertical Bar Chart allow **only one** dimension so select dimension from drop-down. 
+* Stacked Vertical Bar Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Stacked Vertical Bar Chart allow to select **one or more measure**,select measures from drop-down and property for that.
+* Stacked Vertical Bar Chart allows selecting **one or more measure**, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -514,15 +514,15 @@ Two ways to create Visualizations :
 ## LINE CHART
 
 
-In Flair-BI, Line Chart is one type visualization that used to compare changes over the same period of time for more than one category.
+In Flair-BI, Line Chart is one type of visualization that used to compare changes over the same period of time for more than one category.
 
 **When to use Line Chart**
 
-* Line chart are used when you want to compare data for short and long time duration.
-* If your data change overt time than line chart is best option to show your data.
+* Line chart is used when you want to compare data for short and long time duration.
+* If your data change over time than the line chart is the best option to show your data.
 * Line chart is also used to compare changes over the same period of time for more than one category.
 
-### Create Line chart in Flair -BI
+### Create a Line chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
   ![enable edit](./images/Visualization_images/enable_edit.png)
@@ -545,7 +545,7 @@ In Flair-BI, Line Chart is one type visualization that used to compare changes o
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -553,7 +553,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -563,15 +563,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Line Chart allow **only one** dimension so select dimension from drop-down. 
+* Line Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Line Chart allow **one or more** measure,select measures from drop-down and property for that.
+* Line Chart allows **one or more** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -633,11 +633,11 @@ Two ways to create Visualizations :
 ## COMBO CHART
 
 
-In Flair-BI, Combo Chart is one type visualization that use to display different types of data in one chart. combo chart is combination of bar chart,line chart and area chart.
+In Flair-BI, Combo Chart is one type of visualization that use to display different types of data in one chart. combo chart is a combination of bar chart, line chart and area chart.
 
 **When to use Combo Chart**
 
-* Combo chart are used when you want to comparing different types of data in one chart.
+* Combo chart is used when you want to comparing different types of data in one chart.
 * Combo chart is best if you want to show how one category is effected by another category.
 
 ### Create Combo chart in Flair -BI
@@ -663,7 +663,7 @@ In Flair-BI, Combo Chart is one type visualization that use to display different
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -671,7 +671,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -681,15 +681,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Combo Chart allow **only one** dimension so select dimension from drop-down. 
+* Combo Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Combo Chart allow **one or more** measure,select measures from drop-down and property for that.
+* Combo Chart allows **one or more** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -749,11 +749,11 @@ Two ways to create Visualizations :
 
 ## PIE CHART
 
-In Flair-BI, Pie Chart one type visualization that show data comparison.
+In Flair-BI, Pie Chart one type of visualization that shows data comparison.
 
 ### When to use Pie chart
 * Pie charts are best to use when you are trying to compare parts of a whole. They do not show changes over time.
-* If you have a small number of categories to compare then pie chart is best option to show your data.
+* If you have a small number of categories to compare then the pie chart is the best option to show your data.
 * Pie charts used to display data in percentage and that percentage indicate each category that provided next to the corresponding slice of pie.
 
 ### Create Pie chart in Flair -BI
@@ -779,7 +779,7 @@ In Flair-BI, Pie Chart one type visualization that show data comparison.
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -787,7 +787,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -797,15 +797,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Pie Chart allow **only one** dimension so select dimension from drop-down. 
+* Pie Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Pie Chart allow **only one** measure,select measures from drop-down and property for that.
+* Pie Chart allows **only one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -849,14 +849,14 @@ Two ways to create Visualizations :
      
 ## DOUGHNUT CHART
 
-In Flair-BI, Doughnut Chart one type visualization that use to show data comparison. doughnut chart is a variant of the pie chart.
+In Flair-BI, Doughnut Chart one type of visualization that use to show data comparison. doughnut chart is a variant of the pie chart.
 
 ### When to use Doughnut chart
 * Doughnut charts are best to use when you are trying to compare parts of a whole. They do not show changes over time.
-* If you have a small number of categories to compare then pie chart is best option to show your data.
-If you want to display additional information like the total of all data values in center of the doughnut chart then you can use Doughnut chart.
+* If you have a small number of categories to compare then the pie chart is the best option to show your data.
+If you want to display additional information like the total of all data values in the center of the doughnut chart then you can use Doughnut chart.
 
-### Create Doughnut chart in Flair -BI
+### Create a Doughnut chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
   ![enable edit](./images/Visualization_images/enable_edit.png)
@@ -879,7 +879,7 @@ If you want to display additional information like the total of all data values 
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -887,7 +887,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -897,16 +897,16 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Doughnut Chart allow **only one** dimension so select dimension from drop-down. 
+* Doughnut Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Doughnut Chart allow **only one** measure,select measures from drop-down and property for that.
+* Doughnut Chart allows **only one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
    
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -959,10 +959,10 @@ Two ways to create Visualizations :
 
 ## GAUGE CHART
 
-In Flair-BI, Gauge charts is one type visualization used to compare source and target data.
+In Flair-BI, Gauge chart is one type of visualization used to compare source and target data.
 
 ### When to use Gauge chart
-* If you want compare one measure with anther measure.
+* If you want to compare one measure with another measure.
 * Highlight the gain for a goal.
 
 ### Create Gauge chart in Flair -BI
@@ -988,7 +988,7 @@ In Flair-BI, Gauge charts is one type visualization used to compare source and t
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -996,7 +996,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1006,11 +1006,11 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Gauge Chart allow **two** measure,select measures from drop-down and property for that.
+* Gauge Chart allows **two** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1066,12 +1066,12 @@ Two ways to create Visualizations :
 ## TABLE
 
 
-In Flair-BI, Table Chart is one type visualization that used display data in table format.
+In Flair-BI, Table Chart is one type of visualization that used display data in table format.
 
 **When to use Table Chart**
 
-* Display large amount of data.
-* Compare multiple dimension with one or more measure values.
+* Display a large amount of data.
+* Compare multiple dimension with one or more measured values.
 
 ### Create Table chart in Flair -BI
 
@@ -1096,7 +1096,7 @@ In Flair-BI, Table Chart is one type visualization that used display data in tab
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -1104,7 +1104,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1114,15 +1114,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Table Chart allow **one or more** dimension so select dimension from drop-down. 
+* Table Chart allows **one or more** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Table Chart allow **one or more** measure,select measures from drop-down and property for that.
+* Table Chart allows **one or more** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1184,15 +1184,15 @@ Two ways to create Visualizations :
 
        <kbd>![table](./images/Visualization_images/table.png)</kbd>		
 		
-## PIVOTTABLE
+## PivotTable
 
 
-In Flair-BI,Pivot Table Chart is one type visualization that used display data in table format and get summarized information.
+In Flair-BI, Pivot Table Chart is one type of visualization that used display data in table format and gets summarized information.
 
 **When to use Table Chart**
 
-* Display large amount of data.
-* If you want summarizes statistics date for dataset then pivot table in best choice.
+* Display a large amount of data.
+* If you want summarizes statistics date for dataset then pivot table is the best choice.
 
 ### Create Pivot Table chart in Flair -BI
 
@@ -1217,7 +1217,7 @@ In Flair-BI,Pivot Table Chart is one type visualization that used display data i
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -1225,7 +1225,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1235,15 +1235,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Pivot Table Chart allow **one or more** dimension so select dimension from drop-down. 
+* Pivot Table Chart allows **one or more** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Pivot Table Chart allow **one or more** measure,select measures from drop-down and property for that.
+* Pivot Table Chart allows **one or more** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1311,11 +1311,11 @@ Two ways to create Visualizations :
 ## MAP
 
 
-In Flair-BI, Map Chart one type visualization that show data comparison.
+In Flair-BI, Map Chart one type of visualization that shows data comparison.
 
 ### When to use Map chart
-*  Map chart is use to compare data and show in geographical regions.
-*  Map chart is use when you have geographical regions in your data for example countries
+*  Map chart is used to compare data and show in geographical regions.
+*  Map chart is used when you have geographical regions in your data for example countries
 
 ### Create Map chart in Flair -BI
 
@@ -1340,7 +1340,7 @@ In Flair-BI, Map Chart one type visualization that show data comparison.
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -1348,7 +1348,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1358,15 +1358,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Map Chart allow **only one** dimension so select dimension from drop-down. 
+* Map Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Map Chart allow **only one** measure,select measures from drop-down and property for that.
+* Map Chart allows **only one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1414,7 +1414,7 @@ Two ways to create Visualizations :
 
 ## TREEMAP
 
-In Flair-BI, Treemap Chart one type visualization that representing hierarchical data in a tree-like structure.
+In Flair-BI, Treemap Chart one type of visualization representing hierarchical data in a tree-like structure.
 
 ### When to use Treemap chart
 * If you have a display large amount of hierarchical data then treemap is best option to show your data.
@@ -1433,17 +1433,17 @@ In Flair-BI, Treemap Chart one type visualization that representing hierarchical
 
    ![](./images/Visualization_images/treemapclick.png)
 
-* when you click on Tree map its open one **empty container**.
+* when you click on Treemap its open one **empty container**.
 
    ![](./images/Visualization_images/chart_empty_container.png)
 
-* Tree map container has some options like **tools, live, refresh** etc... click on **tools option**. 
+* Treemap container has some options like **tools, live, refresh** etc... click on **tools option**. 
 
     ![](./images/Visualization_images/tool_click.png)
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -1451,7 +1451,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1461,15 +1461,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Tree map allow **one or two** dimension so select dimension from drop-down. 
+* Treemap allows **one or two** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Tree map allow **only one** measure,select measures from drop-down and property for that.
+* Treemap allow **only one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1527,11 +1527,11 @@ Two ways to create Visualizations :
 ## HEATMAP
 
 
-In Flair-BI, Heatmap Chart one type visualization that use to dsiplay graphical representations of data that utilize color-coded systems
+In Flair-BI, Heatmap Chart one type of visualization that use to display graphical representations of data that utilize colour-coded systems
 
 
 ### When to use Heatmap chart
-* If you want to hightlight the data base on the volume of data then heatmap  chart is used.
+* If you want to highlight the database on the volume of data then heatmap chart is used.
 
 ### Create Heatmap in Flair -BI
 
@@ -1546,7 +1546,7 @@ In Flair-BI, Heatmap Chart one type visualization that use to dsiplay graphical 
 
    ![](./images/Visualization_images/heatmapclick.png)
 
-* when you click on Tree map its open one **empty container**.
+* when you click on Treemap its open one **empty container**.
 
    ![](./images/Visualization_images/chart_empty_container.png)
 
@@ -1556,7 +1556,7 @@ In Flair-BI, Heatmap Chart one type visualization that use to dsiplay graphical 
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -1564,7 +1564,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1574,15 +1574,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Heatmap allow **one or two** dimension so select dimension from drop-down. 
+* Heatmap allow **one or two** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Heatmap allow **one or more** measure,select measures from drop-down and property for that.
+* Heatmap allow **one or more** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1676,7 +1676,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1686,15 +1686,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Box plot Chart allow **only one** dimension so select dimension from drop-down. 
+* Box plot Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Box plot Chart allow to select **Five measure**,select measures from drop-down and property for that.
+* Box plot Chart allows selecting **Five measure**, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1744,7 +1744,7 @@ Two ways to create Visualizations :
 	
 ## TEXT OBJECT
 
-In Flair-BI, Text object is one type visualization that use to display text information with formatting.
+In Flair-BI, the Text object is one type of visualization that use to display text information with formatting.
 
 ### Create Text object in Flair -BI
 
@@ -1759,7 +1759,7 @@ In Flair-BI, Text object is one type visualization that use to display text info
 
    ![](./images/Visualization_images/textobjectclick.png)
 
-* when you click on text object its open one **empty container**.
+* when you click on the text object its open one **empty container**.
 
    ![](./images/Visualization_images/chart_empty_container.png)
 
@@ -1769,7 +1769,7 @@ In Flair-BI, Text object is one type visualization that use to display text info
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -1777,7 +1777,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1787,11 +1787,11 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Text object allow **one or more** measures so select dimension from drop-down. 
+* Text object allow **one or more** measures so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1807,18 +1807,18 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/build_click.png)
 
-### Demo of Text object
+### Demo of the Text object
 
   ![](./images/Visualization_images/textobject.gif)
 
 ## SCATTER PLOT CHART
 
-In Flair-BI, Scatter plot Chart one type visualization that display relationship between two measure.
+In Flair-BI, Scatter plot Chart one type of visualization that displays the relationship between two measures.
 
 Open Flair BI application and create one data-set after that using that data-set create dashboard and view. [see how to create dashboard and view](https://github.com/viz-centric/flair-bi/wiki/Tutorial---Get-Started-with-VizCentric-Flair-BI)
 
 ### When to use Scatter plot chart
-* Display relationships between two measure.
+* Display relationships between two measures.
 * Display large number of data-set without regard to time
 
 ### Create Scatter plot Chart in Flair -BI
@@ -1844,7 +1844,7 @@ Open Flair BI application and create one data-set after that using that data-set
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -1852,7 +1852,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1862,15 +1862,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Scatter plot Chart allow **two** dimension so select dimension from drop-down. 
+* Scatter plot Chart allows **two** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Scatter plot Chart allow to select **three**,select measures from drop-down and property for that.
+* Scatter plot Chart allows selecting **three**, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -1928,13 +1928,13 @@ Two ways to create Visualizations :
 ## INFOGRAPHICS CHART 
 
 
-In Flair-BI, Infographic charts is one type visualization used highlight the KPI information.
+In Flair-BI, the Infographic chart is one type of visualization used highlight the KPI information.
 
 ### When to use Infographic chart
-* When you want to monitory the performance of process.
+* When you want to monitor the performance of KPI.
 * Measure the gap between source and target.
 
-### Create Infographic chart in Flair -BI
+### Create an Infographic chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
   ![enable edit](./images/Visualization_images/enable_edit.png)
@@ -1957,7 +1957,7 @@ In Flair-BI, Infographic charts is one type visualization used highlight the KPI
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -1965,7 +1965,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -1975,15 +1975,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Infographic Chart allow **only one** dimension so select dimension from drop-down. 
+* Infographic Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Infographic Chart allow **only one** measure,select measures from drop-down and property for that.
+* Infographic Chart allows **only one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -2006,10 +2006,10 @@ Two ways to create Visualizations :
 
 ## KPI CHART        
 
-In Flair-BI, KPI charts is one type visualization used highlight the KPI information.
+In Flair-BI, KPI charts are one type of visualization used to highlight the KPI information.
 
 ### When to use KPI chart
-* When you want to monitory the performance of process.
+* When you want to monitor the performance of KPI.
 * Measure the gap between source and target.
 
 ### Create KPI chart in Flair -BI
@@ -2035,7 +2035,7 @@ In Flair-BI, KPI charts is one type visualization used highlight the KPI informa
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -2043,7 +2043,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -2053,11 +2053,11 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* KPI Chart allow **one or two** measure,select measures from drop-down and property for that.
+* KPI Chart allows **one or two** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -2080,12 +2080,12 @@ Two ways to create Visualizations :
 
 ## BULLET CHART
 
-In Flair-BI, Bullet Chart is one type visualization that used to compare you source value with target value for multiple entity in single category.
+In Flair-BI, Bullet Chart is one type of visualization that used to compare you source value with the target value for multiple entries in a single category.
 
 **When to use Bullet Chart**
 
-* When you want to monitory the progress towards the target. 
-* If you want to check performance of data then also bullet chart is use.
+* When you want to monitor the progress towards the target. 
+* If you want to check performance of data then also bullet chart is used.
 
 ### Create Bullet chart in Flair -BI
 
@@ -2109,7 +2109,7 @@ In Flair-BI, Bullet Chart is one type visualization that used to compare you sou
     ![](./images/Visualization_images/tool_click.png)
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -2117,7 +2117,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -2127,15 +2127,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Bullet Chart allow **only one** dimension so select dimension from drop-down. 
+* Bullet Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Bullet Chart allow **two** measure,select measures from drop-down and property for that.
+* Bullet Chart allows **two** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -2162,7 +2162,7 @@ Two ways to create Visualizations :
 
 ## CHORD DIAGRAM
 
-In Flair-BI, chord diagram is one type visualization that used to display interrelationships between entities.
+In Flair-BI, chord diagram is one type of visualization that used to display interrelationships between entities.
 
 **When to use Chord diagram** 
 
@@ -2190,7 +2190,7 @@ In Flair-BI, chord diagram is one type visualization that used to display interr
     ![](./images/Visualization_images/tool_click.png)
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -2198,7 +2198,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -2208,15 +2208,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Chord Diagrams allow **two** dimension so select dimension from drop-down. 
+* Chord Diagrams allow **two** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Chord Diagrams allow **one** measure,select measures from drop-down and property for that.
+* Chord Diagrams allow **one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -2243,13 +2243,13 @@ Two ways to create Visualizations :
 
 ## SANKEY CHART
 
-In Flair-BI, Sankey Chart is one type visualization that used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
+In Flair-BI, Sankey Chart is one type of visualization that used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
 
 **When to use Sankey Chart**
 
-* Show relations between two dimension. how one category is related with anther category.   
+* Show relations between two-dimension. how one category is related to another category.   
 
-### Create Sankey chart in Flair -BI
+### Create a Sankey chart in Flair -BI
 
 * Click on the toggle to enable **EDIT** mode.
   ![enable edit](./images/Visualization_images/enable_edit.png)
@@ -2271,7 +2271,7 @@ In Flair-BI, Sankey Chart is one type visualization that used to display flows a
     ![](./images/Visualization_images/tool_click.png)
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -2279,7 +2279,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -2289,15 +2289,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Sankey Chart allow **two** dimension so select dimension from drop-down. 
+* Sankey Chart allows **two** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Sankey Chart allow **one** measure,select measures from drop-down and property for that.
+* Sankey Chart allows **one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -2350,7 +2350,7 @@ Two ways to create Visualizations :
 
 ## PIE GRID CHART
 
-In Flair-BI, Pie Grid Chart one type visualization that show data comparison in percentage.
+In Flair-BI, Pie Grid Chart one type of visualization that shows data comparison in percentage.
 
 ### When to use Pie chart Grid
 * Pie Grid charts are best to use when you are trying to compare data in percentage
@@ -2378,7 +2378,7 @@ In Flair-BI, Pie Grid Chart one type visualization that show data comparison in 
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -2386,7 +2386,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -2396,15 +2396,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Pie Grid Chart allow **only one** dimension so select dimension from drop-down. 
+* Pie Grid Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Pie Grid Chart allow **only one** measure,select measures from drop-down and property for that.
+* Pie Grid Chart allows **only one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
@@ -2435,7 +2435,7 @@ Two ways to create Visualizations :
 
 ## NUMBER GRID CHART
 
-In Flair-BI,Number Grid Chart one type visualization that show data comparison in percentage.
+In Flair-BI, Number Grid Chart one type of visualization that shows data comparison in percentage.
 
 ### When to use Number Grid chart
 * Number Grid charts are best to use when you are trying to compare data in percentage
@@ -2463,7 +2463,7 @@ In Flair-BI,Number Grid Chart one type visualization that show data comparison i
 
   
 Two ways to create Visualizations :
-*  using setting option
+*  using the setting option
 *  using drag-drop option
 
 ### Steps for setting option
@@ -2471,7 +2471,7 @@ Two ways to create Visualizations :
 
     ![](./images/Visualization_images/setting_click.png)
 
-* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set property of charts.
+* when you click on settings option its open settings right side setting penal that allow to select **dimension and measure** for charts and set the property of charts.
     
 * Click on **viz-properties** tab to set visualization properties.
 
@@ -2481,15 +2481,15 @@ Two ways to create Visualizations :
 
    ![](./images/Visualization_images/data_property_click.png)
 
-* Number Grid Chart allow **only one** dimension so select dimension from drop-down. 
+* Number Grid Chart allows **only one** dimension so select dimension from the drop-down. 
 
    ![](./images/Visualization_images/add_dimension_click.png)
 
-* Number Grid Chart allow **only one** measure,select measures from drop-down and property for that.
+* Number Grid Chart allows **only one** measure, select measures from drop-down and property for that.
 
    ![](./images/Visualization_images/add_measure_click.png)
 
-* Click on save button so you can see visualization in render.
+* Click on save button so you can see the visualization render.
 
 ### Steps for drag-drop option
 
