@@ -1,8 +1,8 @@
 ## Filter slider in Flair-BI
 
-Filter slider is use to filter data in visualization. if you have visualization with large amount of data the we can use filter grid option.
+Filter slider is used to filter data in a visualization. if you have visualization with a large amount of data we can use filter grid option.
 
-Filter slider is use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
+Filter slider is used with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
 
 If you want to use filter slider in your visualization then check just need to check **Show Filter Grid** option from **Chart Properties** in right side penal.
 
