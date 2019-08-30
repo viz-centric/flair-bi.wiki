@@ -6,7 +6,7 @@ Filter slider is use with **Clustered Vertical Bar Chart, Clustered Horizontal B
 
 If you want to use filter slider in your visualization then check just need to check **Show Filter Grid** option from **Chart Properties** in right side penal.
 
-## How to create filter slider
+## How to create a filter slider
 
 * Create any visualization from the following **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart** 
 
