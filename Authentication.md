@@ -6,23 +6,23 @@ The **Flair BI** application uses spring security to manage authentication and a
   2. LDAP
   3. Okta
 
-The authorization will always be handled by the application layer.
-Flair-Bi is a single page application and the entire application is built on the REST principles. All the requests to the application are secured except few like login page, reset password which requires anonymous access.
+The application layer will always handle the authorization.
+Flair-Bi is a single page application, and the entire application is built on the REST principles. All the requests to the application are secured except few like login page, reset password which requires anonymous access.
 
 # How it works
 
 ## Application
 When a user provides the credentials, those credentials are validated with the authentication filter chain. Application authentication is the first filter in the chain that tries to validate the user credentials.
 If user credentials are valid upon checking with the database, the user will be authenticated and redirected to the home page.
-If the user credentials are not valid then spring security tries to validate this user with the next authentication mechanism in the filter chain.
+If the user credentials are not valid, then spring security tries to validate this user with the next authentication mechanism in the filter chain.
 
 ### Configuration
 This works with the default installation.
 
 
 ## LDAP
-If the application layer authentication fails then user credentials are validated with the configured LDAP server.
-If the user credentials are valid then the user will be replicated to the application database with a random hashed password.
+If the application layer authentication fails, then user credentials are validated with the configured LDAP server.
+If the user credentials are valid, then the user will be replicated to the application database with a random hashed password.
 
 We are replicating the user to the application database to manage user authorization for dashboards and views.
 
@@ -40,7 +40,7 @@ Above settings, information can be taken from LDAP server
 
 
 ## Okta
-User can authenticate using Okta which acts as an identity provider. Once the user is authenticated using Okta user information is replicated to the application database to handle authorizations.
+User can authenticate using Okta, which acts as an identity provider. Once the user is authenticated using Okta user information is replicated to the application database to handle authorizations.
 
 ### Configuration
 This can be configured in application-`<profile>`.yml file under security and oauth2
@@ -63,5 +63,3 @@ security:
             preferTokenInfo:        
 ```
 Above settings information can be taken from okta idp.
-
-
