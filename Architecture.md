@@ -1,8 +1,8 @@
 # Introduction
 
-**Flair BI** is a highly available, cloud-native, distributed system which is built to address the need of organizations looking to scale their business and operational intelligence workloads. With the increasing adaptability of cloud and demand for real-time event-driven insights, it has become very challenging to scale some of the last decades BI tools, as they tend to scale vertically and its cost of ownership grows exponentially.
+**Flair BI** is a highly available, cloud-native, distributed system which is built to address the need of organizations looking to scale their business and operational intelligence workloads. With the increasing adaptability of cloud and demand for real-time event-driven insights, it has become very challenging to scale some of the traditional BI tools as they tend to scale vertically and its cost of ownership grows exponentially.
 
-With these as our major drivers, we started off with Flair-BI which has been built to solve the following problems:
+With these as our major drivers, we started off with Flair-BI, which has been built to solve the following problems:
 - Scalable
 - Event-driven
 - Reduced cost of ownership
@@ -17,7 +17,7 @@ With these as our major drivers, we started off with Flair-BI which has been bui
 ## Motivation and Rationale
 A decade ago, it was fine to have a BI tool, which would read the data from data warehouse systems, load it into a BI applications memory and perform operations on that data and serve the results to its users. All of this was, and the BI application would have to reload data periodically to make sure it serves up to date information. This was all good until the data volumes have stopped fitting into the applications memory and the only way you could scale these applications is vertically or in some cases, duplicate the cache in multiple servers and facilitate more users to gain insights by load balancing the traffic. 
 
-Flair-BI achieves scalability by adding more nodes to overloaded components which enables the application to scale horizontally without any downtime and also scales down when the utilization comes down using `docker` and `kubernetes` which makes it **cloud native**. All the queries are executed at the source by leveraging the power of rapidly growing performant data storage and processing systems. This gives users to use their existing data sources without having to duplicate any data in the application layer in Flair BI. 
+Flair-BI achieves scalability by adding more nodes to overloaded components which enables the application to scale horizontally without any downtime and also scales down when the utilization comes down using `docker` and `Kubernetes` which makes it **cloud native**. All the queries are executed at the source by leveraging the power of rapidly growing performant data storage and processing systems. This gives users to use their existing data sources without having to duplicate any data in the application layer in Flair BI. 
 
 In most of the traditional BI tools, there is an intermediatory data storage layer which needs to be created. With increasing volume of data and cloud adaptability, keeping intermediatory data in sync is a very challenging task, and of course, the egress costs in a cloud environment (if the BI solution is hosted on-prem) empties up your wallet.
 
