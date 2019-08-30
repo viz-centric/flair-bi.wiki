@@ -15,11 +15,11 @@
 
 ### Print
 
-* Print option is use to download report in pdf format
+* Print option is used to download the report in pdf format
 
 ![enable edit](./images/Visualization_images/printclick.png)
 
-* When you click on **Print** option then its download one pdf file that have Visualization image in pdf file.
+* When you click on **Print** option then its download one pdf file that has Visualization image in the pdf file.
 
 **Demo of Print**
 
@@ -28,7 +28,7 @@
  
 ### Settings
 
-* Settings option is use for set configuration for Visualization
+* Settings option is used for set configuration for Visualization
 
 ![enable edit](./images/Visualization_images/setting.png)
 
@@ -39,7 +39,7 @@
 
 ### Data Constraints
 
-* Data Constraints option is use to filter data for Visualization
+* Data Constraints option is used to filter data for Visualization
 
 ![enable edit](./images/Visualization_images/datacon.png)
 
@@ -50,11 +50,11 @@
 
 ### Export
 
-* Export option is use to download data for Visualization
+* Export option is used to download data for Visualization
 
 ![enable edit](./images/Visualization_images/export.png)
 
-* When you click on **Export** option then its download one cvs file that contain data for Visualization
+* When you click on **Export** option then its download one CSV file that contain data for Visualization
 
 **Demo of Export**
 
@@ -63,13 +63,13 @@
 
 ### Data
 
-* Data option is use to display data for Visualization
+* Data option is used to display data for Visualization
 
 ![enable edit](./images/Visualization_images/data.png)
 
 * When you click on **Data** option then its display Data popup.
 
-* Data option also allow to **Export to Excel** option.
+* Data option also allows to **Export to Excel** option.
 
 * When click on **Export to Excel** button its download Visualization data in excel file.
 
@@ -80,7 +80,7 @@
 
 ### Share
 
-* Share option is use to share the Visualization link.
+* Share option is used to share the Visualization link.
 
 ![enable edit](./images/Visualization_images/share.png)
 
@@ -92,7 +92,7 @@
 
 ### Delete
 
-* Delete option is use to delete Visualization from dashboard.
+* Delete option is used to delete Visualization from the dashboard.
 
 ![enable edit](./images/Visualization_images/delete.png)
 
@@ -104,7 +104,7 @@
 
 ### Duplicate Visualization
 
-* Duplicate Visualization option is use to create copy of visualization in dashboard.
+* Duplicate Visualization option is used to create a copy of visualization in the dashboard.
 
 ![enable edit](./images/Visualization_images/duplicateviz.png)
 
@@ -128,16 +128,16 @@
 
 # Global Configuration in Flair Visualizations
 
-some common properties that use in all most all visualizations or more then one visualizations
+some common properties that use in all most all visualizations or more than one visualizations
 
-### Show X Axis: 
-  * Show X Axis property is used to **hide or show x Axis** in visualizations.
+### Show X-Axis: 
+  * Show X-Axis property is used to **hide or show x Axis** in visualizations.
   * Use with  **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
   * Default Value is **TRUE**
   * Possible value is **TRUE** or **False**
 
-### Show Y Axis: 
-  * Show Y Axis property is used to **hide or show Y Axis** in visualizations.
+### Show Y-Axis: 
+  * Show Y-Axis property is used to **hide or show Y-Axis** in visualizations.
   * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
   * Default Value is **TRUE**
   * Possible value is **TRUE** or **False**
@@ -154,14 +154,14 @@ some common properties that use in all most all visualizations or more then one 
   * Default Value is ![#676a6c](./images/Visualization_images//axis_colour.png) `#676a6c`
   * Possible value is **any colour name or colour code**
 
-### Show X Axis Label:
-  * Show X Axis Label property is used to **hide or show** axis label in visualizations.
+### Show X-Axis Label:
+  * Show X-Axis Label property is used to **hide or show** axis label in visualizations.
   * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
   * Default Value is **TRUE**
   * Possible value is **TRUE** or **False**
 
-### Show Y Axis Label:
-  * Show Y Axis Label property is used to **hide or show** axis label in visualizations.
+### Show Y-Axis Label:
+  * Show Y-Axis Label property is used to **hide or show** axis label in visualizations.
   * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
   * Default Value is **TRUE**
   * Possible value is **TRUE** or **False**
