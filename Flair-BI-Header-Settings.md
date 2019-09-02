@@ -52,3 +52,13 @@ If you enable Threshold Alert and click on visualization then its open **Schedul
 Bookmarks in Flair BI let you save specific selection states to which they want to return later, you can just save the selection by creating a bookmark by clicking on the button on the canvas menu.
 
 [For more details](https://github.com/viz-centric/flair-bi/wiki/Flair-Bookmarks)
+
+## Print
+
+Print option is used to download the report in pdf format. when you click on Print option its download pdf file that contain all the visualization in dashboard.
+
+# Full Screen
+
+Full Screen is use to display visualization in full screen mode. 
+
+ 
