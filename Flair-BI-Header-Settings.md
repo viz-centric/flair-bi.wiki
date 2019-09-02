@@ -39,4 +39,16 @@ Reset option is use to remove all filter form dashboard
 
 ## Edit
 
-Edit option is use to enable edit mode in dashboard
+Edit option is use to enable edit mode in dashboard. ones you enable edit mode you can able to create visualizations or edit visualizations
+
+## Threshold Alert
+
+Threshold Alert option is use to enable Threshold Alert for visualizations. ones you enable Threshold Alert you can able to **Schedule Threshold Alert Report** vie clicking on visualizations.
+
+If you enable Threshold Alert and click on visualization then its open **Schedule Threshold Alert Report** popup.
+
+## Bookmark
+
+Bookmarks in Flair BI let you save specific selection states to which they want to return later, you can just save the selection by creating a bookmark by clicking on the button on the canvas menu.
+
+[For more details](https://github.com/viz-centric/flair-bi/wiki/Flair-Bookmarks)
