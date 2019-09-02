@@ -33,7 +33,7 @@ For more information, see [Stacked Horizontal Bar Char](https://github.com/viz-c
 <kbd>![Line Chart](./images/Visualization_images/line.png)</kbd>
 >Line Chart is used to compare changes over the same period of time for more than one category.
 
-For more information, see [Line Char](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#LINE_CHART).
+For more information, see [Line chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#LINE_CHART).
 
 ### Combo Chart
 <kbd>![Combo chart](./images/Visualization_images/combo.png)</kbd> 
