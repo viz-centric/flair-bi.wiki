@@ -77,7 +77,7 @@ For more information, see [Pivot Table](https://github.com/viz-centric/flair-bi/
 
 
 ### KPI
-![KPI](https://github.com/viz-centric/flair-bi/blob/doc_images/docs/images/Visualization_images/KPI.png)
+![KPI](https://github.com/viz-centric/flair-bi/raw/doc_images/docs/images/Visualization_images/KPI.png)
 
 For more information, see [KPI](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#KPI_CHART).
 
