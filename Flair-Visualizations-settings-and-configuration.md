@@ -34,7 +34,7 @@
 
 * When you click on **Settings** option then its open right side penal that use to set properties of Visualization
 
-[how to use settings option for Visualization](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations)
+[how to use settings option for Visualization](https:/github.com/viz-centric/flair-bi/wiki/Flair-Visualizations)
 
 
 ### Data Constraints
@@ -45,7 +45,7 @@
 
 * When you click on **Data Constraints** option then its open Data Constraints popup
 
-[how to use Data Constraints](https://github.com/viz-centric/flair-bi/wiki/Data-Constraints)
+[how to use Data Constraints](https:/github.com/viz-centric/flair-bi/wiki/Data-Constraints)
 
 
 ### Export
@@ -116,11 +116,11 @@
 
 ### Schedule Report
 
-[how to Schedule Report ](https://github.com/viz-centric/flair-bi/wiki/Scheduler-Report)
+[how to Schedule Report ](https:/github.com/viz-centric/flair-bi/wiki/Scheduler-Report)
 
 ### Schedule Threshold Alert Report
 
-[how to Schedule Threshold Alert Report ](https://github.com/viz-centric/flair-bi/wiki/Schedule-Threshold-Alert-Report)
+[how to Schedule Threshold Alert Report ](https:/github.com/viz-centric/flair-bi/wiki/Schedule-Threshold-Alert-Report)
 
 
 ## Flair Visualizations configuration 
@@ -145,13 +145,13 @@ some common properties that use in all most all visualizations or more than one 
 ### X Axis Colour: 
   * X Axis Colour property is used to **set colour of X Axis** in visualizations.
   * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
-  * Default Value is ![#676a6c](./images/Visualization_images//axis_colour.png) `#676a6c`
+  * Default Value is ![#676a6c](./images/Visualization_images/axis_colour.png) `#676a6c`
   * Possible value is **any colour name or colour code**
 
 ### Y Axis Colour: 
   * Y Axis Colour property is used to **set colour of Y Axis** in visualizations.
   * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
-  * Default Value is ![#676a6c](./images/Visualization_images//axis_colour.png) `#676a6c`
+  * Default Value is ![#676a6c](./images/Visualization_images/axis_colour.png) `#676a6c`
   * Possible value is **any colour name or colour code**
 
 ### Show X-Axis Label:
