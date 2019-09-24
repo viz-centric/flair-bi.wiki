@@ -1,139 +1,167 @@
-# Visualization types in Flair BI
-## Flair BI visualizations
+# Flair Visualizations settings and configuration 
 
-Data Visualization can be understood as a graphical presentation of data to uncover the underlying information that it holds and allow the users to identify the patterns present in it. By delivering information in a vibrant and interactive structure it facilitates users to make quick decisions based upon their roles. What makes a data visualization even more powerful is its ability to process data in real time allowing immediacy in making a decision. On contrary to batch or event-driven visualization real-time analytics is the state of the art tool for any individual or organisation who must take tactical or operational decisions on the fly.
+## Flair Visualizations settings inside tools option
 
-## List of visualizations available in Flair BI
+*  Print
+*  Settings
+*  Data Constraints
+*  Export
+*  Data
+*  Share
+*  Delete
+*  Duplicate Visualization
+*  Schedule Report
+*  Schedule Threshold Alert Report
 
-With support for more than 20 different basic and advanced visualizations, the users can view the data from various dimensions whether it be for distribution analytics, relationship analytics or comparison analytics. The Flair BI visualization library is completely open source, allowing any data enthusiasts to use it to create their own custom Business Intelligence tool or simply use the visualizations in their personal projects.
+### Print
 
-### Clustered Vertical Bar Chart
-<kbd>![Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart.png)</kbd>
+* Print option is used to download the report in pdf format
 
-Clustered vertical bar charts are used to display the data from the same category into a cluster. The data within the same category can be compared with each group as well as with data from another category.
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/printclick.png)
 
-For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#CLUSTERED_VERTICAL_BAR_CHART).
+* When you click on **Print** option then its download one pdf file that has Visualization image in the pdf file.
 
-### Clustered Horizontal Bar Chart
+**Demo of Print**
 
-<kbd>![Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/Clustered%20Horizontal%20Bar%20Chart.png)</kbd>
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/print.gif)
 
-For more information, see [Clustered Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#CLUSTERED_HORIZONTAL_BAR_CHART).
+ 
+### Settings
 
-### Stacked Vertical Bar Chart
-<kbd>![Stacked  Vertical Bar Chart](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/Stacked%20Vertical%20Bar%20Chart.png)</kbd>
+* Settings option is used for set configuration for Visualization
 
-For more information, see [Stacked Vertical Bar Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#STACKED_VERTICAL_BAR_CHART).
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/setting.png)
 
-### Stacked Horizontal Bar Chart
-<kbd>![/Stacked Horizontal Bar Chart.](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/Stacked%20Horizontal%20Bar%20Chart.png)</kbd>
+* When you click on **Settings** option then its open right side penal that use to set properties of Visualization
 
-For more information, see [Stacked Horizontal Bar Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#STACKED_HORIZONTAL_BAR_CHART).
-
-### Line Chart
-<kbd>![Line Chart](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/line.png)</kbd>
->Line Chart is used to compare changes over the same period of time for more than one category.
-
-For more information, see [Line chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#LINE_CHART).
-
-### Combo Chart
-<kbd>![Combo chart](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/combo.png)</kbd> 
-
->Combo chart combination of bar charts,line chart and area chart.
-
-For more information, see [Combo Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#COMBO_CHART).
-
-### Scatter plot
-<kbd>![Scatter plot](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/Scatter%20plot.png)</kbd>
-
-For more information, see [Scatter Plot](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#SCATTER_PLOT_CHART).
-
-### Pie Chart
-<kbd>![pie chart](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/pie.png)</kbd>
->A pie chart is best used when trying to work out the composition of something
-
-For more information, see [Pie Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIE_CHART).
-
-### Doughnut Chart
-<kbd>![Doughnut chart](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/Doughnut.png)</kbd>
->Doughnut charts are the same as Pie charts. Its show the relationship of parts to a whole.
-
-For more information, see [Doughnut Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#DOUGHNUT_CHART).
-
-### Gauge plot
-<kbd>![gauge](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/gauge.png)</kbd>
->Gauge charts is used to compare source and target values.
-
-For more information, see [Gauge Plot](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#GAUGE_CHART).
-
-### Table
-<kbd>![table](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/table.png)</kbd>
-
-For more information, see [Table](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#TABLE).
-
-### Pivot Table
-<kbd>![pivot table](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/pivot%20table.png)</kbd>
-
-For more information, see [Pivot Table](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIVOTTABLE).
+[how to use settings option for Visualization](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations)
 
 
-### KPI
-<kbd>![KPI](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/KPI.png)</kbd>
+### Data Constraints
 
-For more information, see [KPI](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#KPI_CHART).
+* Data Constraints option is used to filter data for Visualization
 
-### Info-graphic
-<kbd>![info-graph](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/info-graph.png)</kbd>
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/datacon.png)
 
-For more information, see [Info-graphic](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#INFOGRAPHICS_CHART).
+* When you click on **Data Constraints** option then its open Data Constraints popup
 
-
-### Map
-<kbd>![Map chart](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/map.png)</kbd>
-
-For more information, see [Map Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#MAP).
-
-### Tree Map
-<kbd>![treemap](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/treemap.png)</kbd>
->The treemap chart is used for representing hierarchical data in a tree-like structure.
-
-For more information, see [Treemap](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#TREEMAP).
-
-### Heat Map
-<kbd>![](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/heatmap.png)</kbd>
->Heat Maps are graphical representations of data that utilize color-coded systems
-
-For more information, see [Heat Map](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#HEATMAP).
+[how to use Data Constraints](https://github.com/viz-centric/flair-bi/wiki/Data-Constraints)
 
 
-### Box Plot
-<kbd>![Box Plot](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/boxplot.png)</kbd>
-For more information, see [Box Plot](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#BOXPLOT-CHART).
+### Export
 
-### Text Object
-<kbd>![Text object](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/textobject.png)</kbd>
+* Export option is used to download data for Visualization
 
-### Bullet Chart
-<kbd>![bullet](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/bullet.png)</kbd>
->Bullet charts are used to display performance data.
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/export.png)
 
-For more information, see [Bullet Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#BULLET_CHART).
+* When you click on **Export** option then its download one CSV file that contain data for Visualization
+
+**Demo of Export**
+
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/export.gif)
 
 
-### Chord Diagram
-<kbd>![Chord diagram](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/chord.png)</kbd>
->Chord diagram is used to display interrelated data arranged around a circle, and the quantities between each pair of items.
+### Data
 
-### Sankey
-<kbd>![](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/sankey.png)</kbd>
->Sankey chart is used to display flows and their quantities. Arrows of various thickness are used to visualise the quantity in each flow as well as the direction or path in which they flow.
+* Data option is used to display data for Visualization
 
-For more information, see [Sankey Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#SANKEY-CHART).
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/data.png)
 
-### Pie Grid
-<kbd>![Pie Grid](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/piegrid.png)</kbd>
-For more information, see [Pie Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#PIE-GRID-CHART).
+* When you click on **Data** option then its display Data popup.
 
-### Number Grid
-<kbd>![Number Grid](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/numbergrid.png)</kbd>
-For more information, see [Number Grid](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#NUMBER-GRID-CHART).
+* Data option also allows to **Export to Excel** option.
+
+* When click on **Export to Excel** button its download Visualization data in excel file.
+
+**Demo of Data**
+
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/data.gif)
+
+
+### Share
+
+* Share option is used to share the Visualization link.
+
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/share.png)
+
+* When you click on **Share** option then its allow to copy the link.
+
+**Demo of Share**
+
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/share.gif)
+
+### Delete
+
+* Delete option is used to delete Visualization from the dashboard.
+
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/delete.png)
+
+* When you click on **delete** option then its delete Visualization.
+
+**Demo of Delete**
+
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/deleteviz.gif)
+
+### Duplicate Visualization
+
+* Duplicate Visualization option is used to create a copy of visualization in the dashboard.
+
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/duplicateviz.png)
+
+* When you click on **Duplicate Visualization** option then its create another visualization with same data and configuration.
+
+**Demo of Duplicate Visualization**
+
+![enable edit](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images/duplicateviz.gif)
+
+### Schedule Report
+
+[how to Schedule Report ](https://github.com/viz-centric/flair-bi/wiki/Scheduler-Report)
+
+### Schedule Threshold Alert Report
+
+[how to Schedule Threshold Alert Report ](https://github.com/viz-centric/flair-bi/wiki/Schedule-Threshold-Alert-Report)
+
+
+## Flair Visualizations configuration 
+
+
+# Global Configuration in Flair Visualizations
+
+some common properties that use in all most all visualizations or more than one visualizations
+
+### Show X-Axis: 
+  * Show X-Axis property is used to **hide or show x Axis** in visualizations.
+  * Use with  **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
+  * Default Value is **TRUE**
+  * Possible value is **TRUE** or **False**
+
+### Show Y-Axis: 
+  * Show Y-Axis property is used to **hide or show Y-Axis** in visualizations.
+  * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
+  * Default Value is **TRUE**
+  * Possible value is **TRUE** or **False**
+
+### X Axis Colour: 
+  * X Axis Colour property is used to **set colour of X Axis** in visualizations.
+  * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
+  * Default Value is ![#676a6c](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images//axis_colour.png) `#676a6c`
+  * Possible value is **any colour name or colour code**
+
+### Y Axis Colour: 
+  * Y Axis Colour property is used to **set colour of Y Axis** in visualizations.
+  * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
+  * Default Value is ![#676a6c](https://github.com/viz-centric/flair-bi/raw/master/docs/images/Visualization_images//axis_colour.png) `#676a6c`
+  * Possible value is **any colour name or colour code**
+
+### Show X-Axis Label:
+  * Show X-Axis Label property is used to **hide or show** axis label in visualizations.
+  * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
+  * Default Value is **TRUE**
+  * Possible value is **TRUE** or **False**
+
+### Show Y-Axis Label:
+  * Show Y-Axis Label property is used to **hide or show** axis label in visualizations.
+  * Use with **Clustered Vertical Bar Chart, Clustered Horizontal Bar Chart, Stacked Vertical Bar Chart, Stacked Horizontal Bar Chart, Line chart and Combo chart**
+  * Default Value is **TRUE**
+  * Possible value is **TRUE** or **False**
