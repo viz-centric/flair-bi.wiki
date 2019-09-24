@@ -8,7 +8,7 @@ Data Visualization can be understood as a graphical presentation of data to unco
 With support for more than 20 different basic and advanced visualizations, the users can view the data from various dimensions whether it be for distribution analytics, relationship analytics or comparison analytics. The Flair BI visualization library is completely open source, allowing any data enthusiasts to use it to create their own custom Business Intelligence tool or simply use the visualizations in their personal projects.
 
 ### Clustered Vertical Bar Chart
-<kbd>![Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/doc_images/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart.png)</kbd>
+![Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/blob/doc_images/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart.png)
 >Clustered vertical bar charts are used to display the data from the same category into a cluster. The data within the same category can be compared with each group as well as with data from another category.
 
 For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#CLUSTERED_VERTICAL_BAR_CHART).
