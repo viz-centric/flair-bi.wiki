@@ -9,7 +9,7 @@ With support for more than 20 different basic and advanced visualizations, the u
 
 ### Clustered Vertical Bar Chart
 <kbd>![Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/raw/doc_images/docs/images/Visualization_images/Clustered%20Vertical%20Bar%20Chart.png)</kbd>
->Clustered vertical bar charts are used to display the data from the same category into a cluster. The data within the same category can be compared with each group as well as with data from another category.
+Clustered vertical bar charts are used to display the data from the same category into a cluster. The data within the same category can be compared with each group as well as with data from another category.
 
 For more information, see [Clustered Vertical Bar Chart](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations#CLUSTERED_VERTICAL_BAR_CHART).
 
