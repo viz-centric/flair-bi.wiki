@@ -10,7 +10,7 @@
   - [Flair BI Hub](#Flair-BI-Hub)
   - [Create New Data Source](#Create-New-Data-Source)
   - [Create New Dashboard and View](#Create-New-Dashboard-and-View)
-  - [In-Memory Caching](#In-Memory Caching)
+  - [In-Memory Caching](#In-Memory-Caching)
 
 # Introduction 
 * This tutorial helps you get started with VizCentric Flair BI. In this tutorial, we will cover the following: 
