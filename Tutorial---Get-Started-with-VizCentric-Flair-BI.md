@@ -168,4 +168,6 @@ docker-compose -f flair-app.yml up -d
 
 ![VizCentric-FlairBI-Visualizations](./images/VizCentric-FlairBI-Flair-Visualizations.PNG)
 
+## In-Memory Caching
 
+* A dashboard can have any number of views;
