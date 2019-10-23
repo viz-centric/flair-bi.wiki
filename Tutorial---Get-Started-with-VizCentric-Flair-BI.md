@@ -192,5 +192,8 @@ docker-compose -f flair-app.yml up -d
    ![](./images/CACHE/5EditCacheConfigurationValues.png)
 
 * Each visualisation widget in a dashboard is a separate query. Flair BI generally recommends 8 - 10 visualisation widgets per dashboard for optimal performance. When an end-user loads the dashboard for the first time performance might be slower as the data is fetched by executing SQL directly against the underlying data source, once the query result-set is cached response times will be faster. 
+
+   ![](./images/CACHE/6CachingIcononVisualizationWidget.png)
+
 * When a user interacts through the dashboard, these queries related to each widget goes through the Flair cache first to check if the data exist in the cache before it’s sent to the Flair engine layer that runs on the underlying data source. 
 
