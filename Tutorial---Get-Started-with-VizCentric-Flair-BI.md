@@ -172,6 +172,8 @@ docker-compose -f flair-app.yml up -d
 
 * Flair BI is architected differently to traditional BI tools. It has an engine meta-data layer that generates highly performant SQL queries that makes it easy to query the underlying database to perform the computations instead of loading data into its own data processing engine. Flair BI harnesses the power of your database.
 
+![](./images/CACHE/1 Cache Configuration.PNG)
+
 * Flair BI uses RocksDB library storage engine as a result-set caching layer that offers persistent key-value store. Flair BI Cache can use the faster persistent medium resulting in very fast query response times also supporting concurrent user scalability, on commodity hardware. 
 
 * Then comes the challenges with rapidly-growing data volumes; companies using traditional in-memory BI solutions will soon reach limits when the size of the data exceeds the amount of RAM. 
