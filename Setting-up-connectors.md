@@ -225,5 +225,6 @@ If the application is started with the reverse proxy, open [https://localhost/fl
 ## Connectors in the Roadmap
 
 * BigQuery
+* Snowflake DWH
 * Kenisis
 * Google Pub/Sub
