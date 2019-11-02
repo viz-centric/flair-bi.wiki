@@ -187,9 +187,9 @@ docker-compose -f flair-app.yml up -d
    ![](./images/CACHE/1CacheConfiguration.png)
 
  * User will be presented with 3 caching parameters
-       * Purge after minutes : Remove the result set from the cache completely
-       * Refresh after times read : Cache refresh after certain number of reads
-       * Refresh after minutes : User can choose to refresh the cache with new result set by querying the underlying data 
+ * Purge after minutes : Remove the result set from the cache completely
+ * Refresh after times read : Cache refresh after certain number of reads
+ * Refresh after minutes : User can choose to refresh the cache with new result set by querying the underlying data 
          source after certain minutes 
 
    ![](./images/CACHE/2CacheConfigurationParameters.png)
