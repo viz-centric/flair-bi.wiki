@@ -182,12 +182,18 @@ docker-compose -f flair-app.yml up -d
 
 * When a user interacts through the dashboard, these queries related to each widget goes through the Flair cache first to check if the data exist in the cache before it’s sent to the Flair engine layer that runs on the underlying data source. 
 
+* User can choose to enable caching with creating a data source
+
    ![](./images/CACHE/1CacheConfiguration.png)
 
- 
+ * User will be presented with 3 caching parameters
+Purge after minutes : Remove the result set from the cache completely
+Refresh after times read : Cache refresh after certain number of reads
+Refresh after minutes : User can choose to refresh the cache with new result set by querying the underlying data source after certain minutes 
 
    ![](./images/CACHE/2CacheConfigurationParameters.png)
 
+If result set cache is not enabled at the time of creating a datasource cache can be enabled by clicking on the edit button in "Configured Data Source"
 
    ![](./images/CACHE/3EditCacheConfiguration.png)
 
@@ -199,7 +205,7 @@ docker-compose -f flair-app.yml up -d
 
    ![](./images/CACHE/5EditCacheConfigurationValues.png)
 
- 
+* If caching is enabled then user is notified through a blue dot
 
    ![](./images/CACHE/6CachingIcononVisualizationWidget.png)
 
