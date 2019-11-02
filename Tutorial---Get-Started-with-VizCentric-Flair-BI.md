@@ -170,30 +170,38 @@ docker-compose -f flair-app.yml up -d
 
 ## In-Memory Caching
 
-* Flair BI is architected differently to traditional BI tools. It has an engine meta-data layer that generates highly performant SQL queries that makes it easy to query the underlying database to perform the computations instead of loading data into its own data processing engine. Flair BI harnesses the power of your database.
+* Flair BI is architected differently to traditional BI tools. It has an engine meta-data layer that generates highly performant SQL queries that makes it easy to query the underlying database to perform the computations instead of loading data into data processing engine. Flair BI harnesses the power of your database.
+
+* Flair BI uses RocksDB storage engine as a result-set caching layer. Flair BI Cache can use the faster persistent medium resulting in very fast query response times also supporting concurrent user scalability, on commodity hardware.
+
+* Flair BI Caching layer offers the flexibility to adapt to a variety of production environments and the ability to store up to terabytes of data on local or remote storage systems. This means that the entire data set can be in memory or only result-set cache can be stored. 
+
+* Each visualisation widget in a dashboard is a separate query. Flair BI generally recommends 8 - 10 visualisation widgets per dashboard for optimal performance. When an end-user loads the dashboard for the first time performance might be slower as the data is fetched by executing SQL directly against the underlying data source, once the query result-set is cached response times will be faster.
+
+* Flair Cache offers options to clear memory cache after a set time interval instead of holding the memory forever. Users can set a time limit to clear the cache that isn’t in use.
+
+* When a user interacts through the dashboard, these queries related to each widget goes through the Flair cache first to check if the data exist in the cache before it’s sent to the Flair engine layer that runs on the underlying data source. 
 
    ![](./images/CACHE/1CacheConfiguration.png)
 
-* Flair BI uses RocksDB library storage engine as a result-set caching layer that offers persistent key-value store. Flair BI Cache can use the faster persistent medium resulting in very fast query response times also supporting concurrent user scalability, on commodity hardware. 
+ 
 
    ![](./images/CACHE/2CacheConfigurationParameters.png)
 
 
-* Then comes the challenges with rapidly-growing data volumes; companies using traditional in-memory BI solutions will soon reach limits when the size of the data exceeds the amount of RAM. 
-
    ![](./images/CACHE/3EditCacheConfiguration.png)
 
-* Flair BI Caching layer offers the flexibility to adapt to a variety of production environments and the ability to store up to terabytes of data on local or remote storage systems. This means that the entire data set can be in memory or only result-set cache can be stored. 
+
 
    ![](./images/CACHE/4EditCacheConfigurationParameters.png)
 
-* Flair Cache offers options to clear memory cache after a set time interval instead of holding the memory forever. Users can set a time limit to clear the cache that isn’t in use.
+
 
    ![](./images/CACHE/5EditCacheConfigurationValues.png)
 
-* Each visualisation widget in a dashboard is a separate query. Flair BI generally recommends 8 - 10 visualisation widgets per dashboard for optimal performance. When an end-user loads the dashboard for the first time performance might be slower as the data is fetched by executing SQL directly against the underlying data source, once the query result-set is cached response times will be faster. 
+ 
 
    ![](./images/CACHE/6CachingIcononVisualizationWidget.png)
 
-* When a user interacts through the dashboard, these queries related to each widget goes through the Flair cache first to check if the data exist in the cache before it’s sent to the Flair engine layer that runs on the underlying data source. 
+
 
