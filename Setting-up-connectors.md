@@ -18,6 +18,7 @@ Once you have the application up and running, you will need to connnect to your 
     - [Kafka](#kafka)
     - [MongoDB](#mongodb)
     - [Spark](#spark)
+    - [Snowflake](#snowflake)
   - [Connectors in the Roadmap](#connectors-in-the-roadmap)
 
 ## Connector configuration
