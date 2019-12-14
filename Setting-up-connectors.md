@@ -222,6 +222,28 @@ If the application is started with the reverse proxy, open [https://localhost/fl
 8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
 9. Click `Finish`
 
+### Snowflake
+
+1. Click Snowflake icon and click `Next`
+2. Enter connection details
+    * __Connection Name__:Any connection name
+    * __Account name__: Snowflake account name
+    * __Database name__: Snowflake database name
+    * __Schema name__: Snowflake schema name
+    * __Additional parameters__: Additional parameters to be added to JDBC connection string, e.g. `&param1=value1&param2=value2`
+    * __Username__: amazon access key
+    * __Password__: amazon secret key
+3. Click `Next`
+4. Fill in Caching details
+    * __Refresh after minutes__: minutes after which the cache is considered stale
+    * __Refresh after times read__: the amount of cache reads after which the cache is considered stale 
+    * __Purge after minutes__: minutes after which a cache can be purged if not accessed within that period
+5. Choose a table from the datasource. (A drop down will be populated, as you start typing)
+6. Test the connection by clicking on `Test Connection`
+7. Click `Create Datasource`
+8. Configure Dimensions and Measures. Choose what columns of that table are measures and which ones are dimensions.
+9. Click `Finish`
+
 ## Connectors in the Roadmap
 
 * BigQuery
