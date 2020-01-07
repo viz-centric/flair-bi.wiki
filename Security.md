@@ -48,7 +48,7 @@ Here application handle identity management and authenticate a user against `Fla
 
 ### Okta
 
-`Flair BI` interagtes with identity provider [OKTA](https://www.okta.com/). As and when a user tries to login to Flair BI, they would be authenticated against the identity provider.
+`Flair BI` interagtes with identity provider [OKTA](https://www.okta.com/) using OAuth. When a user tries to login to Flair BI, they would be authenticated against the identity provider.
 
 You can find more information in the [Authentication](https://github.com/viz-centric/flair-bi/wiki/Authentication) process.
 
