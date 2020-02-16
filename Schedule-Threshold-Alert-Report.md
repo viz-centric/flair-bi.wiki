@@ -1,6 +1,6 @@
 ## How to Scheduler Threshold Alert Report
 
-# New in Flair BI 2.3, users can create threshold alerts & scheduled reports from dashboards. This topic describes how you can create threshold alerts & scheduled reports. 
+New in Flair BI 2.3, users can create threshold alerts & scheduled reports from dashboards. This topic describes how you can create threshold alerts & scheduled reports. 
 
 You can create alerts and scheduled reports on each visualization widget on the dashboard if you have the appropriate user permissions to view the dashboard, Flair BI threshold alerts are triggered by conditions you define on the indicator widget that represents a KPI. When a specified threshold condition is met the widget will trigger the alert and send an email, Microsoft teams notifications. In addition, You can share the alerts & reports with other users in your organization 
 
