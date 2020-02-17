@@ -25,7 +25,9 @@ You can create alerts and scheduled reports on each visualization widget on the 
 * Schedule Threshold Alert Report popup has the configuration for reports like Channels, Comments, Measure, Compare, Threshold, Frequency, Start Date and End date.
 
      ![](./images/scheduler_report/1 Email_Config.PNG)
+
      ![](./images/scheduler_report/2 Teams_Configuration.PNG)
+
      ![](./images/scheduler_report/3 Jira_Configuration.PNG)
      ![](./images/scheduler_report/4 Scheduled Report.PNG)
      ![](./images/scheduler_report/5 Scheduler UI.PNG)
