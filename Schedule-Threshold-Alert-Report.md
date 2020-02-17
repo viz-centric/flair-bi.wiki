@@ -30,31 +30,31 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![](./images/scheduler_report/3Jira_Configuration.PNG)
 
-     ![](./images/scheduler_report/4Scheduled Report.PNG)
+     ![](./images/scheduler_report/4ScheduledReport.PNG)
 
-     ![](./images/scheduler_report/5Scheduler UI.PNG)
+     ![](./images/scheduler_report/5SchedulerUI.PNG)
 
-     ![](./images/scheduler_report/5.1Threshold Schedule.PNG)
+     ![](./images/scheduler_report/5.1ThresholdSchedule.PNG)
 
      ![](./images/scheduler_report/6Flair_Insights.PNG)
 
-     ![](./images/scheduler_report/7Home Screen - Report Configuration.PNG)
+     ![](./images/scheduler_report/7HomeScreen-ReportConfiguration.PNG)
 
-     ![](./images/scheduler_report/8Report Management.PNG)
+     ![](./images/scheduler_report/8ReportManagement.PNG)
 
-     ![](./images/scheduler_report/9Scheduler Logs.PNG)
+     ![](./images/scheduler_report/9SchedulerLogs.PNG)
 
      ![](./images/scheduler_report/10Email.PNG)
 
-     ![](./images/scheduler_report/11Teams Notification.PNG)
+     ![](./images/scheduler_report/11TeamsNotification.PNG)
 
-     ![](./images/scheduler_report/12Jira Ticket.PNG)
+     ![](./images/scheduler_report/12JiraTicket.PNG)
 
-     ![](./images/scheduler_report/13Jira log.PNG)
+     ![](./images/scheduler_report/13Jiralog.PNG)
 
-     ![](./images/scheduler_report/14Jira alert notification.PNG)
-     
-     ![](./images/scheduler_report/15Jira schedule alert notification.PNG)
+     ![](./images/scheduler_report/14Jiraalertnotification.PNG)
+
+     ![](./images/scheduler_report/15Jiraschedulealertnotification.PNG)
 
             
        
