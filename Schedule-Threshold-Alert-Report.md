@@ -24,7 +24,7 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
 * Schedule Threshold Alert Report popup has the configuration for reports like Channels, Comments, Measure, Compare, Threshold, Frequency, Start Date and End date.
 
-     ![](./images/scheduler_report/1 Email_Config.PNG)
+     ![](./images/scheduler_report/1Email_Config.PNG)
 
      ![](./images/scheduler_report/2 Teams_Configuration.PNG)
 
