@@ -25,6 +25,23 @@ You can create alerts and scheduled reports on each visualization widget on the 
 * Schedule Threshold Alert Report popup has the configuration for reports like Channels, Comments, Measure, Compare, Threshold, Frequency, Start Date and End date.
 
      ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+     ![](./images/scheduler_report/selectchannel.png)
+
 
             
        
