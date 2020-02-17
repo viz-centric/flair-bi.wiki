@@ -9,14 +9,32 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![enable edit](./images/Visualization_images/enable_edit.png)
 
-* Select visualization you want to Schedule Threshold Alert Report 
 * Click on **tools** option
 
      ![](./images/Visualization_images/tool_click.png)
 
-* Select **Scheduler Threshold Alert Report** option.
+* Select visualization you want to Schedule Threshold Alert Report. Click on the visualization widget menu and hover over the bell icon for Threshold alert & scheduler icon for the scheduled report.
 
-     ![](./images/scheduler_report/alertreport.png)
+     ![](./images/scheduler_report/4ScheduledReport.PNG)
+
+* Clicking on the scheduler or bell icon opens a popup which lets you select the email & channel. Both email & Channel have to pre-configured. Email & Channel configuration can be done through "Report Configuration" page in Admin section 
+
+     ![](./images/scheduler_report/7HomeScreen-ReportConfiguration.PNG)
+
+* In the example screenshot below we have 3 configuration options. Email, Microsoft Teams & Jira. If your organisation uses Slack or Skype that can be configured as well. 
+
+* Email Configuration
+
+     ![](./images/scheduler_report/1Email_Config.PNG)
+
+* Microsoft Teams configuration
+
+     ![](./images/scheduler_report/2Teams_Configuration.PNG)
+
+* Jira configuration 
+
+     ![](./images/scheduler_report/3Jira_Configuration.PNG)
+
 
 * When you click on **Scheduler Threshold Alert Report** icon it opens the Schedule Threshold Alert Report
 
@@ -24,13 +42,9 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
 * Schedule Threshold Alert Report popup has the configuration for reports like Channels, Comments, Measure, Compare, Threshold, Frequency, Start Date and End date.
 
-     ![](./images/scheduler_report/1Email_Config.PNG)
 
-     ![](./images/scheduler_report/2Teams_Configuration.PNG)
 
-     ![](./images/scheduler_report/3Jira_Configuration.PNG)
 
-     ![](./images/scheduler_report/4ScheduledReport.PNG)
 
      ![](./images/scheduler_report/5SchedulerUI.PNG)
 
@@ -38,7 +52,6 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![](./images/scheduler_report/6Flair_Insights.PNG)
 
-     ![](./images/scheduler_report/7HomeScreen-ReportConfiguration.PNG)
 
      ![](./images/scheduler_report/8ReportManagement.PNG)
 
