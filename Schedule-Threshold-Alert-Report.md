@@ -26,22 +26,35 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![](./images/scheduler_report/1Email_Config.PNG)
 
-     ![](./images/scheduler_report/2 Teams_Configuration.PNG)
+     ![](./images/scheduler_report/2Teams_Configuration.PNG)
 
-     ![](./images/scheduler_report/3 Jira_Configuration.PNG)
-     ![](./images/scheduler_report/4 Scheduled Report.PNG)
-     ![](./images/scheduler_report/5 Scheduler UI.PNG)
-     ![](./images/scheduler_report/5.1 Threshold Schedule.PNG)
-     ![](./images/scheduler_report/6 Flair_Insights.PNG)
-     ![](./images/scheduler_report/7 Home Screen - Report Configuration.PNG)
-     ![](./images/scheduler_report/8 Report Management.PNG)
-     ![](./images/scheduler_report/9 Scheduler Logs.PNG)
-     ![](./images/scheduler_report/10 Email.PNG)
-     ![](./images/scheduler_report/11 Teams Notification.PNG)
-     ![](./images/scheduler_report/12 Jira Ticket.PNG)
-     ![](./images/scheduler_report/13 Jira log.PNG)
-     ![](./images/scheduler_report/14 Jira alert notification.PNG)
-     ![](./images/scheduler_report/15 Jira schedule alert notification.PNG)
+     ![](./images/scheduler_report/3Jira_Configuration.PNG)
+
+     ![](./images/scheduler_report/4Scheduled Report.PNG)
+
+     ![](./images/scheduler_report/5Scheduler UI.PNG)
+
+     ![](./images/scheduler_report/5.1Threshold Schedule.PNG)
+
+     ![](./images/scheduler_report/6Flair_Insights.PNG)
+
+     ![](./images/scheduler_report/7Home Screen - Report Configuration.PNG)
+
+     ![](./images/scheduler_report/8Report Management.PNG)
+
+     ![](./images/scheduler_report/9Scheduler Logs.PNG)
+
+     ![](./images/scheduler_report/10Email.PNG)
+
+     ![](./images/scheduler_report/11Teams Notification.PNG)
+
+     ![](./images/scheduler_report/12Jira Ticket.PNG)
+
+     ![](./images/scheduler_report/13Jira log.PNG)
+
+     ![](./images/scheduler_report/14Jira alert notification.PNG)
+     
+     ![](./images/scheduler_report/15Jira schedule alert notification.PNG)
 
             
        
