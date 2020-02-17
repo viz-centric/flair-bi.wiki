@@ -26,44 +26,7 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![](./images/scheduler_report/selectchannel.png)
 
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-       
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-       
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-       
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-       
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-       
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-       
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-       
-       ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
-       
+            
        
      * **Channels** - where you want to receive a report like **email, slack or Stride**
        ![](./images/scheduler_report/selectchannel.png)
