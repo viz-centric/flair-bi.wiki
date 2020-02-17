@@ -27,11 +27,11 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![](./images/scheduler_report/1Email_Config.PNG)
 
-* Microsoft Teams configuration
+     * Microsoft Teams configuration
 
      ![](./images/scheduler_report/2Teams_Configuration.PNG)
 
-* Jira configuration 
+     * Jira configuration 
 
      ![](./images/scheduler_report/3Jira_Configuration.PNG)
 
