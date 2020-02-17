@@ -23,7 +23,7 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
 * In the example screenshot below we have 3 configuration options. Email, Microsoft Teams & Jira. If your organisation uses Slack or Skype that can be configured as well. 
 
-* Email Configuration
+     * Email Configuration
 
      ![](./images/scheduler_report/1Email_Config.PNG)
 
