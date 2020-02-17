@@ -19,7 +19,7 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
 * Clicking on the scheduler or bell icon opens a popup which lets you select the email & channel. Both email & Channel have to pre-configured. Email & Channel configuration can be done through "Report Configuration" page in Admin section 
 
-     ![](./images/scheduler_report/7HomeScreen-ReportConfiguration.PNG)
+![](./images/scheduler_report/7HomeScreen-ReportConfiguration.PNG)
 
 * In the example screenshot below we have 3 configuration options. Email, Microsoft Teams & Jira. If your organisation uses Slack or Skype that can be configured as well. 
 
