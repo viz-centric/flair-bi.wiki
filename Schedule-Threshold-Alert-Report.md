@@ -17,7 +17,7 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![](./images/scheduler_report/4ScheduledReport.PNG)
 
-* Clicking on the scheduler or bell icon opens a popup which lets you select the email & channel. Both email & Channel have to pre-configured. Email & Channel configuration can be done through "Report Configuration" page in Admin section.
+* Clicking on the scheduler or bell icon opens a popup which lets you select the email & channel. Both email & Channel have to pre-configured. Email & Channel configuration can be done through the "Report Configuration" page in Admin section.
 
      ![](./images/scheduler_report/7HomeScreen-ReportConfiguration.PNG)
 
@@ -36,38 +36,51 @@ You can create alerts and scheduled reports on each visualization widget on the 
      ![](./images/scheduler_report/3Jira_Configuration.PNG)
 
 
-* When you click on **Scheduler Threshold Alert Report** icon it opens the Schedule Threshold Alert Report
-
-     ![](./images/scheduler_report/schedulerReportpopupalert.png)
-
-* Schedule Threshold Alert Report popup has the configuration for reports like Channels, Comments, Measure, Compare, Threshold, Frequency, Start Date and End date.
-
-
-
-
-
-     ![](./images/scheduler_report/5SchedulerUI.PNG)
+* Once the email & channel configuration is done when clicked on **Scheduler Threshold Alert Report** icon in visualization widget it opens the Schedule Threshold Alert Report
 
      ![](./images/scheduler_report/5.1ThresholdSchedule.PNG)
 
+* Schedule report UI is slightly different as it doesn't have option to select the measure and set a threshold value whereas Schedule Threshold Alert Report popup has the configuration for reports like Channels, Comments, Measure, Compare, Threshold, Frequency, Start Date and End date.
+
+     ![](./images/scheduler_report/5SchedulerUI.PNG)
+
+* Once report has been scheduled you can see all the scheduled alerts & reports on home page Flair Insights widget. 
+
      ![](./images/scheduler_report/6Flair_Insights.PNG)
 
+* When clicked on QuickStart > Reports Workbench the user will be navigated to Report Management page to see the detailed logs (as highlighted in the snippet below) for each execution also give the user to manually trigger the report by click on the Play Icon in the Actions menu
 
      ![](./images/scheduler_report/8ReportManagement.PNG)
 
+* In the Report Logs page user can see the time when the report has been triggered recipient details also provide an option to create Jira for further investigation by clicking on the Jira icon
+
      ![](./images/scheduler_report/9SchedulerLogs.PNG)
+
+* Once the report is triggered the below example shows the email content with the visualization and data behind that visualization.
 
      ![](./images/scheduler_report/10Email.PNG)
 
+* Below example shows the Microsoft teams content with the visualization and data behind that visualization.
+
      ![](./images/scheduler_report/11TeamsNotification.PNG)
+
+* If any anomaly detected which requires further following up user can directly create a Jira from the Report Logs page
 
      ![](./images/scheduler_report/12JiraTicket.PNG)
 
+* User can get an overview of all the Jira's created from Flair BI Insights through "Task Logger" page under "Report Configuration" section
+
      ![](./images/scheduler_report/13Jiralog.PNG)
+
+* If a user wishes to schedule a daily reminder email with a list of Jira's that are still open then this can be scheduled by clicking on the "Report Schedule" button in Task Logger page
+
+     ![](./images/scheduler_report/15Jiraschedulealertnotification.PNG)
+
+* User manually trigger this report to be sent by email & MS teams channel; below snippet gives an overview of all open Jira's that have been created from Flair BI Insights
+
 
      ![](./images/scheduler_report/14Jiraalertnotification.PNG)
 
-     ![](./images/scheduler_report/15Jiraschedulealertnotification.PNG)
 
             
        
