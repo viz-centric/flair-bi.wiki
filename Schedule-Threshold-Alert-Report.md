@@ -82,7 +82,8 @@ You can create alerts and scheduled reports on each visualization widget on the 
      ![](./images/scheduler_report/14Jiraalertnotification.PNG)
 
 
-            
+
+* Below topic explains the Flair Scheduler            
        
      * **Channels** - where you want to receive a report like **email, slack or Stride**
        ![](./images/scheduler_report/selectchannel.png)
