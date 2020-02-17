@@ -17,7 +17,7 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![](./images/scheduler_report/4ScheduledReport.PNG)
 
-* Clicking on the scheduler or bell icon opens a popup which lets you select the email & channel. Both email & Channel have to pre-configured. Email & Channel configuration can be done through the "Report Configuration" page in Admin section.
+* Clicking on the scheduler or bell icon opens a popup which lets you select the email & channel. Both email & Channel have to pre-configured. Email & Channel configuration can be done through the "Report Configuration" page in the Admin section.
 
      ![](./images/scheduler_report/7HomeScreen-ReportConfiguration.PNG)
 
