@@ -18,15 +18,13 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
      ![](./images/scheduler_report/alertreport.png)
 
-* When you click on **Scheduler Threshold Alert Report** icon it open the Schedule Threshold Alert Report
+* When you click on **Scheduler Threshold Alert Report** icon it opens the Schedule Threshold Alert Report
 
      ![](./images/scheduler_report/schedulerReportpopupalert.png)
 
-* Schedule Threshold Alert Report popup has configuration for reports like Channels, Comments,Measure, Compare, Threshold, Frequency, Start Date and End date.
+* Schedule Threshold Alert Report popup has the configuration for reports like Channels, Comments, Measure, Compare, Threshold, Frequency, Start Date and End date.
 
-     ![](./images/scheduler_report/selectchannel.png)
-
-       ![](./images/scheduler_report/selectchannel.png)
+![](./images/scheduler_report/selectchannel.png)
 
        ![](./images/scheduler_report/selectchannel.png)
 
@@ -34,8 +32,6 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
        ![](./images/scheduler_report/selectchannel.png)
 
-       ![](./images/scheduler_report/selectchannel.png)
-       
        ![](./images/scheduler_report/selectchannel.png)
 
        ![](./images/scheduler_report/selectchannel.png)
@@ -64,17 +60,21 @@ You can create alerts and scheduled reports on each visualization widget on the 
 
        ![](./images/scheduler_report/selectchannel.png)
        
+       ![](./images/scheduler_report/selectchannel.png)
+
+       ![](./images/scheduler_report/selectchannel.png)
        
-     * **Channels** - where you want to receive report like **email, slack or Stride**
+       
+     * **Channels** - where you want to receive a report like **email, slack or Stride**
        ![](./images/scheduler_report/selectchannel.png)
 
      * **Comments** - Comments is display in description of report.
        ![](./images/scheduler_report/entercomment.png)
 
-     * **Frequency** - Frequency is time interval in which duration you receive report like every minutes, hours,daily, monthly,weekly or yearly. 
+     * **Frequency** - Frequency is the time interval in which duration you receive a report like every minute, hours, daily, monthly, weekly or yearly. 
        ![](./images/scheduler_report/selectFrequency.png)
 
-     * **Measure** - Select measure from drop down. 
+     * **Measure** - Select measure from dropdown. 
        ![](./images/scheduler_report/measure.png)
 
      * **Compare** - Select compare from drop down. 
@@ -87,7 +87,7 @@ You can create alerts and scheduled reports on each visualization widget on the 
      * **End date** - End date still which date and time you stop receiving reports.
         ![](./images/scheduler_report/selectdates.png)
 
-* Click on Schedule button to schedule report.
+* Click on the Schedule button to schedule a report.
 
     ![](./images/scheduler_report/schedulerclick.png)
 
