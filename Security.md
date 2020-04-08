@@ -52,6 +52,8 @@ Here application handle identity management and authenticate a user against `Fla
 
 You can find more information in the [Authentication](https://github.com/viz-centric/flair-bi/wiki/Authentication) process.
 
+To understand more about how to configure OKTA check this [page](https://github.com/viz-centric/flair-bi/wiki/OKTA-Configuration)
+
 ## Authorization
 
 Authorization to the data is taken care of by the `Flair BI` application. As a Flair administrator you can configure a users access levels from the admin panel. This will restrict or grant access to the users based on the users privilages.
