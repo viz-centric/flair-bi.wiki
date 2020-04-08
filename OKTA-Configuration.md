@@ -8,15 +8,15 @@ Flair BI can be configured to any IDP that supports OAuth based authentication. 
 **Steps**
 
 1. Create a new application by clicking on add application
-![create new application](./images/okta-config/point 1.png)
+![create new application](./images/okta-config/point1.png)
 2. Select Web application 
-![select web application](./images/okta-config/point 2.png)
+![select web application](./images/okta-config/point2.png)
 3. Provide the following information  
     - **Name** : "Your application name"
     - **Base URIs** : "application-DNS"
     - **Login redirect URIs** : "application-DNS/login"
     - **Logout redirect URIs** : "application-DNS"
-![configure application](./images/okta-config/point 2.png)
+![configure application](./images/okta-config/point3.png)
 4. Click on done once necessary information is provided
 5. Once the application is created you could retrieve client credentials which contains `OAUTH_CLIENT_ID`and `OAUTH_CLIENT_SECRET`
 6. For `OAUTH_ACCESS_TOKEN_URI`, `OAUTH_USER_AUTHORIZATION_URI`, `OAUTH_USER_INFO_URI`, change the URLs to your OKTA account
