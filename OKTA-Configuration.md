@@ -25,14 +25,14 @@ Flair BI can be configured to any IDP that supports OAuth based authentication. 
 
 ```
    flair-bi:
-        image: flairbi/flairbi:v2.5.1-SNAPSHOT.a80fd927
+        image: flairbi/flairbi:x.x.x
         hostname: flair-bi
         container_name: flair-bi
         environment:
             - OAUTH_CLIENT_ID=xxxxxxxx
             - OAUTH_CLIENT_SECRET=xxxxxxxx
-            - OAUTH_ACCESS_TOKEN_URI=https://xxxxxxxx.okta.com/oauth2/default/v1/token
-            - OAUTH_USER_AUTHORIZATION_URI=https://xxxxxxxx.okta.com/oauth2/default/v1/authorize
-            - OAUTH_USER_INFO_URI=https://xxxxxxxx.okta.com/oauth2/default/v1/userinfo
+            - OAUTH_ACCESS_TOKEN_URI=https://xxxxxxxx.okta.com/oauth2/v1/token
+            - OAUTH_USER_AUTHORIZATION_URI=https://xxxxxxxx.okta.com/oauth2/v1/authorize
+            - OAUTH_USER_INFO_URI=https://xxxxxxxx.okta.com/oauth2/v1/userinfo
 ```
 
