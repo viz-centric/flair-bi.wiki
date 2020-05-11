@@ -1,4 +1,4 @@
-## How to Scheduler Threshold Alert Report
+## How to Schedule a Threshold Alert Report
 
 New in Flair BI 2.3, users can create threshold alerts & scheduled reports from dashboards. This topic describes how you can create threshold alerts & scheduled reports. 
 
