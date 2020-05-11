@@ -4,8 +4,9 @@ New in Flair BI 2.3, users can create threshold alerts & scheduled reports from 
 
 You can create alerts and scheduled reports on each visualization widget on the dashboard if you have the appropriate user permissions to view the dashboard, Flair BI threshold alerts are triggered by conditions you define on the indicator widget that represents a KPI. When a specified threshold condition is met the widget will trigger the alert and send an email, Microsoft teams notifications. In addition, You can share the alerts & reports with other users in your organization 
 
-#### Threshold Alerting only works on visualizations that have both dimensions and measures fields; For visualizations with only measures like KPI threshold alerting can't be used; It raises a GRPC data return exception.
+#### Threshold Alerting works on visualizations that have both dimensions and measures fields; For visualizations with only measures like KPI, threshold alerting can't be used; User sees a GRPC data return exception.
 
+#### If visualization configuration is changed after the report is scheduled visualization will not be sent; It returns "Image cannot be generated error". To overcome this issue user should go to "Reports Workbench" under "Actions" Edit the Report and click "Schedule". This will take a new configuration.
 
 * Click on the toggle to enable **EDIT** mode. 
 
