@@ -6,8 +6,9 @@ also share visualization with other users in applications.
 
 * click on share option 
 * its open share dialog
+![](./images/doc_images_0720/Share_dialog.png) 
 * Click on the copy button  
-
+![](./images/doc_images_0720/ShareLink.png)
 [get a share link for visualization.](https://github.com/viz-centric/flair-bi/wiki/Flair-Visualizations-settings-and-configuration#share)
 
 
