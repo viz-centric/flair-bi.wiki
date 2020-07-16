@@ -19,15 +19,26 @@ filters are the JSON object of filter collection.
 
 `http://localhost:8002/#/visual/?visualisationId=515e5d3b2bf9db3ff27a32cdfb000efe--4655d27e-2b84-4207-83ec-f92ab0003421&datasourceId=503&viewId=1002&filters=`
 
-add **contains** in filters 
+### add **contains** in filters 
 
-for contains filter add the name of dimensions and array of values.
+* for contains filter add the name of dimensions and array of values.
 
-adding a filter for product and transaction_status dimensions
+* adding a filter for product and transaction_status dimensions
 
-`http://localhost:8002/#/visual/?visualisationId=515e5d3b2bf9db3ff27a32cdfb000efe--4655d27e-2b84-4207-83ec-f92ab0003421&datasourceId=503&viewId=1002&filters={"product":["Car Parts","Sports Equipment","Gardening Equipment"],"transaction_status":["PENDING APPROVAL","VERICATION FAILED","CLOSED"]}`
+**`http://localhost:8002/#/visual/?visualisationId=515e5d3b2bf9db3ff27a32cdfb000efe--4655d27e-2b84-4207-83ec-f92ab0003421&datasourceId=503&viewId=1002&filters={"product":["Car Parts","Sports Equipment","Gardening Equipment"],"transaction_status":["PENDING APPROVAL","VERICATION FAILED","CLOSED"]}`**
 
-same as for data time dimension
+* same as for data time dimension
 
-` http://localhost:8002/#/visual/?visualisationId=515e5d3b2bf9db3ff27a32cdfb000efe--4655d27e-2b84-4207-83ec-f92ab0003421&datasourceId=503&viewId=1002&filters={"inserted_on":["2020-06-08 12:54:39.011845","2020-06-09 12:54:39.011865","2020-06-10 12:54:39.666878"]}`
+**`http://localhost:8002/#/visual/?visualisationId=515e5d3b2bf9db3ff27a32cdfb000efe--4655d27e-2b84-4207-83ec-f92ab0003421&datasourceId=503&viewId=1002&filters={"inserted_on":["2020-06-08 12:54:39.011845","2020-06-09 12:54:39.011865","2020-06-10 12:54:39.666878"]}`**
+
+### add **data range** in filters 
+
+**add a filter with a start date and end date**
+
+http://cloud.devsupport-vizcentric.com:80/#/visual/?visualisationId=9cd337e1446f803a4c6506769400072d--d7559777-031a-467f-b0e4-d5d89582a280&datasourceId=60150&viewId=12567&filters={"inserted_on:":{"value":["2020-06-08 12:54:42.613844","2020-06-08 12:54:49.091639"],"type":"date-range"}}
+
+**add a dynamic date in the filter **
+
+http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"inserted_on":{"value":["Last 30 days"],"type":"custom-date"}}
+
 
