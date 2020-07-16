@@ -39,6 +39,17 @@ http://cloud.devsupport-vizcentric.com:80/#/visual/?visualisationId=9cd337e1446f
 
 **add a dynamic date in the filter **
 
-http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"inserted_on":{"value":["Last 30 days"],"type":"custom-date"}}
+http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"inserted_on":{"value":["Last 30 days"],"type":"date-range"}}
+
+support following the dynamic dates
+
+1. Last 7 days
+1. Last 30 days
+1. Last 90 days
+1. Last 365 days
+1. Week to date
+1. Month to date
+1. Quarter to date
+1. Year to date
 
 
