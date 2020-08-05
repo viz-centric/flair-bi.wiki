@@ -40,7 +40,7 @@ filters are the JSON object of filter collection.
 
 * for dynamic date type is **date-range**
 
-`http://cloud.devsupport-vizcentric.com:80/#/visual/?visualisationId=9cd337e1446f803a4c6506769400072d--d7559777-031a-467f-b0e4-d5d89582a280&datasourceId=60150&viewId=12567&filters={"inserted_on:":{"value":["2020-06-08 12:54:42.613844","2020-06-08 12:54:49.091639"],"type":"date-range"}}`
+`http://cloud.devsupport-vizcentric.com:80/#/visual/?visualisationId=9cd337e1446f803a4c6506769400072d--d7559777-031a-467f-b0e4-d5d89582a280&datasourceId=60150&viewId=12567&filters={"inserted_on":{"value":["2020-06-08 12:54:42.613844","2020-06-08 12:54:49.091639"],"type":"date-range"}}`
 
 ### Add a dynamic date in the filter
 
