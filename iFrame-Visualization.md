@@ -72,7 +72,7 @@ two types of custom-date
 
 In Custom X hours filter set number of hours 
 
-> http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"order_date":{"value":["Custom X hours",5],"type":"custom-date"}}
+**`http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"order_date":{"value":["Custom X hours",5],"type":"custom-date"}} `**
 
 here 5 is hours specify any hours 
 
@@ -80,6 +80,6 @@ here 5 is hours specify any hours
 
 In Custom X days filter set number of days 
 
-> http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"order_date":{"value":["Custom X days",5],"type":"custom-date"}}
+**` http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"order_date":{"value":["Custom X days",5],"type":"custom-date"}} `**
 
 here 5 in days specify any days 
