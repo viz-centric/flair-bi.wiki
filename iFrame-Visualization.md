@@ -28,11 +28,11 @@ filters are the JSON object of filter collection.
 
 * adding a filter for product and transaction_status dimensions
 
-**`http://localhost:8002/#/visual/?visualisationId=515e5d3b2bf9db3ff27a32cdfb000efe--4655d27e-2b84-4207-83ec-f92ab0003421&datasourceId=503&viewId=1002&filters={"product":["Car Parts","Sports Equipment","Gardening Equipment"],"transaction_status":["PENDING APPROVAL","VERICATION FAILED","CLOSED"]}`**
+**`http://localhost:8002/#/visual/?dashboardName=Order Dashboard&viewName=order view&dashboarID=1030&visualisationId=3e98ae3a8902ce2faf21460d820023ff--7ccd94c2-5cb4-476c-b67c-eb220c30a2b6&datasourceId=50250&viewId=1081&filters={"country":["Finland","Germany","Russia"],"product":["Mobiles","Jewellary","Accessories"]}`**
 
 * same as for data time dimension
 
-**`http://localhost:8002/#/visual/?visualisationId=515e5d3b2bf9db3ff27a32cdfb000efe--4655d27e-2b84-4207-83ec-f92ab0003421&datasourceId=503&viewId=1002&filters={"inserted_on":["2020-06-08 12:54:39.011845","2020-06-09 12:54:39.011865","2020-06-10 12:54:39.666878"]}`**
+**`http://localhost:8002/#/visual/?dashboardName=Order Dashboard&viewName=order view&dashboarID=1030&visualisationId=3e98ae3a8902ce2faf21460d820023ff--7ccd94c2-5cb4-476c-b67c-eb220c30a2b6&datasourceId=50250&viewId=1081&filters={"inserted_on":["2020-07-10 06:58:12.214099","2020-07-10 06:58:07.832733","2020-07-10 06:58:06.858540","2020-07-10 06:58:06.086463"]}`**
 
 ### Add data range in filters 
 
@@ -40,13 +40,13 @@ filters are the JSON object of filter collection.
 
 * for dynamic date type is **date-range**
 
-`http://cloud.devsupport-vizcentric.com:80/#/visual/?visualisationId=9cd337e1446f803a4c6506769400072d--d7559777-031a-467f-b0e4-d5d89582a280&datasourceId=60150&viewId=12567&filters={"inserted_on":{"value":["2020-06-08 12:54:42.613844","2020-06-08 12:54:49.091639"],"type":"date-range"}}`
+`http://localhost:8002/#/visual/?dashboardName=Order Dashboard&viewName=order view&dashboarID=1030&visualisationId=3e98ae3a8902ce2faf21460d820023ff--7ccd94c2-5cb4-476c-b67c-eb220c30a2b6&datasourceId=50250&viewId=1081&filters={"inserted_on":{"value":["2020-06-08 12:54:42.613844","2020-06-08 12:54:49.091639"],"type":"date-range"}}`
 
 ### Add a dynamic date in the filter
 
 * for dynamic date type is **date-range**
 
-`http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"inserted_on":{"value":["Last 30 days"],"type":"date-range"}}`
+`http://localhost:8002/#/visual/?dashboardName=Order Dashboard&viewName=order view&dashboarID=1030&visualisationId=3e98ae3a8902ce2faf21460d820023ff--7ccd94c2-5cb4-476c-b67c-eb220c30a2b6&datasourceId=50250&viewId=1081&filters={"inserted_on":{"value":["Last 30 days"],"type":"date-range"}}`
 
 **support following the dynamic dates**
 
@@ -72,7 +72,7 @@ two types of custom-date
 
 In Custom X hours filter set number of hours 
 
-**`http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"order_date":{"value":["Custom X hours",5],"type":"custom-date"}} `**
+**`http://localhost:8002/#/visual/?dashboardName=Order Dashboard&viewName=order view&dashboarID=1030&visualisationId=3e98ae3a8902ce2faf21460d820023ff--7ccd94c2-5cb4-476c-b67c-eb220c30a2b6&datasourceId=50250&viewId=1237&filters={"order_date":{"value":["Custom X hours",5],"type":"custom-date"}} `**
 
 here 5 is hours specify any hours 
 
@@ -80,6 +80,6 @@ here 5 is hours specify any hours
 
 In Custom X days filter set number of days 
 
-**` http://localhost:8002/#/visual/?visualisationId=9cf2fc746c0e04600fdc608ba7000a48--393c663e-55f4-4b74-9aad-4706ef79be45&datasourceId=60500&viewId=1237&filters={"order_date":{"value":["Custom X days",5],"type":"custom-date"}} `**
+**` http://localhost:8002/#/visual/?dashboardName=Order Dashboard&viewName=order view&dashboarID=1030&visualisationId=3e98ae3a8902ce2faf21460d820023ff--7ccd94c2-5cb4-476c-b67c-eb220c30a2b6&datasourceId=50250&viewId=1081&filters={"order_date":{"value":["Custom X days",5],"type":"custom-date"}} `**
 
 here 5 in days specify any days 
